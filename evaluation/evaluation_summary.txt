@@ -1,0 +1,11 @@
+ALIS EVALUATION SUMMARY
+============================================================
+
+Total Queries                 : 1676
+Correct Predictions           : 1656
+Incorrect Predictions         : 20
+Accuracy (%)                  : 98.81
+Average Similarity            : 0.7402
+Average Response Time (ms)    : 0.47
+Fastest Response (ms)         : 0.33
+Slowest Response (ms)         : 1.84

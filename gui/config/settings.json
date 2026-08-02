@@ -1,0 +1,16 @@
+{
+    "theme": "Light",
+    "theme_preset": "Default",
+    "font_family": "Times New Roman",
+    "font_size": 14,
+    "custom_colors": {
+        "text": "#000000",
+        "background": null,
+        "surface": null,
+        "user_bubble": null,
+        "assistant_bubble": null,
+        "button": null,
+        "button_hover": null,
+        "accent": null
+    }
+}

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 120" width="450" height="120" style="background-color:transparent;" role="img" aria-label="Assembly Line Information System (ALIS) Logo">
+  <!-- 
+    Assembly Line Information System (ALIS) Logo
+    Design Style: Minimal, Professional, Enterprise Software, Industrial Automation
+    Symbol: Unified Gear, Robotic Arm, Conveyor, Connected AI Nodes
+    Typography: ALIS (Large, Bold, #1F4E79), Subtext (Smaller, Regular, #00D9FF)
+    Color Palette: Primary #00D9FF, Secondary #1F4E79, Accent #FFFFFF
+    Author: Assistant
+  -->
+  <defs>
+    <!-- Define the professional geometric fonts used -->
+    <style type="text/css">
+      @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;400&amp;display=swap');
+    </style>
+  </defs>
+
+  <!-- Vector Symbol (Left Side) -->
+  <g id="alis-symbol" transform="translate(10, 10)">
+    <!-- Gear Structure (Secondary Color #1F4E79) -->
+    <path id="gear" d="M50 15a35 35 0 1 0 0 70 35 35 0 0 0 0-70zm0 10a25 25 0 1 1 0 50 25 25 0 0 1 0-50zM50 0l-5 13h10L50 0zM85 15l-11 7 5 9 11-7zM100 50l-13-5v10l13 5zM85 85l-7-11-9 5 7 11zM50 100l5-13h-10l5 13zM15 85l11-7-5-9-11 7zM0 50l13 5v-10L0 50zM15 15l7 11 9-5-7-11z" fill="#1F4E79"/>
+    
+    <!-- Conveyor Line (Secondary Color #1F4E79) -->
+    <path id="conveyor" d="M15 90h70a5 5 0 0 1 0 10H15a5 5 0 0 1 0-10z" fill="#1F4E79"/>
+    
+    <!-- Central AI Core Node (Primary Color #00D9FF) -->
+    <circle id="core-node" cx="50" cy="50" r="8" fill="#00D9FF"/>
+    
+    <!-- Articulated Robotic Arm and AI Nodes (Primary Color #00D9FF) -->
+    <g id="robotic-arm-nodes">
+      <!-- Arm segments and joints -->
+      <path d="M50 50L65 35M65 35L80 20M80 20L90 10" stroke="#00D9FF" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="65" cy="35" r="5" fill="#00D9FF"/>
+      <circle cx="80" cy="20" r="5" fill="#00D9FF"/>
+      <circle cx="90" cy="10" r="5" fill="#00D9FF"/>
+      
+      <!-- Connecting AI Network Lines showing data flow -->
+      <path d="M50 50Q65 65 80 50" stroke="#00D9FF" stroke-width="2" stroke-linecap="round" fill="none"/>
+      <path d="M65 35Q50 20 35 35" stroke="#00D9FF" stroke-width="2" stroke-linecap="round" fill="none"/>
+      <path d="M80 20Q95 35 110 20" stroke="#00D9FF" stroke-width="2" stroke-linecap="round" fill="none"/>
+      
+      <!-- Nodes along the process -->
+      <circle cx="35" cy="35" r="3" fill="#00D9FF"/>
+      <circle cx="110" cy="20" r="3" fill="#00D9FF"/>
+      <circle cx="80" cy="50" r="3" fill="#00D9FF"/>
+      
+      <!-- Conveyor integrated nodes -->
+      <circle cx="25" cy="95" r="3" fill="#00D9FF"/>
+      <circle cx="75" cy="95" r="3" fill="#00D9FF"/>
+    </g>
+  </g>
+
+  <!-- Typography (Right Side) -->
+  <g id="alis-typography" transform="translate(130, 25)">
+    <!-- Primary Name (Large, Bold, Montserrat, #1F4E79) -->
+    <text x="0" y="45" font-family="'Montserrat', sans-serif" font-weight="700" font-size="64" fill="#1F4E79" letter-spacing="2">ALIS</text>
+    
+    <!-- Subtext (Smaller, Regular, Montserrat, #00D9FF) -->
+    <text x="0" y="80" font-family="'Montserrat', sans-serif" font-weight="400" font-size="18" fill="#00D9FF" letter-spacing="1">Assembly Line Information System</text>
+  </g>
+</svg>

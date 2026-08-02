@@ -1,0 +1,1677 @@
+test_id,query,expected_record_id,predicted_record_id,similarity_score,response_time_ms,confidence,status
+1,What is an automobile assembly line?,ASM-001,ASM-001,0.7782,1.84,Medium,Correct
+2,What is an assembly line?,ASM-001,ASM-001,0.8205,0.63,Medium,Correct
+3,What is an assembly shop?,ASM-002,ASM-002,0.8997,0.52,High,Correct
+4,What is the purpose of an assembly shop?,ASM-002,ASM-002,0.849,0.6,Medium,Correct
+5,What is the main objective of an assembly shop?,ASM-003,ASM-003,0.7688,0.53,Medium,Correct
+6,Why does an assembly shop exist?,ASM-003,ASM-003,0.6645,0.61,Medium,Correct
+7,Why is an assembly line divided into multiple stations?,ASM-004,ASM-004,0.7076,0.77,Medium,Correct
+8,Why are there different assembly stations?,ASM-004,ASM-004,0.5536,0.77,Low,Correct
+9,What is a workstation in an assembly line?,ASM-005,ASM-005,0.7516,0.65,Medium,Correct
+10,What is a production workstation?,ASM-005,ASM-005,0.7374,0.61,Medium,Correct
+11,How does a vehicle move through the assembly line?,ASM-006,ASM-006,0.5865,0.79,Low,Correct
+12,How does production flow through the assembly line?,ASM-006,ASM-006,0.7757,0.7,Medium,Correct
+13,Why is production performed in a sequence?,ASM-007,ASM-007,0.7211,1.19,Medium,Correct
+14,Why is assembly sequence important?,ASM-007,CHS-043,0.6284,0.63,Low,Incorrect
+15,What is vehicle assembly?,ASM-008,ASM-008,0.8694,0.52,High,Correct
+16,What does vehicle assembly mean?,ASM-008,ASM-008,0.8218,0.62,Medium,Correct
+17,What is the final product of the assembly line?,ASM-009,ASM-009,0.679,1.51,Medium,Correct
+18,What is produced by the assembly line?,ASM-009,ASM-009,0.6072,0.98,Low,Correct
+19,Why is teamwork important in an assembly shop?,ASM-010,ASM-002,0.5458,0.95,Low,Incorrect
+20,Why do assembly operators work as a team?,ASM-010,FINAL-145,0.6888,1.15,Medium,Incorrect
+21,What is production flow?,ASM-011,ASM-011,0.8891,0.96,High,Correct
+22,What is meant by production flow?,ASM-011,ASM-011,0.8387,0.93,Medium,Correct
+23,Why is production flow important?,ASM-012,ASM-012,0.7701,1.21,Medium,Correct
+24,Why is production flow necessary?,ASM-012,ASM-012,0.7842,0.9,Medium,Correct
+25,What is takt time?,ASM-013,ASM-013,0.9314,0.91,High,Correct
+26,What does takt time mean?,ASM-013,ASM-013,0.884,0.86,High,Correct
+27,Why is takt time important?,ASM-014,ASM-013,0.772,1.3,Medium,Incorrect
+28,Why do manufacturers calculate takt time?,ASM-014,ASM-014,0.8005,0.72,Medium,Correct
+29,What is line balancing?,ASM-015,ASM-015,0.9195,0.82,High,Correct
+30,What does line balancing mean?,ASM-015,ASM-015,0.8698,0.64,High,Correct
+31,What is a bottleneck in an assembly line?,ASM-016,ASM-016,0.7595,0.71,Medium,Correct
+32,What is a production bottleneck?,ASM-016,ASM-016,0.7476,0.81,Medium,Correct
+33,Why should bottlenecks be minimized?,ASM-017,ASM-017,0.649,0.88,Low,Correct
+34,Why are bottlenecks reduced?,ASM-017,ASM-017,0.6604,0.89,Medium,Correct
+35,What is standard operating procedure?,ASM-018,DOOR-119,0.7884,0.54,Medium,Incorrect
+36,What is an SOP?,ASM-018,ASM-018,0.617,0.73,Low,Correct
+37,Why should operators follow standard operating procedures?,ASM-019,ASM-019,0.6504,0.57,Medium,Correct
+38,Why are SOPs followed?,ASM-019,ASM-019,0.5383,0.5,Low,Correct
+39,What is process standardization?,ASM-020,ASM-021,0.7709,0.5,Medium,Incorrect
+40,What is standardization in manufacturing?,ASM-020,ASM-020,0.7434,0.51,Medium,Correct
+41,Why is process standardization important?,ASM-021,ASM-021,0.788,0.49,Medium,Correct
+42,Why is manufacturing standardized?,ASM-021,ASM-021,0.4201,0.46,Low,Correct
+43,What is assembly efficiency?,ASM-022,ASM-022,0.857,0.58,High,Correct
+44,What does assembly efficiency mean?,ASM-022,ASM-022,0.8512,0.55,High,Correct
+45,Why should production delays be avoided?,ASM-023,ASM-023,0.8247,0.81,Medium,Correct
+46,Why are production delays undesirable?,ASM-023,ASM-023,0.8245,0.85,Medium,Correct
+47,What is continuous improvement in manufacturing?,ASM-024,ASM-024,0.8716,0.49,High,Correct
+48,What is continuous improvement?,ASM-024,ASM-024,0.921,0.5,High,Correct
+49,Why is understanding the complete assembly process important?,ASM-025,ASM-025,0.6027,0.48,Low,Correct
+50,Why should workers understand the full production process?,ASM-025,ASM-025,0.6705,0.49,Medium,Correct
+51,Why is safety important in an assembly shop?,ASM-026,ASM-026,0.5704,0.51,Low,Correct
+52,Why is workplace safety necessary?,ASM-026,ASM-026,0.7713,0.54,Medium,Correct
+53,What is Personal Protective Equipment (PPE)?,ASM-027,ASM-027,0.7653,0.49,Medium,Correct
+54,What does PPE mean?,ASM-027,ASM-027,0.6558,0.44,Medium,Correct
+55,Why should PPE always be worn during assembly operations?,ASM-028,ASM-028,0.717,0.77,Medium,Correct
+56,Why is PPE mandatory?,ASM-028,ASM-028,0.5166,0.62,Low,Correct
+57,What should an operator check before starting work?,ASM-029,ASM-029,0.6312,0.53,Low,Correct
+58,What should be inspected before beginning work?,ASM-029,ASM-029,0.5325,0.49,Low,Correct
+59,Why is housekeeping important in an assembly shop?,ASM-030,ASM-030,0.6704,0.45,Medium,Correct
+60,Why should the workplace be kept clean?,ASM-030,ASM-030,0.5942,0.43,Low,Correct
+61,What should be done if an unsafe condition is identified?,ASM-031,ASM-031,0.7845,0.64,Medium,Correct
+62,How should unsafe conditions be handled?,ASM-031,ASM-031,0.7511,0.53,Medium,Correct
+63,Why should only trained personnel operate assembly equipment?,ASM-032,ASM-032,0.6144,0.53,Low,Correct
+64,Why is operator training important?,ASM-032,ASM-032,0.6967,0.47,Medium,Correct
+65,Why are emergency exits and safety signs important?,ASM-033,ASM-033,0.8377,0.46,Medium,Correct
+66,Why should safety signs be followed?,ASM-033,ASM-033,0.6875,0.5,Medium,Correct
+67,What is quality in automobile manufacturing?,ASM-034,ASM-034,0.6825,0.47,Medium,Correct
+68,What does manufacturing quality mean?,ASM-034,ASM-034,0.7031,0.47,Medium,Correct
+69,What is quality inspection?,ASM-035,ASM-035,0.5896,0.55,Low,Correct
+70,What is an inspection in manufacturing?,ASM-035,ASM-035,0.639,0.51,Low,Correct
+71,What is a manufacturing defect?,ASM-036,ASM-036,0.6419,0.54,Low,Correct
+72,What is a defect?,ASM-036,ASM-036,0.6061,0.51,Low,Correct
+73,What is rework?,ASM-037,ASM-037,0.823,0.5,Medium,Correct
+74,What does rework mean?,ASM-037,ASM-037,0.7876,0.52,Medium,Correct
+75,Why should defects be identified early?,ASM-038,OK-069,0.7373,0.47,Medium,Incorrect
+76,Why are defects detected early?,ASM-038,ASM-038,0.6587,1.21,Medium,Correct
+77,What is first-time quality?,ASM-039,ASM-039,0.8804,0.74,High,Correct
+78,What does first-time quality mean?,ASM-039,ASM-039,0.8911,0.55,High,Correct
+79,Why is documentation important in quality management?,ASM-040,ASM-040,0.7014,0.52,Medium,Correct
+80,Why are quality records maintained?,ASM-040,CHS-117,0.5789,0.51,Low,Incorrect
+81,What is torque in automobile assembly?,ASM-041,ASM-041,0.7093,0.86,Medium,Correct
+82,What does torque mean?,ASM-041,ASM-041,0.6543,1.2,Medium,Correct
+83,What is a jig?,ASM-042,ASM-042,0.8607,0.61,High,Correct
+84,What is the purpose of a jig?,ASM-042,ASM-042,0.812,0.76,Medium,Correct
+85,What is a fixture?,ASM-043,ASM-043,0.8498,0.6,Medium,Correct
+86,What is a fixture used for?,ASM-043,ASM-043,0.8055,0.48,Medium,Correct
+87,What is a conveyor?,ASM-044,ASM-044,0.8543,0.96,High,Correct
+88,What is a conveyor system?,ASM-044,ASM-044,0.8078,0.75,Medium,Correct
+89,What is a Vehicle Identification Number (VIN)?,ASM-045,ASM-045,0.7712,0.47,Medium,Correct
+90,What does VIN stand for?,ASM-045,ASM-045,0.6634,0.4,Medium,Correct
+91,What is a Bill of Materials (BOM)?,ASM-046,ASM-046,0.8837,0.46,High,Correct
+92,What does BOM mean?,ASM-046,ASM-046,0.5005,0.54,Low,Correct
+93,What is Poka-Yoke?,ASM-047,ASM-047,0.8402,0.5,Medium,Correct
+94,What is mistake-proofing?,ASM-047,ASM-047,0.4201,0.55,Low,Correct
+95,Why is quality considered everyone's responsibility in an assembly shop?,ASM-048,ASM-048,0.832,0.51,Medium,Correct
+96,Why is quality everyone's responsibility?,ASM-048,ASM-048,0.7877,0.48,Medium,Correct
+97,What qualities are expected from an assembly line operator?,ASM-049,ASM-049,0.6281,0.46,Low,Correct
+98,What skills should an assembly operator have?,ASM-049,ASM-049,0.6453,0.42,Low,Correct
+99,What is the overall objective of an automobile assembly shop?,ASM-050,ASM-050,0.7841,0.5,Medium,Correct
+100,What is the goal of an assembly shop?,ASM-050,ASM-050,0.6955,0.44,Medium,Correct
+101,What is the purpose of the Trim Line in an automotive assembly shop?,TRM-001,TRM-001,0.5664,0.47,Low,Correct
+102,Why is the trim line important in Hyundai assembly?|What happens in the trim line during vehicle build?|How would you describe the trim line to a trainee?,TRM-001,TRM-001,0.8708,0.44,High,Correct
+103,How does the Trim Line support vehicle completion?,TRM-002,TRM-002,0.6743,0.6,Medium,Correct
+104,How does the trim line help completion?|What role does the trim line play?|Describe the trim line workflow.,TRM-002,TRM-002,0.8014,0.47,Medium,Correct
+105,What is the difference between Trim Line 1 and Trim Line 2?,TRM-003,TRM-003,0.7952,0.47,Medium,Correct
+106,How do Trim Line 1 and Trim Line 2 differ in sequence?|Which activities are earlier in Trim Line 1 and which later in Trim Line 2?|How is the work split between the two trim lines?,TRM-003,TRM-003,0.9256,0.55,High,Correct
+107,Why are stations numbered in the Trim Line?,TRM-004,TRM-004,0.5174,0.53,Low,Correct
+108,Why are trim stations numbered?|Purpose of station numbering?|How does station numbering help?,TRM-004,TRM-004,0.8198,0.48,Medium,Correct
+109,What does a critical station mean in trim assembly?,TRM-005,TRM-005,0.6445,0.45,Low,Correct
+110,What makes a station critical in trim assembly?|Why are some stations called critical?|How do critical stations affect quality?,TRM-005,TRM-005,0.8637,0.47,High,Correct
+111,What is an ICS station?,TRM-006,TRM-006,0.7006,0.43,Medium,Correct
+112,What is ICS station?|Explain ICS station.|Why is ICS called internal customer satisfaction?,TRM-006,TRM-006,0.8882,0.46,High,Correct
+113,Why is mounting torque important in trim assembly?,TRM-007,TRM-007,0.5497,0.64,Low,Correct
+114,Why do mounting values matter in trim assembly?|How does torque affect fastening quality?|What happens if torque is not controlled?,TRM-007,TRM-007,0.8707,0.57,High,Correct
+115,What does the term mounting mean in this context?,TRM-008,TRM-008,0.6304,0.58,Low,Correct
+116,Meaning of mounting.|Explain mounting in trim assembly.|What is mounting?,TRM-008,TRM-008,0.7677,0.53,Medium,Correct
+117,Why is station-by-station inspection necessary?,TRM-009,TRM-009,0.5716,0.54,Low,Correct
+118,Why inspect at each station?|Importance of station inspection?|How does inspection help?,TRM-009,TRM-009,0.7794,0.78,Medium,Correct
+119,What is the general flow of operations in the Trim Line?,TRM-010,TRM-010,0.5831,0.63,Low,Correct
+120,How is trim work sequenced?|Describe trim line flow.|What is the assembly sequence?,TRM-010,TRM-010,0.8059,0.53,Medium,Correct
+121,What is the function of a gas spring in the Trim Line?,TRM-011,TRM-011,0.7309,0.49,Medium,Correct
+122,What is the purpose of a gas spring in the boot or hood area?|Why is a gas spring used in this station?|How does a gas spring help the opening mechanism?,TRM-011,TRM-011,0.9479,0.44,High,Correct
+123,Why is a brake booster assembled in the Trim Line?,TRM-012,TRM-012,0.7294,0.49,Medium,Correct
+124,Brake booster purpose.|Why install brake booster?|What does brake booster do?,TRM-012,TRM-012,0.9059,0.49,High,Correct
+125,What is the role of the airbag in trim assembly?,TRM-013,TRM-013,0.6519,0.46,Medium,Correct
+126,Why is an airbag treated as a safety-critical part?|What role does the airbag play in trim assembly?|Where is the airbag installed in the Trim Line?,TRM-013,TRM-013,0.924,0.59,High,Correct
+127,Why are quarter glass and quarter garnish installed in the Trim Line?,TRM-014,TRM-014,0.8281,0.48,Medium,Correct
+128,What is quarter glass for?|Why garnish is fitted?|Function of quarter glass.,TRM-014,TRM-014,0.8333,0.5,Medium,Correct
+129,What is the purpose of the fuel door slam bumper?,TRM-015,TRM-015,0.6882,0.47,Medium,Correct
+130,Fuel door bumper purpose.|Why use slam bumper?|Function of fuel door bumper.,TRM-015,TRM-015,0.9027,0.48,High,Correct
+131,Why is the fuel release cable shutter system installed?,TRM-016,TRM-016,0.805,0.53,Medium,Correct
+132,Purpose of fuel release cable.|What is shutter system?|Why fuel release cable is fitted.,TRM-016,TRM-016,0.8984,0.54,High,Correct
+133,What is the function of the ABS system wiring in the Trim Line?,TRM-017,TRM-017,0.6671,0.71,Medium,Correct
+134,Purpose of ABS wiring.|Why is ABS wiring installed?|What does ABS wiring do?,TRM-017,TRM-017,0.8862,0.51,High,Correct
+135,Why is the accelerator cable fitted in the Trim Line?,TRM-018,TRM-018,0.7651,0.43,Medium,Correct
+136,What does accelerator cable do?|Why install accelerator cable?|Function of accelerator cable.,TRM-018,TRM-018,0.9285,0.43,High,Correct
+137,What is the significance of the shock absorber installation at the rear?,TRM-019,TRM-019,0.7487,0.41,Medium,Correct
+138,Why shock absorber is installed.|Purpose of shock absorber.|Function of shock absorber.,TRM-019,TRM-019,0.9157,0.38,High,Correct
+139,Why is the hood pad fixed under the bonnet door?,TRM-020,TRM-020,0.7386,0.36,Medium,Correct
+140,Purpose of hood pad.|Why hood pad is fitted?|What does hood pad do?,TRM-020,TRM-020,0.9122,0.47,High,Correct
+141,What is done at T101 in Trim Line 1?,TRM-021,TRM-021,0.6507,0.44,Medium,Correct
+142,What happens at T101?|Explain T101 station.|Describe T101 operation.,TRM-021,TRM-021,0.831,0.43,Medium,Correct
+143,Why is T101 considered an early preparation station?,TRM-022,TRM-022,0.7794,0.42,Medium,Correct
+144,Why T101 is important?|Purpose of T101.|What is the importance of T101?,TRM-022,TRM-022,0.6789,0.41,Medium,Correct
+145,What is the main purpose of T102 in Trim Line 1?,TRM-023,TRM-023,0.6699,0.4,Medium,Correct
+146,Explain T102.|What happens in T102?|Describe T102 station.,TRM-023,TRM-023,0.7348,0.38,Medium,Correct
+147,Why does T102 have model-specific variation?,TRM-024,TRM-024,0.7052,0.38,Medium,Correct
+148,Why T102 changes by model?|How does T102 differ by model?|What causes variation at T102?,TRM-024,TRM-024,0.8503,0.47,High,Correct
+149,What is installed at T103?,TRM-025,TRM-025,0.6553,0.46,Medium,Correct
+150,What is done at T103?|Describe T103.|Explain T103 station.,TRM-025,TRM-025,0.8027,0.46,Medium,Correct
+151,What happens from T104 to T106?,TRM-026,TRM-026,0.689,0.58,Medium,Correct
+152,What happens in T104 to T106?|Describe T104 to T106.|Why are doors removed?,TRM-026,TRM-026,0.8616,0.44,High,Correct
+153,What is the purpose of the door lining process between T107 and T108?,TRM-027,TRM-027,0.7964,0.41,Medium,Correct
+154,What is door lining?|Why is door lining done?|Explain T107 to T108.,TRM-027,TRM-027,0.8295,0.41,Medium,Correct
+155,Why is foam placed in the dashboard at T107 to T108?,TRM-028,TRM-028,0.6884,0.39,Medium,Correct
+156,Why foam is used in dashboard?|Purpose of dashboard foam?|What does foam do in dashboard?,TRM-028,TRM-028,0.839,0.41,Medium,Correct
+157,What is performed at T109 and T110?,TRM-029,TRM-029,0.5331,0.41,Low,Correct
+158,Describe T109 and T110.|What happens at T109/T110?|Explain dashboard control station.,TRM-029,TRM-029,0.8182,0.41,Medium,Correct
+159,Why are torque values important at T109 and T110?,TRM-030,TRM-030,0.6195,0.48,Low,Correct
+160,Why torque at T109/T110?|Importance of torque in T109/T110?|How does torque affect this station?,TRM-030,TRM-030,0.817,0.47,Medium,Correct
+161,What is done at T111 to T113?,TRM-031,TRM-031,0.6205,0.44,Low,Correct
+162,What happens at T111 to T113?|Describe T111 to T113.|Explain these stations.,TRM-031,TRM-031,0.8316,0.44,Medium,Correct
+163,What is the torque level for airbag mounting at T111 to T113?,TRM-032,TRM-032,0.6492,0.35,Low,Correct
+164,What torque is used for airbag mounting?|How much torque in T111 to T113?|Airbag torque value.,TRM-032,TRM-032,0.8042,0.43,Medium,Correct
+165,Why is T113 called the Brake Booster Assembly station?,TRM-033,TRM-033,0.8476,0.59,Medium,Correct
+166,Why T113 is called brake booster assembly?|What makes T113 special?|Explain T113 naming.,TRM-033,TRM-033,0.8615,0.43,High,Correct
+167,What is the torque for the brake booster fixing?,TRM-034,TRM-034,0.8013,0.41,Medium,Correct
+168,What torque is used for brake booster?|Brake booster fixing torque?|How much torque for the brake booster?,TRM-034,TRM-034,0.9078,0.38,High,Correct
+169,What operation is carried out at T114?,TRM-035,TRM-035,0.3969,0.41,Low,Correct
+170,What is the Shower Process in the Trim Line?|Why is T114 considered important?|What work is performed at the Shower Process station?,TRM-035,TRM-035,0.8722,0.46,High,Correct
+171,Why is T114 called a critical and ICS station?,TRM-036,TRM-036,0.6832,0.41,Medium,Correct
+172,Why T114 is critical?|Why T114 is an ICS station?|Importance of T114.,TRM-036,TRM-036,0.7926,0.38,Medium,Correct
+173,What is assembled at T115?,TRM-037,TRM-037,0.6121,0.42,Low,Correct
+174,What happens at T115?|Describe T115.|Explain T115 station.,TRM-037,TRM-037,0.7951,0.38,Medium,Correct
+175,What torque is used for the clutch pedal mounting at T115?,TRM-038,TRM-038,0.7544,0.39,Medium,Correct
+176,What torque is used for clutch pedal?|Clutch pedal torque value?|How much torque at T115?,TRM-038,TRM-038,0.861,0.43,High,Correct
+177,What is done at T116?,TRM-039,TRM-039,0.6123,0.4,Low,Correct
+178,Describe T116.|What happens at T116?|Explain T116 station.,TRM-039,TRM-039,0.8124,0.37,Medium,Correct
+179,Why is emblem sticking performed at T116?,TRM-040,TRM-040,0.6446,0.37,Low,Correct
+180,Why emblem is stuck?|Purpose of emblem sticking?|What is the reason for logos?,TRM-040,TRM-040,0.8246,0.38,Medium,Correct
+181,What is installed at T117?,TRM-041,TRM-041,0.6369,0.36,Low,Correct
+182,Describe T117.|What is installed at T117?|Explain T117 station.,TRM-041,TRM-041,0.8205,0.43,Medium,Correct
+183,Why is the torque lower at T117?,TRM-042,TRM-042,0.5989,0.41,Low,Correct
+184,Why is T117 torque low?|Purpose of low torque at T117?|How is T117 different?,TRM-042,TRM-042,0.8899,0.41,High,Correct
+185,What happens at T118?,TRM-043,TRM-043,0.6502,0.41,Medium,Correct
+186,Explain T118.|What happens at T118?|Describe T118 station.,TRM-043,TRM-043,0.8236,0.39,Medium,Correct
+187,Why is T118 important for rear-end completion?,TRM-044,TRM-044,0.8003,0.4,Medium,Correct
+188,Why is T118 important?|What makes T118 significant?|How does T118 affect rear end?,TRM-044,TRM-044,0.8214,0.39,Medium,Correct
+189,What is performed at T119?,TRM-045,TRM-045,0.6126,0.34,Low,Correct
+190,Describe T119.|What happens at T119?|Explain T119 station.,TRM-045,TRM-045,0.8149,0.47,Medium,Correct
+191,Why is some work at T119 done without machine tightening?,TRM-046,TRM-046,0.6033,0.52,Low,Correct
+192,Why manual tightening at T119?|Why no machine tightening?|Purpose of manual fitment.,TRM-046,TRM-046,0.7876,0.48,Medium,Correct
+193,What is handled at T120?,TRM-047,TRM-047,0.6533,0.55,Medium,Correct
+194,What happens at T120?|Describe T120.|Explain T120 station.,TRM-047,TRM-047,0.7948,0.42,Medium,Correct
+195,Why is the clutch tube assembly relevant in trim work?,TRM-048,TRM-048,0.773,0.39,Medium,Correct
+196,Why clutch tube assembly matters?|Function of clutch tube at T120?|What is the purpose of clutch tube assembly?,TRM-048,TRM-048,0.9433,0.4,High,Correct
+197,What is assembled at T121?,TRM-049,TRM-049,0.6309,0.45,Low,Correct
+198,Describe T121.|What happens at T121?|Explain T121 station.,TRM-049,TRM-049,0.8097,0.43,Medium,Correct
+199,Why is quarter end glass mounting important?,TRM-050,TRM-050,0.8695,0.52,High,Correct
+200,Importance of quarter end glass.|Why glass mounting matters?|Purpose of quarter end glass.,TRM-050,TRM-050,0.9342,0.51,High,Correct
+201,What is the purpose of T122?,TRM-051,TRM-051,0.628,0.49,Low,Correct
+202,Describe T122.|What happens at T122?|Why is T122 used?,TRM-051,TRM-051,0.8183,0.53,Medium,Correct
+203,Why is the transmission bracket mounted at the bonnet area?,TRM-052,TRM-052,0.7363,0.52,Medium,Correct
+204,Why mount transmission bracket?|Purpose of transmission bracket.|Function of transmission bracket.,TRM-052,TRM-052,0.8611,0.51,High,Correct
+205,What is done at T123?,TRM-053,TRM-053,0.6123,0.48,Low,Correct
+206,Explain T123.|What happens at T123?|Describe T123 station.,TRM-053,TRM-053,0.8124,0.48,Medium,Correct
+207,Why are airbags fixed at the front doors in T123?,TRM-054,TRM-054,0.7121,0.64,Medium,Correct
+208,Why airbags at front doors?|Purpose of front door airbag placement?|Function of airbags in T123.,TRM-054,TRM-054,0.8687,0.53,High,Correct
+209,Where is the fuel tank cover door fixed in Trim Line 1?,TRM-055,TRM-055,0.7788,0.57,Medium,Correct
+210,Where is the fuel tank cover door fitted?|Which station handles the fuel tank cover door?|How does the fuel tank cover door vary by model?,TRM-055,TRM-055,0.9494,0.47,High,Correct
+211,How does the gas spring attachment differ between models?,TRM-056,TRM-056,0.7315,0.55,Medium,Correct
+212,How does gas spring vary?|Which models use gas spring?|Gas spring by model.,TRM-056,TRM-056,0.8549,0.51,High,Correct
+213,What is the difference in quarter glass fitting across models?,TRM-057,TRM-057,0.745,0.58,Medium,Correct
+214,How does quarter glass fitment change by model?|Why do quarter glass details differ across vehicles?|What is the model difference for quarter glass?,TRM-057,TRM-057,0.9041,0.52,High,Correct
+215,Why is Nios sometimes called Grand i10?,TRM-058,TRM-058,0.6959,0.68,Medium,Correct
+216,Why is Nios called Grand i10?|What is the relation between Nios and Grand i10?|Explain Nios naming.,TRM-058,TRM-058,0.8934,0.53,High,Correct
+217,What is done at T202 in Trim Line 2?,TRM-059,TRM-059,0.6547,0.5,Medium,Correct
+218,Describe T202.|What happens at T202?|Explain T202 station.,TRM-059,TRM-059,0.7631,0.54,Medium,Correct
+219,What is unique about T203?,TRM-060,TRM-060,0.6609,0.52,Medium,Correct
+220,Why is T203 special?|What happens at T203?|Describe T203 station.,TRM-060,TRM-060,0.8715,0.49,High,Correct
+221,What is installed at T204?,TRM-061,TRM-061,0.6128,0.44,Low,Correct
+222,Explain T204.|What happens at T204?|Describe T204 station.,TRM-061,TRM-061,0.8158,0.61,Medium,Correct
+223,What is the purpose of the headline installation at T205?,TRM-062,TRM-062,0.7294,0.5,Medium,Correct
+224,What is headline?|Why is headline fixed?|Explain T205 station.,TRM-062,TRM-062,0.7885,0.44,Medium,Correct
+225,What is done at T206?,TRM-063,TRM-063,0.6313,0.43,Low,Correct
+226,Describe T206.|What happens at T206?|Explain T206 station.,TRM-063,TRM-063,0.812,0.38,Medium,Correct
+227,What is the function of T207?,TRM-064,TRM-064,0.6929,0.51,Medium,Correct
+228,What is T207 for?|Explain T207.|Describe T207 station.,TRM-064,TRM-064,0.8806,0.47,High,Correct
+229,Why is T208 important?,TRM-065,TRM-065,0.6857,0.41,Medium,Correct
+230,Why is T208 important?|What happens at T208?|Describe T208 station.,TRM-065,TRM-065,0.8845,0.46,High,Correct
+231,What is special about T209?,TRM-066,TRM-066,0.513,0.4,Low,Correct
+232,Why is T209 considered an ICS station?|What is installed at T209?|What makes T209 important for quality?,TRM-066,TRM-066,0.8647,0.45,High,Correct
+233,What is assembled at T210?,TRM-067,TRM-067,0.6142,0.41,Low,Correct
+234,Describe T210.|What happens at T210?|Explain T210 station.,TRM-067,TRM-067,0.8089,0.37,Medium,Correct
+235,Why are front seat belts installed at T210?,TRM-068,TRM-068,0.6934,0.47,Medium,Correct
+236,Why seat belts at T210?|Purpose of seat belt fitting at T210?|What is the role of T210 seat belts?,TRM-068,TRM-068,0.9289,0.45,High,Correct
+237,What is done at T211?,TRM-069,TRM-069,0.6313,0.43,Low,Correct
+238,Describe T211.|What happens at T211?|Explain T211 station.,TRM-069,TRM-069,0.812,0.42,Medium,Correct
+239,What is installed at T212?,TRM-070,TRM-070,0.6789,0.62,Medium,Correct
+240,What is installed at T212?|Describe T212.|Explain T212 station.,TRM-070,TRM-070,0.8085,0.53,Medium,Correct
+241,What is performed at T213 and T214?,TRM-071,TRM-071,0.5836,1.52,Low,Correct
+242,Describe T213 and T214.|What is done at T213/T214?|Explain these stations.,TRM-071,TRM-071,0.7781,0.51,Medium,Correct
+243,How does T213 to T214 differ for i20 and Grand i10 or Nios?,TRM-072,TRM-072,0.6914,0.41,Medium,Correct
+244,How do T213 and T214 vary by model?|Why do some models have different fittings at T213 and T214?|What changes between i20 and Nios at these stations?,TRM-072,TRM-072,0.8382,0.43,Medium,Correct
+245,What is the purpose of T215?,TRM-073,TRM-073,0.6003,0.43,Low,Correct
+246,Describe T215.|What happens at T215?|Why is T215 important?,TRM-073,TRM-073,0.8194,0.42,Medium,Correct
+247,Why is tail light tightening important at T215?,TRM-074,TRM-074,0.7202,0.42,Medium,Correct
+248,Why tighten tail light?|Purpose of tail light tightening?|What is the importance of T215 tail light work?,TRM-074,TRM-074,0.911,0.45,High,Correct
+249,What is special about T216 to T218?,TRM-075,TRM-075,0.5965,0.45,Low,Correct
+250,Describe T216 to T218.|What happens at T216/T217/T218?|Why are these stations important?,TRM-075,TRM-075,0.7805,0.51,Medium,Correct
+251,What is installed at T219?,TRM-076,TRM-076,0.6325,0.5,Low,Correct
+252,Describe T219.|What happens at T219?|Explain T219 station.,TRM-076,TRM-076,0.8152,0.52,Medium,Correct
+253,What is done at T220?,TRM-077,TRM-077,0.6313,0.58,Low,Correct
+254,Describe T220.|What happens at T220?|Explain T220 station.,TRM-077,TRM-077,0.812,0.53,Medium,Correct
+255,What is fitted at T221?,TRM-078,TRM-078,0.6307,0.62,Low,Correct
+256,Describe T221.|What happens at T221?|Explain T221 station.,TRM-078,TRM-078,0.8084,0.56,Medium,Correct
+257,What is assembled at T222 and T223?,TRM-079,TRM-079,0.6036,0.47,Low,Correct
+258,Describe T222 and T223.|What happens at T222/T223?|Explain these stations.,TRM-079,TRM-079,0.7743,0.44,Medium,Correct
+259,What is the function of the bonnet stand?,TRM-080,TRM-080,0.7973,0.5,Medium,Correct
+260,What is the role of the bonnet stand in early trim work?|Why is the bonnet stand used?|How does the bonnet stand help the station?,TRM-080,TRM-080,0.9546,0.45,High,Correct
+261,Why is the protection cover placed for safety?,TRM-081,TRM-081,0.7004,0.43,Medium,Correct
+262,Purpose of protection cover.|Why use protection cover?|What is the role of protection cover?,TRM-081,TRM-081,0.8641,0.38,High,Correct
+263,What is the purpose of lining wire?,TRM-082,TRM-082,0.8223,0.37,Medium,Correct
+264,Why lining wire is used?|Function of lining wire?|Purpose of lining wire.,TRM-082,TRM-082,0.9262,0.39,High,Correct
+265,Why are some components mounted rather than simply placed?,TRM-083,TRM-083,0.5989,0.39,Low,Correct
+266,Why mounting is done?|What is the reason for mounting?|Explain mounting importance.,TRM-083,TRM-083,0.728,0.38,Medium,Correct
+267,What is the purpose of a latch in the boot area?,TRM-084,TRM-084,0.6701,0.38,Medium,Correct
+268,Function of latch.|Why latch is fitted?|Purpose of boot latch.,TRM-084,TRM-084,0.8331,0.38,Medium,Correct
+269,Why are door handles fitted in the Trim Line?,TRM-085,TRM-085,0.6872,0.45,Medium,Correct
+270,Purpose of door handle.|Why fit door handles?|Function of door handle.,TRM-085,TRM-085,0.8223,0.43,Medium,Correct
+271,What is the role of the roof assist handle?,TRM-086,TRM-086,0.7965,0.43,Medium,Correct
+272,Purpose of roof assist handle.|Why roof handle is fitted?|Function of roof handle.,TRM-086,TRM-086,0.8764,0.41,High,Correct
+273,Why is a luggage light installed?,TRM-087,TRM-087,0.7613,0.48,Medium,Correct
+274,Purpose of luggage light.|Why install luggage light?|Function of luggage light.,TRM-087,TRM-087,0.8872,0.78,High,Correct
+275,What is the purpose of the impact liner?,TRM-088,TRM-088,0.8415,0.95,Medium,Correct
+276,Why impact liner is used?|Purpose of impact liner?|Function of impact liner.,TRM-088,TRM-088,0.9346,0.49,High,Correct
+277,Why is the reserve tank installed near the bonnet?,TRM-089,TRM-089,0.4771,0.41,Low,Correct
+278,Purpose of reservoir tank.|Why reservoir tank is fitted?|Function of reservoir tank.,TRM-089,TRM-089,0.8897,0.37,High,Correct
+279,What is the significance of the air tag in the bumper area?,TRM-090,TRM-090,0.7368,0.37,Medium,Correct
+280,Purpose of air tag.|Why air tag is fitted?|Function of air tag.,TRM-090,TRM-090,0.9048,0.43,High,Correct
+281,Why is the alarm burglar fitted at the bonnet?,TRM-091,TRM-091,0.7847,0.48,Medium,Correct
+282,Purpose of alarm burglar.|Why is alarm burglar fitted?|Function of alarm burglar.,TRM-091,TRM-091,0.9338,0.51,High,Correct
+283,What is the purpose of a rear seat holder?,TRM-092,TRM-092,0.8736,0.44,High,Correct
+284,What is rear seat holder?|Why rear seat holder is used?|Function of rear seat holder.,TRM-092,TRM-092,0.948,0.43,High,Correct
+285,Why is the trash pad fixed to the dashboard?,TRM-093,TRM-093,0.768,0.38,Medium,Correct
+286,Purpose of trash pad.|Why trash pad is fixed?|Function of trash pad.,TRM-093,TRM-093,0.9286,0.45,High,Correct
+287,What is the function of the A pillar in later trim work?,TRM-094,TRM-094,0.6847,0.45,Medium,Correct
+288,Purpose of A pillar.|Why A pillar is fitted?|What does A pillar do?,TRM-094,TRM-094,0.8193,0.51,Medium,Correct
+289,How can a station be checked for quality during trim assembly?,TRM-095,TRM-095,0.5468,0.48,Low,Correct
+290,How do you check quality at a trim station?|What should be verified during trim station inspection?|What makes a station quality check effective?,TRM-095,TRM-095,0.89,0.44,High,Correct
+291,Why is alignment important for door lining and dashboard components?,TRM-096,TRM-096,0.6352,0.68,Low,Correct
+292,Why alignment matters?|How does alignment affect quality?|Importance of alignment.,TRM-096,TRM-096,0.7904,0.6,Medium,Correct
+293,What quality issue can occur if a brake booster is not installed correctly?,TRM-097,TRM-097,0.6798,0.47,Medium,Correct
+294,What if brake booster is wrong?|Brake booster defect risk?|How does poor brake booster fit affect quality?,TRM-097,TRM-097,0.8762,0.45,High,Correct
+295,How can poor airbag fitting affect vehicle quality?,TRM-098,TRM-098,0.6648,0.47,Medium,Correct
+296,Effect of poor airbag fitting?|Airbag quality issue?|What happens if airbag is wrongly fixed?,TRM-098,TRM-098,0.8347,0.49,Medium,Correct
+297,Why should fuel door components be inspected carefully?,TRM-099,TRM-099,0.6129,0.44,Low,Correct
+298,Why inspect fuel door?|Fuel door quality check?|How to check fuel door fitment?,TRM-099,TRM-099,0.8459,0.45,Medium,Correct
+299,What is a common quality concern for seat belts and latches?,TRM-100,TRM-100,0.6705,0.41,Medium,Correct
+300,Seat belt quality issue?|Latch defect concern?|What quality problem can happen?,TRM-100,TRM-100,0.7708,0.39,Medium,Correct
+301,Why is torque verification important for mounting points?,TRM-101,TRM-101,0.6896,0.38,Medium,Correct
+302,Why verify torque?|Importance of torque check?|How should mounting torque be checked?,TRM-101,TRM-101,0.7478,0.4,Medium,Correct
+303,How can model-specific variation create quality risk?,TRM-102,TRM-102,0.7092,0.52,Medium,Correct
+304,Model variation risk?|Why variant tracking matters?|How does model difference affect quality?,TRM-102,TRM-102,0.7456,0.46,Medium,Correct
+305,What is the purpose of checking lights and mirrors at the later stations?,TRM-103,TRM-103,0.5265,0.47,Low,Correct
+306,Why inspect lights?|How to check lighting parts?|What is the purpose of lighting inspection?,TRM-103,TRM-103,0.7944,0.42,Medium,Correct
+307,How does the document show that customer-visible parts need special attention?,TRM-104,TRM-104,0.7736,0.39,Medium,Correct
+308,Why visible parts need inspection?|How are visible parts handled?|What does the document imply about visible components?,TRM-104,TRM-104,0.854,0.45,High,Correct
+309,Why is safety emphasized in the early Trim Line stations?,TRM-105,TRM-105,0.7693,0.36,Medium,Correct
+310,Why is safety emphasized early in the Trim Line?|How does the early trim workflow support safety?|What safety actions are important at the start of trim assembly?,TRM-105,TRM-105,0.9336,0.39,High,Correct
+311,What is the role of protection covers in trim operations?,TRM-106,TRM-106,0.7242,0.43,Medium,Correct
+312,Why protection cover is used?|Function of protection cover?|How does it improve safety?,TRM-106,TRM-106,0.8234,0.38,Medium,Correct
+313,Why should airbags be treated as safety-critical parts?,TRM-107,TRM-107,0.7108,0.39,Medium,Correct
+314,Why airbags are critical?|How should airbags be handled?|What makes airbags safety-critical?,TRM-107,TRM-107,0.8586,0.41,High,Correct
+315,What safety concern is connected with brake-related components?,TRM-108,TRM-108,0.6631,0.43,Medium,Correct
+316,Why brake parts are safety-critical?|What is the safety concern with brake components?|How does brake work affect safety?,TRM-108,TRM-108,0.878,0.42,High,Correct
+317,Why should seat belts be installed carefully?,TRM-109,TRM-109,0.6951,0.36,Medium,Correct
+318,Why seat belts need careful installation?|What makes seat belts important?|How should seat belts be fitted?,TRM-109,TRM-109,0.9255,0.38,High,Correct
+319,What does it mean that a station is called a mounting station?,TRM-110,TRM-110,0.7063,0.45,Medium,Correct
+320,Meaning of mounting station?|Explain mounting station.|What is a mounting station?,TRM-110,TRM-110,0.8284,0.63,Medium,Correct
+321,Why is the trim line considered an integration line?,TRM-111,TRM-111,0.7249,0.48,Medium,Correct
+322,Why is trim line an integration line?|What makes it an integration line?|How does trim line integrate systems?,TRM-111,TRM-111,0.848,0.52,Medium,Correct
+323,What role does sequence play in trim assembly?,TRM-112,TRM-112,0.6076,0.57,Low,Correct
+324,Why sequence matters?|Role of sequence?|How does process sequence affect assembly?,TRM-112,TRM-112,0.7727,0.46,Medium,Correct
+325,Why do some stations use low torque while others use high torque?,TRM-113,TRM-113,0.7445,0.43,Medium,Correct
+326,Why torque varies by station?|How do torque values differ?|What causes low or high torque?,TRM-113,TRM-113,0.8036,0.67,Medium,Correct
+327,What is the significance of visible customer features in the trim line?,TRM-114,TRM-114,0.6892,0.5,Medium,Correct
+328,Why visible features matter?|What is the significance of customer-visible features?|How do they affect quality?,TRM-114,TRM-114,0.8559,0.46,High,Correct
+329,How would you explain the trim line to a new trainee?,TRM-115,TRM-115,0.7443,0.44,Medium,Correct
+330,How would you explain the Trim Line to a new trainee?|What would you say about the Trim Line in onboarding?|How do you describe the Trim Line to a beginner?,TRM-115,TRM-115,0.8953,0.48,High,Correct
+331,What would you say is the most important quality mindset in trim assembly?,TRM-116,TRM-116,0.7449,0.42,Medium,Correct
+332,What is the quality mindset in trim assembly?|How do you describe good trim assembly quality?|What mindset is needed at a trim station?,TRM-116,TRM-116,0.8748,0.45,High,Correct
+333,Why should an operator understand model differences in the Trim Line?,TRM-117,TRM-117,0.7815,0.41,Medium,Correct
+334,Why should an operator understand model differences in the Trim Line?|How does model variation affect the operator?|What is the importance of model knowledge in trim assembly?,TRM-117,TRM-117,0.9193,0.5,High,Correct
+335,How would you describe the value of an ICS station?,TRM-118,TRM-118,0.7237,0.47,Medium,Correct
+336,How would you explain the value of an ICS station?|Why are ICS stations important for production?|What makes an ICS station different in practice?,TRM-118,TRM-118,0.9061,0.48,High,Correct
+337,Why is the Trim Line considered a cross-functional process?,TRM-119,TRM-119,0.8344,0.5,Medium,Correct
+338,Why is the Trim Line considered a cross-functional process?|How is trim assembly cross-functional?|Describe the cross-functional nature of trim assembly.,TRM-119,TRM-119,0.9292,0.48,High,Correct
+339,What is the main lesson from the Trim Line document for a fresh engineer?,TRM-120,TRM-120,0.6922,0.44,Medium,Correct
+340,What lesson does the Trim Line document teach an engineer?|How would an engineer interpret the Trim Line?|What is the engineering takeaway from this process?,TRM-120,TRM-120,0.8563,0.41,High,Correct
+341,What is the purpose of the front panel rubber in the early stations?,TRM-121,TRM-121,0.8101,0.49,Medium,Correct
+342,Front panel rubber purpose?|Why is front panel rubber placed?|What does front panel rubber do?,TRM-121,TRM-121,0.9643,0.45,High,Correct
+343,Why is the boot door area treated as a special fitment zone?,TRM-122,TRM-122,0.7622,0.61,Medium,Correct
+344,Why boot door area matters?|What makes boot door a special zone?|Boot area fitment purpose.,TRM-122,TRM-122,0.8862,0.52,High,Correct
+345,What is the role of the multi-box connector snap?,TRM-123,TRM-123,0.865,0.44,High,Correct
+346,Purpose of multi-box connector snap?|What does connector snap do?|Why connect multi-box snap?,TRM-123,TRM-123,0.9335,0.42,High,Correct
+347,Why is the fuse box bolt mounted in some model-specific stations?,TRM-124,TRM-124,0.769,0.4,Medium,Correct
+348,Purpose of fuse box bolt?|Why mount fuse box bolt?|What does fuse box bolt do?,TRM-124,TRM-124,0.9236,0.45,High,Correct
+349,What is the significance of sensor bolts in the dashboard assembly?,TRM-125,TRM-125,0.7454,0.42,Medium,Correct
+350,Purpose of sensor bolt?|Why sensor bolt is used?|What does sensor bolt do?,TRM-125,TRM-125,0.9131,0.39,High,Correct
+351,Why is the rear cuiper hose wire connected in some models?,TRM-126,TRM-126,0.834,0.42,Medium,Correct
+352,Why connect rear cuiper hose wire?|Purpose of rear cuiper hose wire?|What does it do?,TRM-126,TRM-126,0.8949,0.37,High,Correct
+353,What is the role of the license plate sensor?,TRM-127,TRM-127,0.8818,0.36,High,Correct
+354,Purpose of license plate sensor?|Why license plate sensor is fitted?|Function of license plate sensor.,TRM-127,TRM-127,0.9676,0.36,High,Correct
+355,What is the function of the bush fitted for rear doors?,TRM-128,TRM-128,0.6857,0.35,Medium,Correct
+356,Purpose of bush?|Why bush is fitted?|What does bush do?,TRM-128,TRM-128,0.8266,0.33,Medium,Correct
+357,Why is the front air tag mounted for the bumpers?,TRM-129,TRM-129,0.8128,0.38,Medium,Correct
+358,Why front air tag is fitted?|Purpose of front air tag?|What is the role of front air tag?,TRM-129,TRM-129,0.9524,0.39,High,Correct
+359,How does the AC expansion wire fit into the trim process?,TRM-130,TRM-130,0.816,0.39,Medium,Correct
+360,What is AC expansion wire?|Why AC expansion wire is fitted?|Purpose of AC expansion wire.,TRM-130,TRM-130,0.9569,0.51,High,Correct
+361,Why should operators handle wiring assemblies carefully?,TRM-131,TRM-131,0.5957,0.57,Low,Correct
+362,How to handle wiring?|Why careful wiring handling matters?|What is the operator concern with wiring?,TRM-131,TRM-131,0.8547,0.47,High,Correct
+363,What is the importance of keeping the work area organized during trim assembly?,TRM-132,TRM-132,0.5833,0.4,Low,Correct
+364,Why work area organization matters?|How should the station be organized?|What is the purpose of station organization?,TRM-132,TRM-132,0.808,0.37,Medium,Correct
+365,Why should hidden fasteners be checked as well as visible ones?,TRM-133,TRM-133,0.6939,0.41,Medium,Correct
+366,Why check hidden fasteners?|What is the purpose of checking hidden fasteners?|How do hidden fasteners affect quality?,TRM-133,TRM-133,0.8628,0.45,High,Correct
+367,How does good fit and finish affect customer perception?,TRM-134,TRM-134,0.7526,0.4,Medium,Correct
+368,How does fit and finish affect perception?|Why fit and finish is important?|Effect of fit and finish.,TRM-134,TRM-134,0.9379,0.42,High,Correct
+369,What would you tell a visitor about why the Trim Line is important?,TRM-135,TRM-135,0.6643,0.4,Medium,Correct
+370,How would you explain the Trim Line to a visitor?|How do you describe the Trim Line to a visitor?|Why is the Trim Line important to a plant tour?,TRM-135,TRM-135,0.8192,0.43,Medium,Correct
+371,What makes the Trim Line different from a simple parts-fitting process?,TRM-136,TRM-136,0.8318,0.39,Medium,Correct
+372,What makes the Trim Line different from a simple parts-fitting process?|How is trim assembly different from basic assembly?|Why is trim assembly more than fitting parts?,TRM-136,TRM-136,0.9148,0.4,High,Correct
+373,How do station names help process communication?,TRM-137,TRM-137,0.6813,0.38,Medium,Correct
+374,Why station names matter?|How do station names help?|What is the purpose of naming stations?,TRM-137,TRM-137,0.878,0.42,High,Correct
+375,Why should torque values be documented in a manufacturing process?,TRM-138,TRM-138,0.5592,0.41,Low,Correct
+376,Why document torque?|Purpose of torque records?|How does torque documentation help?,TRM-138,TRM-138,0.8106,0.39,Medium,Correct
+377,What is the consequence of missing a component at a station?,TRM-139,TRM-139,0.6701,0.41,Medium,Correct
+378,What if a component is missing?|Effect of missing part at station?|How does omission affect quality?,TRM-139,TRM-139,0.7439,0.39,Medium,Correct
+379,Why is the sequence of electrical and mechanical fitting important?,TRM-140,TRM-140,0.6602,0.37,Medium,Correct
+380,Why sequence matters for electrical and mechanical work?|How does installation order affect quality?|What is the value of fitting sequence?,TRM-140,TRM-140,0.8675,0.5,High,Correct
+381,What is the purpose of the rear seat belt station in Trim Line 2?,TRM-141,TRM-141,0.7736,0.54,Medium,Correct
+382,What is the purpose of rear seat belt station?|Explain rear seat belt assembly.|Why rear seat belt is fitted?,TRM-141,TRM-141,0.9527,0.47,High,Correct
+383,Why are roof and door trim items fitted before the next station?,TRM-142,TRM-142,0.7062,0.47,Medium,Correct
+384,Why fit roof and door trim early?|What is the purpose of fitting before next station?|How does sequence help?,TRM-142,TRM-142,0.8264,0.42,Medium,Correct
+385,Why should operators avoid forcing components during installation?,TRM-143,TRM-143,0.5964,0.4,Low,Correct
+386,Why not force components?|How should operators install parts?|What is the risk of forcing parts?,TRM-143,TRM-143,0.7785,0.4,Medium,Correct
+387,Why is the bonnet area treated carefully during assembly?,TRM-144,TRM-144,0.7704,0.38,Medium,Correct
+388,Why bonnet area is treated carefully?|How should bonnet area be handled?|What is the concern with bonnet area?,TRM-144,TRM-144,0.9464,0.39,High,Correct
+389,Why is it important to track model-specific trim details?,TRM-145,TRM-145,0.6772,0.43,Medium,Correct
+390,Why track model-specific details?|How does model tracking help?|What is the importance of model-specific tracking?,TRM-145,TRM-145,0.9213,0.38,High,Correct
+391,How does the document show that a good trim process depends on both function and appearance?,TRM-146,TRM-146,0.8044,0.45,Medium,Correct
+392,How does trim process balance function and appearance?|Why both function and appearance matter?|What does the document show?,TRM-146,TRM-146,0.8442,0.41,Medium,Correct
+393,How would you answer if asked why trim assembly is important in a vehicle plant?,TRM-147,TRM-147,0.7355,0.41,Medium,Correct
+394,Why is trim assembly important in a vehicle plant?|How would you respond about trim line importance?|Explain the significance of trim assembly.,TRM-147,TRM-147,0.8137,0.4,Medium,Correct
+395,What would you say is the biggest challenge in the Trim Line?,TRM-148,TRM-148,0.7631,0.41,Medium,Correct
+396,What is the biggest challenge in the Trim Line?|How would you explain the main trim line challenge?|Why is trim line work demanding?,TRM-148,TRM-148,0.8719,0.45,High,Correct
+397,What is the significance of the fuel tank lever?,TRM-149,TRM-149,0.8141,0.37,Medium,Correct
+398,Purpose of fuel tank lever?|Why fit fuel tank lever?|What does fuel tank lever do?,TRM-149,TRM-149,0.925,0.37,High,Correct
+399,Why is the brake tube attached in the dashboard area?,TRM-150,TRM-150,0.7023,0.59,Medium,Correct
+400,Why brake tube is attached?|Purpose of brake tube in dashboard?|Function of brake tube.,TRM-150,TRM-150,0.9176,0.42,High,Correct
+401,What makes the smart hood pad system relevant?,TRM-151,TRM-151,0.8313,0.5,Medium,Correct
+402,Why smart hood pad system matters?|What is the purpose of smart hood pad system?|How does it help?,TRM-151,TRM-151,0.937,0.45,High,Correct
+403,What would a quality engineer look for at a tail light station?,TRM-152,TRM-152,0.8107,0.63,Medium,Correct
+404,What does a quality engineer look for at tail light station?|How to inspect tail light station?|Tail light quality check.,TRM-152,TRM-152,0.9275,0.45,High,Correct
+405,Why are finishing parts such as emblem and logos inspected closely?,TRM-153,TRM-153,0.6594,0.51,Medium,Correct
+406,Why inspect emblem and logos?|What is the purpose of emblem inspection?|How does logo fit affect quality?,TRM-153,TRM-153,0.8113,0.49,Medium,Correct
+407,How do process controls improve trim line output?,TRM-154,TRM-154,0.756,0.58,Medium,Correct
+408,How process controls help?|Why process control matters?|What does process control improve?,TRM-154,TRM-154,0.9359,0.56,High,Correct
+409,Why is standardization important in trim assembly?,TRM-155,TRM-155,0.6481,0.63,Low,Correct
+410,Why standardization matters?|What is the importance of standardization?|How does standardization help trim assembly?,TRM-155,TRM-155,0.8444,0.52,Medium,Correct
+411,How does the Trim Line connect to downstream assembly?,TRM-156,TRM-156,0.6341,0.55,Low,Correct
+412,How trim line connects to downstream?|What is the link to later assembly?|Why trim line matters to downstream?,TRM-156,TRM-156,0.8221,0.61,Medium,Correct
+413,Why should a trim line operator understand the purpose of each part?,TRM-157,TRM-157,0.5971,0.86,Low,Correct
+414,Why understand part purpose?|What is the importance of part knowledge?|How does part purpose knowledge help?,TRM-157,TRM-157,0.8682,0.53,High,Correct
+415,How would you define a good trim line operator?,TRM-158,TRM-158,0.758,0.48,Medium,Correct
+416,What makes a good trim line operator?|How do you define a good operator?|Describe an effective trim operator.,TRM-158,TRM-158,0.8802,0.45,High,Correct
+417,What would you say if asked about the role of quality in the Trim Line?,TRM-159,TRM-159,0.7171,0.51,Medium,Correct
+418,What is the role of quality in the Trim Line?|How do you describe quality in trim assembly?|Why does quality matter so much here?,TRM-159,TRM-159,0.861,0.43,High,Correct
+419,Why should operators avoid working hurriedly at critical stations?,TRM-160,TRM-160,0.6036,0.48,Low,Correct
+420,Why avoid hurried work?|How does haste affect quality?|What is the risk of rushing?,TRM-160,TRM-160,0.7387,0.48,Medium,Correct
+421,What is the purpose of the luggage light station in T209?,TRM-161,TRM-161,0.723,0.46,Medium,Correct
+422,Why luggage light at T209?|Purpose of T209 luggage light?|What happens at T209 regarding luggage light?,TRM-161,TRM-161,0.9228,0.45,High,Correct
+423,Why is the roof assist handle installed in T209?,TRM-162,TRM-162,0.8243,0.56,Medium,Correct
+424,Why roof assist handle at T209?|Purpose of roof assist handle?|What is the role of T209 roof assist handle?,TRM-162,TRM-162,0.9543,0.45,High,Correct
+425,How does the fuel door cable support lock functionality?,TRM-163,TRM-163,0.7455,0.48,Medium,Correct
+426,How fuel door cable works?|Purpose of fuel door cable?|Why is fuel door cable important?,TRM-163,TRM-163,0.9222,0.59,High,Correct
+427,Why is the quarter garnish open and close system important?,TRM-164,TRM-164,0.815,0.55,Medium,Correct
+428,Why quarter garnish system matters?|Purpose of quarter garnish open and close system?|How does it function?,TRM-164,TRM-164,0.9309,0.48,High,Correct
+429,What is the relationship between the brake tube and the booster process area?,TRM-165,TRM-165,0.7534,0.95,Medium,Correct
+430,How brake tube relates to booster?|Why brake tube is linked to booster?|Purpose of brake tube in booster process.,TRM-165,TRM-165,0.9132,0.5,High,Correct
+431,Why are handover checks important at the end of the Trim Line?,TRM-166,TRM-166,0.6902,0.51,Medium,Correct
+432,Why handover checks matter?|What is the purpose of end-of-line checks?|How do handover inspections help?,TRM-166,TRM-166,0.8831,0.52,High,Correct
+433,How would you describe the importance of documentation in the Trim Line?,TRM-167,TRM-167,0.7356,0.59,Medium,Correct
+434,Why does documentation matter in the Trim Line?|How would you describe the importance of documentation?|What is the purpose of process documentation?,TRM-167,TRM-167,0.8848,0.49,High,Correct
+435,What is the function of the rear trainer before tail light fitting?,TRM-168,TRM-168,0.7364,0.47,Medium,Correct
+436,Purpose of rear trainer?|Why rear trainer is fitted?|What does rear trainer do?,TRM-168,TRM-168,0.8953,0.44,High,Correct
+437,Why is the Trim Line sometimes called a value-add line?,TRM-169,TRM-169,0.7612,0.43,Medium,Correct
+438,Why trim line is a value-add line?|What does value-add mean in trim assembly?|How is trim line value-added?,TRM-169,TRM-169,0.8938,0.37,High,Correct
+439,What is the purpose of attaching cardboard on the top surface of the car body at T204?,TRM-170,TRM-170,0.684,0.4,Medium,Correct
+440,Why attach cardboard at T204?|Purpose of cardboard attachment?|What does cardboard do at T204?,TRM-170,TRM-170,0.8186,0.48,Medium,Correct
+441,Why are door latches handled carefully during installation?,TRM-171,TRM-171,0.6639,0.44,Medium,Correct
+442,Why door latches need care?|What is the importance of door latch installation?|How should door latches be fitted?,TRM-171,TRM-171,0.9131,0.51,High,Correct
+443,Why should electrical and brake-related work be verified before release?,TRM-172,TRM-172,0.673,0.47,Medium,Correct
+444,Why verify electrical and brake work?|How should these areas be checked?|What is the purpose of final verification?,TRM-172,TRM-172,0.8007,0.66,Medium,Correct
+445,How does the Trim Line show the link between design and assembly?,TRM-173,TRM-173,0.8437,0.5,Medium,Correct
+446,How does trim line show design assembly link?|Why design and assembly are connected?|What is the engineering link?,TRM-173,TRM-173,0.9057,0.42,High,Correct
+447,Why would a supervisor review the work at T114 and T115 carefully?,TRM-174,TRM-174,0.7789,0.47,Medium,Correct
+448,Why review T114 and T115?|What makes these stations important for supervisors?|How should T114 and T115 be reviewed?,TRM-174,TRM-174,0.7691,0.42,Medium,Correct
+449,What is the purpose of the bumper installation in T215?,TRM-175,TRM-175,0.6803,0.42,Medium,Correct
+450,Why bumper installed at T215?|Purpose of bumper installation?|What does bumper installation do?,TRM-175,TRM-175,0.8882,0.42,High,Correct
+451,Why are tail lights installed later in the sequence?,TRM-176,TRM-176,0.7426,0.42,Medium,Correct
+452,Why tail lights later?|Purpose of later tail light installation?|How does sequence affect tail light fitting?,TRM-176,TRM-176,0.9282,0.49,High,Correct
+453,Why do assembly processes often use a station-based approach?,TRM-177,TRM-177,0.7974,0.39,Medium,Correct
+454,Why use station-based approach?|What is the advantage of station-based assembly?|How does it help?,TRM-177,TRM-177,0.8372,0.37,Medium,Correct
+455,How would you explain why some trim stations are called critical?,TRM-178,TRM-178,0.7903,0.48,Medium,Correct
+456,How would you explain why some trim stations are called critical?|Why are certain stations called critical?|What does critical mean in trim assembly?,TRM-178,TRM-178,0.8968,0.42,High,Correct
+457,What knowledge would you highlight in an interview for a trim line role?,TRM-179,TRM-179,0.7641,0.47,Medium,Correct
+458,What knowledge would you highlight in a trim line interview?|How would you answer for a trim line role?|What should you emphasize in a trim interview?,TRM-179,TRM-179,0.8805,0.47,High,Correct
+459,What is the most important takeaway from this document?,TRM-180,TRM-180,0.5945,0.41,Low,Correct
+460,What is the final takeaway from this document?|Why is this document important?|What is the main lesson from the Trim Line?,TRM-180,TRM-180,0.8484,0.42,Medium,Correct
+461,Why does the Trim Line require strong coordination between stations?,TRM-181,TRM-181,0.5598,0.46,Low,Correct
+462,How do stations depend on each other in the Trim Line?|Why is station coordination important?|What happens if one station is delayed or incorrect?,TRM-181,TRM-181,0.7924,0.56,Medium,Correct
+463,What is the main purpose of inspection at critical stations such as T114 and T115?,TRM-182,TRM-182,0.7109,0.52,Medium,Correct
+464,Why inspect T114 and T115 carefully?|What should be checked at T114 and T115?|How do critical stations affect inspection strategy?,TRM-182,TRM-182,0.8433,0.48,Medium,Correct
+465,Why should brake-related components be handled with extra care during Trim Line assembly?,TRM-183,TRM-183,0.6101,0.43,Low,Correct
+466,Why are brake parts safety-critical?|How should brake components be treated in trim assembly?|What risks come from poor brake-related fitment?,TRM-183,TRM-183,0.8066,0.46,Medium,Correct
+467,Why do fuel door details differ across vehicle models in the Trim Line?,TRM-184,TRM-184,0.6067,0.52,Low,Correct
+468,How does fuel door fitment change by model?|Why is fuel door design different across models?|What causes variation in fuel door assembly?,TRM-184,TRM-184,0.8306,0.47,Medium,Correct
+469,What is the likely cause of poor door closure after trim assembly?,TRM-185,TRM-185,0.6345,0.5,Low,Correct
+470,Why might a door not close properly after trim assembly?|What causes door closure issues in the Trim Line?|How do you troubleshoot door fitment problems?,TRM-185,TRM-185,0.8496,0.53,Medium,Correct
+471,What is the likely cause of a fuel door that does not latch correctly after trim assembly?,TRM-186,TRM-186,0.6461,0.51,Low,Correct
+472,Why might the fuel door fail to lock or close properly after trim assembly?,TRM-186,TRM-186,0.7188,0.48,Medium,Correct
+473,What should be checked when a tail light appears misaligned after installation?,TRM-187,TRM-187,0.6613,0.45,Medium,Correct
+474,How would you diagnose a tail light fitment problem at the rear station?,TRM-187,TRM-187,0.6932,0.42,Medium,Correct
+475,What can cause repeated trim panel gaps after assembly?,TRM-188,TRM-188,0.661,0.37,Medium,Correct
+476,Why might a trim panel show uneven gaps after installation?,TRM-188,TRM-188,0.7126,0.38,Medium,Correct
+477,Why might a dashboard component feel loose after trim assembly?,TRM-189,TRM-189,0.715,0.48,Medium,Correct
+478,What would you inspect if a dashboard part feels loose after assembly?,TRM-189,TRM-189,0.7286,0.45,Medium,Correct
+479,What is a common cause of airbag-related rework at trim stations?,TRM-190,TRM-190,0.6342,0.58,Low,Correct
+480,How do airbag installation errors usually appear in the Trim Line?,TRM-190,TRM-190,0.6301,0.5,Low,Correct
+481,Why might a vehicle fail final inspection for missing interior accessories?,TRM-191,TRM-191,0.7346,0.45,Medium,Correct
+482,What causes an interior accessory to be missed in the Trim Line?,TRM-191,TRM-191,0.6213,0.4,Low,Correct
+483,question_primary,record_id,record_id,0.4472,0.39,Low,Correct
+484,question_alt,record_id,record_id,0.4472,0.37,Low,Correct
+485,What is the Chassis Line?,CHS-001,CHS-001,0.6613,0.47,Medium,Correct
+486,Define Chassis Line.|Explain the purpose of the Chassis Line.,CHS-001,CHS-001,0.8691,0.42,High,Correct
+487,How many stations are present in the Chassis Line?,CHS-002,CHS-002,0.5975,0.46,Low,Correct
+488,What is the total number of stations in Chassis Line?|How is the Chassis Line divided?,CHS-002,CHS-002,0.7741,0.43,Medium,Correct
+489,How is the Chassis Line organized?,CHS-003,CHS-003,0.5533,0.43,Low,Correct
+490,Describe the structure of the Chassis Line.|Explain the sections of the Chassis Line.,CHS-003,CHS-003,0.812,0.49,Medium,Correct
+491,Why is the Chassis Line divided into multiple sections?,CHS-004,CHS-004,0.6351,0.38,Low,Correct
+492,Why are different chassis stations used?|What is the benefit of multiple chassis sections?,CHS-004,CHS-004,0.8086,0.38,Medium,Correct
+493,What is the main objective of the Chassis Line?,CHS-005,CHS-005,0.6129,0.51,Low,Correct
+494,What work is performed in the Chassis Line?|Why is the Chassis Line important?,CHS-005,CHS-005,0.747,0.44,Medium,Correct
+495,C101 to C102 - What operation is carried out?,CHS-006,CHS-006,0.6623,0.48,Medium,Correct
+496,What is assembled at C101?|What work is done at C102?,CHS-006,CHS-006,0.7084,0.73,Medium,Correct
+497,What is the purpose of a fuel line?,CHS-007,CHS-007,0.6463,0.49,Low,Correct
+498,Explain the function of the fuel line.|Why is the fuel line important?,CHS-007,CHS-007,0.823,0.39,Medium,Correct
+499,Why should fuel lines be installed carefully?,CHS-008,CHS-008,0.6694,0.42,Medium,Correct
+500,What happens if a fuel line is loose?|Why is fuel line inspection important?,CHS-008,CHS-008,0.8374,0.4,Medium,Correct
+501,C103 to C104 - What component is fixed?,CHS-009,CHS-009,0.7638,0.49,Medium,Correct
+502,What is installed at C103?|Which component is fixed at C104?,CHS-009,CHS-009,0.7904,0.42,Medium,Correct
+503,What is the function of a brake tube?,CHS-010,TRM-150,0.6665,0.43,Medium,Incorrect
+504,Explain the purpose of the brake tube.|Why is a brake tube required?,CHS-010,CHS-010,0.8183,0.41,Medium,Correct
+505,Why are brake tubes important in a vehicle?,CHS-011,CHS-011,0.6339,0.41,Low,Correct
+506,Explain the importance of brake tubes.|What is the purpose of brake tubes?,CHS-011,CHS-011,0.7801,0.5,Medium,Correct
+507,What problems may occur if a brake tube is damaged?,CHS-012,CHS-012,0.6931,0.39,Medium,Correct
+508,Effects of a damaged brake tube.|Brake tube defects.,CHS-012,CHS-012,0.7482,0.39,Medium,Correct
+509,C105 to C108 - What components are installed?,CHS-013,CHS-013,0.6967,0.45,Medium,Correct
+510,What is assembled at C105 to C108?|Which components are installed at C105?,CHS-013,CHS-013,0.8176,0.44,Medium,Correct
+511,What is the function of a heat protector?,CHS-014,CHS-014,0.707,0.44,Medium,Correct
+512,Purpose of a heat protector.|Why are heat protectors used?,CHS-014,CHS-014,0.84,0.46,Medium,Correct
+513,Why are heat protectors necessary in automobiles?,CHS-015,CHS-015,0.6078,0.45,Low,Correct
+514,Importance of heat protectors.|Why install thermal shields?,CHS-015,CHS-015,0.7275,0.68,Medium,Correct
+515,What should be inspected after installing a heat protector?,CHS-016,CHS-016,0.7258,0.49,Medium,Correct
+516,Inspection after heat protector installation.|How is a heat protector checked?,CHS-016,CHS-016,0.8546,0.52,High,Correct
+517,What operation is performed at C109 to C111?,CHS-017,CHS-017,0.7461,0.55,Medium,Correct
+518,What is assembled at C109?|Which component is installed at C109 to C111?,CHS-017,CHS-017,0.8232,0.48,Medium,Correct
+519,What is the purpose of the fuel tank?,CHS-018,TRM-149,0.6969,0.45,Medium,Incorrect
+520,Function of the fuel tank.|Why is a fuel tank required?,CHS-018,CHS-018,0.8128,0.43,Medium,Correct
+521,Why should the fuel tank be securely mounted?,CHS-019,CHS-019,0.7146,0.41,Medium,Correct
+522,Importance of fuel tank mounting.|Why inspect fuel tank installation?,CHS-019,CHS-019,0.8695,0.42,High,Correct
+523,What problems may occur if the fuel tank is improperly installed?,CHS-020,CHS-020,0.6808,0.46,Medium,Correct
+524,Fuel tank installation defects.|Problems caused by incorrect fuel tank installation.,CHS-020,CHS-020,0.8477,0.6,Medium,Correct
+525,What operation is performed at C112?,CHS-021,CHS-021,0.5888,0.49,Low,Correct
+526,What is installed at C112?|Which operation is carried out at C112?,CHS-021,CHS-021,0.7499,0.45,Medium,Correct
+527,What is the purpose of the filler neck?,CHS-022,CHS-022,0.7092,0.43,Medium,Correct
+528,Explain the function of the filler neck.|Why is a filler neck required?,CHS-022,CHS-022,0.8463,0.5,Medium,Correct
+529,What operations are performed at C113?,CHS-023,CHS-023,0.5603,0.42,Low,Correct
+530,What components are assembled at C113?|Describe the operations at C113.,CHS-023,CHS-023,0.7179,0.4,Medium,Correct
+531,What is the function of the shock absorber?,CHS-024,CHS-024,0.7987,0.4,Medium,Correct
+532,Explain the purpose of the shock absorber.|Why is a shock absorber important?,CHS-024,CHS-024,0.8666,0.62,High,Correct
+533,What is the purpose of the fender insulator and washer hose?,CHS-025,CHS-025,0.8949,0.51,High,Correct
+534,Why are the fender insulator and washer hose installed?|Explain the functions of the fender insulator and washer hose.,CHS-025,CHS-025,0.9434,0.48,High,Correct
+535,What operation is performed during Wheel Guard Fixing?,CHS-026,CHS-026,0.8427,0.42,Medium,Correct
+536,What is Wheel Guard Fixing?|Describe the Wheel Guard Fixing operation.,CHS-026,CHS-026,0.9343,0.38,High,Correct
+537,What operation is performed at ES01?,CHS-027,CHS-027,0.6102,0.41,Low,Correct
+538,What is assembled at ES01?|Which component is installed at ES01?,CHS-027,CHS-027,0.7869,0.49,Medium,Correct
+539,What is the function of the clutch?,CHS-028,CHS-028,0.5835,0.56,Low,Correct
+540,Explain the purpose of the clutch.|Why is the clutch important?,CHS-028,CHS-028,0.7493,0.47,Medium,Correct
+541,Why should the clutch be installed correctly?,CHS-029,CHS-029,0.6159,0.42,Low,Correct
+542,Importance of clutch installation.|Why inspect clutch assembly?,CHS-029,CHS-029,0.818,0.43,Medium,Correct
+543,What problems may occur if the clutch is improperly installed?,CHS-030,CHS-030,0.6076,0.42,Low,Correct
+544,Clutch installation defects.|Problems caused by incorrect clutch installation.,CHS-030,CHS-030,0.7886,0.43,Medium,Correct
+545,What operation is performed at ES03?,CHS-031,CHS-031,0.6077,0.38,Low,Correct
+546,What is assembled at ES03?|Which component is installed at ES03?,CHS-031,CHS-031,0.7837,0.39,Medium,Correct
+547,What is the function of the air-conditioning compressor?,CHS-032,CHS-032,0.6672,0.43,Medium,Correct
+548,Purpose of the compressor.|Why is the compressor required?,CHS-032,CHS-032,0.6661,0.55,Medium,Correct
+549,Why should the compressor be mounted securely?,CHS-033,CHS-033,0.6268,0.81,Low,Correct
+550,Importance of compressor mounting.|Why inspect compressor installation?,CHS-033,CHS-033,0.815,0.47,Medium,Correct
+551,What defects may occur if the compressor is loosely mounted?,CHS-034,CHS-034,0.6671,0.43,Medium,Correct
+552,Compressor mounting defects.|Problems caused by loose compressor installation.,CHS-034,CHS-034,0.764,0.44,Medium,Correct
+553,What operation is performed at ES05?,CHS-035,CHS-035,0.65,0.42,Medium,Correct
+554,What is installed at ES05?|Describe the operation at ES05.,CHS-035,CHS-035,0.7765,0.44,Medium,Correct
+555,Why should specialized components such as AT71Q be installed according to specification?,CHS-036,CHS-036,0.6602,0.45,Medium,Correct
+556,Importance of specification-based installation.|Why follow assembly specifications?,CHS-036,CHS-036,0.7227,0.49,Medium,Correct
+557,Why is specification verification important after component installation?,CHS-037,CHS-037,0.6502,0.43,Medium,Correct
+558,Importance of specification verification.|Why inspect installed components?,CHS-037,CHS-037,0.706,0.44,Medium,Correct
+559,What operation is performed at ES06?,CHS-038,CHS-038,0.5818,0.41,Low,Correct
+560,What is assembled at ES06?|Which component is installed at ES06?,CHS-038,CHS-038,0.7503,0.38,Medium,Correct
+561,What is the function of the starter motor?,CHS-039,CHS-039,0.7162,0.48,Medium,Correct
+562,Purpose of the starter motor.|Why is the starter motor required?,CHS-039,CHS-039,0.8574,0.38,High,Correct
+563,Why is proper starter motor installation important?,CHS-040,CHS-040,0.7408,0.48,Medium,Correct
+564,Importance of starter installation.|Why inspect the starter motor?,CHS-040,CHS-040,0.8222,0.43,Medium,Correct
+565,What problems may occur if the starter motor is defective?,CHS-041,CHS-041,0.7288,0.45,Medium,Correct
+566,Starter motor defects.|Problems due to starter motor failure.,CHS-041,CHS-041,0.851,0.58,High,Correct
+567,Why should electrical connections be inspected after starter installation?,CHS-042,CHS-042,0.7374,0.48,Medium,Correct
+568,Importance of starter wiring inspection.|Why inspect electrical terminals?,CHS-042,CHS-042,0.694,0.43,Medium,Correct
+569,Why is assembly sequence important in the Chassis Line?,CHS-043,CHS-043,0.6669,0.4,Medium,Correct
+570,Importance of assembly sequence.|Why follow the production sequence?,CHS-043,CHS-043,0.7381,0.44,Medium,Correct
+571,Why are functional inspections performed after component installation?,CHS-044,CHS-044,0.6882,0.51,Medium,Correct
+572,Purpose of functional inspection.|Why inspect immediately after assembly?,CHS-044,CHS-044,0.6786,0.45,Medium,Correct
+573,Why should heavy chassis components be handled carefully?,CHS-045,CHS-045,0.5978,0.49,Low,Correct
+574,Importance of safe component handling.|Safe handling of heavy parts.,CHS-045,CHS-045,0.7723,0.41,Medium,Correct
+575,Why are fastening standards followed during chassis assembly?,CHS-046,CHS-046,0.7229,0.43,Medium,Correct
+576,Importance of fastening standards.|Why follow fastening procedures?,CHS-046,CHS-046,0.755,0.45,Medium,Correct
+577,Why should every installed component undergo visual inspection?,CHS-047,CHS-047,0.7046,0.4,Medium,Correct
+578,Importance of visual inspection.|Why perform visual checks?,CHS-047,CHS-047,0.7514,0.41,Medium,Correct
+579,What is verified during a chassis station inspection?,CHS-048,CHS-048,0.6088,0.48,Low,Correct
+580,What is checked during chassis inspection?|Purpose of chassis inspection.,CHS-048,CHS-048,0.7199,0.47,Medium,Correct
+581,Which major components are installed before the Marriage Line?,CHS-049,CHS-049,0.697,0.43,Medium,Correct
+582,Summarize the operations before the Marriage Line.|Components installed before Marriage Line.,CHS-049,CHS-049,0.8209,0.46,Medium,Correct
+583,Summarize the first section of the Chassis Line.,CHS-050,CHS-050,0.7687,0.39,Medium,Correct
+584,Provide an overview of Chassis Line 1.|Explain the first section of the Chassis Line.,CHS-050,CHS-050,0.8685,0.69,High,Correct
+585,What is the Marriage Line in the Chassis Line?,CHS-051,CHS-051,0.7195,0.42,Medium,Correct
+586,Define the Marriage Line.|What is the purpose of the Marriage Line?,CHS-051,CHS-051,0.8362,0.45,Medium,Correct
+587,Why is it called the Marriage Line?,CHS-052,CHS-052,0.8009,0.47,Medium,Correct
+588,Why is the station called the Marriage Line?|Meaning of Marriage Line.,CHS-052,CHS-052,0.8904,0.44,High,Correct
+589,What operation is performed at CM02?,CHS-053,CHS-053,0.5888,0.46,Low,Correct
+590,What is assembled at CM02?|Describe the operation at CM02.,CHS-053,CHS-053,0.7146,0.41,Medium,Correct
+591,What is the purpose of Rear Suspension Decking?,CHS-054,CHS-054,0.8825,0.51,High,Correct
+592,Purpose of Rear Suspension Decking.|Why is Rear Suspension Decking important?,CHS-054,CHS-054,0.9474,0.43,High,Correct
+593,Why should suspension components be aligned correctly?,CHS-055,CHS-055,0.6023,0.37,Low,Correct
+594,Importance of suspension alignment.|Why inspect suspension alignment?,CHS-055,CHS-055,0.8336,0.37,Medium,Correct
+595,What component is installed after Rear Suspension Decking?,CHS-056,CHS-056,0.7316,0.52,Medium,Correct
+596,What follows Rear Suspension Decking?|Which component is installed next?,CHS-056,CHS-056,0.8247,0.47,Medium,Correct
+597,What is the function of the muffler?,CHS-057,CHS-057,0.612,0.46,Low,Correct
+598,Purpose of the muffler.|Why is the muffler required?,CHS-057,CHS-057,0.7279,0.44,Medium,Correct
+599,Why is the exhaust system important?,CHS-058,CHS-058,0.8343,0.43,Medium,Correct
+600,Importance of the exhaust system.|Purpose of the exhaust system.,CHS-058,CHS-058,0.8858,0.37,High,Correct
+601,What should be inspected after muffler installation?,CHS-059,CHS-059,0.7474,0.37,Medium,Correct
+602,Inspection after muffler installation.|How is the muffler inspected?,CHS-059,CHS-059,0.8059,0.38,Medium,Correct
+603,What problems may occur if the muffler is loosely mounted?,CHS-060,CHS-060,0.6486,0.59,Low,Correct
+604,Loose muffler defects.|Problems caused by incorrect muffler installation.,CHS-060,CHS-060,0.7725,0.47,Medium,Correct
+605,What operation is performed at CM03?,CHS-061,CHS-061,0.5935,0.47,Low,Correct
+606,What happens at CM03?|Describe the operation at CM03.,CHS-061,CHS-061,0.7392,0.44,Medium,Correct
+607,Why is body and engine marriage important?,CHS-062,CHS-062,0.6361,0.45,Low,Correct
+608,Importance of body marriage.|Purpose of CM03.,CHS-062,CHS-062,0.6698,0.41,Medium,Correct
+609,Why should body alignment be verified during the Marriage Line?,CHS-063,CHS-063,0.7142,0.39,Medium,Correct
+610,Importance of body alignment.|Why inspect body positioning?,CHS-063,CHS-063,0.7408,0.41,Medium,Correct
+611,What defects may occur if body marriage is incorrect?,CHS-064,CHS-064,0.7753,0.48,Medium,Correct
+612,Body marriage defects.|Problems during vehicle marriage.,CHS-064,CHS-064,0.7512,0.46,Medium,Correct
+613,What begins after the Marriage Line?,CHS-065,CHS-065,0.4964,0.53,Low,Correct
+614,Which section follows the Marriage Line?|What starts after CM03?,CHS-065,CHS-065,0.7654,0.52,Medium,Correct
+615,What is the purpose of Chassis Line 2?,CHS-066,CHS-066,0.7833,0.47,Medium,Correct
+616,Purpose of Chassis Line 2.|Why is Chassis Line 2 required?,CHS-066,CHS-066,0.8661,0.44,High,Correct
+617,Why are additional stations required after the Marriage Line?,CHS-067,CHS-067,0.6607,0.4,Medium,Correct
+618,Importance of post-marriage stations.|Why continue after Marriage Line?,CHS-067,CHS-067,0.7975,0.38,Medium,Correct
+619,Why are inspection points included after vehicle marriage?,CHS-068,CHS-068,0.6367,0.54,Low,Correct
+620,Purpose of post-marriage inspections.|Why inspect after vehicle marriage?,CHS-068,CHS-068,0.8015,0.56,Medium,Correct
+621,Why should lifting and positioning equipment be used carefully during the Marriage Line?,CHS-069,CHS-069,0.7455,0.54,Medium,Correct
+622,Importance of lifting equipment.|Safe vehicle positioning.,CHS-069,CHS-069,0.6843,0.59,Medium,Correct
+623,Why is production sequence important during vehicle marriage?,CHS-070,CHS-070,0.6619,0.48,Medium,Correct
+624,Importance of production sequence.|Why follow the specified order?,CHS-070,CHS-070,0.6871,0.42,Medium,Correct
+625,What interview question may be asked about the Marriage Line?,CHS-071,CHS-142,0.7239,0.45,Medium,Incorrect
+626,Interview question on Marriage Line.|Marriage Line interview.,CHS-071,CHS-071,0.8557,0.54,High,Correct
+627,What interview question may be asked about CM03?,CHS-072,CHS-072,0.7304,0.51,Medium,Correct
+628,Interview question on CM03.|CM03 interview.,CHS-072,CHS-072,0.7928,0.47,Medium,Correct
+629,Which major operations are completed in the Marriage Line?,CHS-073,CHS-073,0.6851,0.56,Medium,Correct
+630,Summarize Marriage Line operations.|Overview of Marriage Line.,CHS-073,CHS-073,0.8091,0.42,Medium,Correct
+631,Why is quality critical during the Marriage Line?,CHS-074,CHS-074,0.6363,0.41,Low,Correct
+632,Importance of Marriage Line quality.|Why inspect body marriage carefully?,CHS-074,CHS-074,0.8015,0.4,Medium,Correct
+633,Summarize the Marriage Line process.,CHS-075,CHS-075,0.7205,0.47,Medium,Correct
+634,Provide an overview of the Marriage Line.|Explain the Marriage Line process.,CHS-075,CHS-075,0.8303,0.47,Medium,Correct
+635,What is the first section of Chassis Line 2?,CHS-076,CHS-076,0.7485,0.43,Medium,Correct
+636,How does Chassis Line 2 begin?|What happens after the Marriage Line?,CHS-076,CHS-076,0.7942,0.48,Medium,Correct
+637,What is the objective of Chassis Line 2?,CHS-077,CHS-077,0.6925,0.59,Medium,Correct
+638,Why are inspections continued throughout Chassis Line 2?,CHS-078,CHS-078,0.6903,0.47,Medium,Correct
+639,Why inspect throughout Chassis Line 2?|Importance of continuous inspection.,CHS-078,CHS-078,0.8354,0.41,Medium,Correct
+640,Why is proper routing of hoses and cables important?,CHS-079,CHS-079,0.7258,0.44,Medium,Correct
+641,Importance of hose routing.|Why should cables be routed correctly?,CHS-079,CHS-079,0.7226,0.46,Medium,Correct
+642,Why should hose clamps and brackets be inspected?,CHS-080,CHS-080,0.7168,0.44,Medium,Correct
+643,Importance of clamp inspection.|Why inspect mounting brackets?,CHS-080,CHS-080,0.76,0.52,Medium,Correct
+644,Why are clearances checked during chassis assembly?,CHS-081,CHS-081,0.6578,0.45,Medium,Correct
+645,Purpose of clearance inspection.|Why verify clearances?,CHS-081,CHS-081,0.817,0.5,Medium,Correct
+646,What problems may occur if component clearances are insufficient?,CHS-082,CHS-082,0.6962,0.51,Medium,Correct
+647,Clearance defects.|Problems due to insufficient clearance.,CHS-082,CHS-082,0.8369,0.42,Medium,Correct
+648,Why is fastener verification performed after assembly?,CHS-083,CHS-083,0.7335,0.48,Medium,Correct
+649,Purpose of fastener verification.|Why inspect fasteners?,CHS-083,CHS-083,0.7417,0.47,Medium,Correct
+650,Why should every installed component be visually inspected?,CHS-084,CHS-084,0.523,0.5,Low,Correct
+651,Importance of visual inspection.|Purpose of visual inspection.,CHS-084,CHS-084,0.722,0.5,Medium,Correct
+652,Why is vibration control important in chassis assembly?,CHS-085,CHS-085,0.6701,0.43,Medium,Correct
+653,Importance of vibration control.|Why minimize vibration?,CHS-085,CHS-085,0.8099,0.4,Medium,Correct
+654,What problems may result from loose chassis components?,CHS-086,CHS-086,0.7315,0.75,Medium,Correct
+655,Loose component defects.|Effects of loose chassis components.,CHS-086,CHS-086,0.8543,0.48,High,Correct
+656,Why should rubber mounts and insulators be inspected?,CHS-087,CHS-087,0.8156,0.48,Medium,Correct
+657,Purpose of rubber mounts.|Importance of insulators.,CHS-087,CHS-087,0.6814,0.5,Medium,Correct
+658,Why is alignment verification important after assembly?,CHS-088,CHS-088,0.7252,0.46,Medium,Correct
+659,Importance of alignment verification.|Why inspect alignment?,CHS-088,CHS-088,0.7028,0.45,Medium,Correct
+660,What is verified during a functional inspection?,CHS-089,CHS-089,0.5625,0.45,Low,Correct
+661,Purpose of functional inspection.|What is checked during functional verification?,CHS-089,CHS-089,0.853,0.43,High,Correct
+662,Why should damaged components never be installed?,CHS-090,CHS-090,0.5883,0.55,Low,Correct
+663,Why reject damaged components?|Importance of defect-free parts.,CHS-090,CHS-090,0.7347,0.44,Medium,Correct
+664,Why are engineering specifications followed during chassis assembly?,CHS-091,CHS-091,0.7228,0.54,Medium,Correct
+665,Importance of engineering specifications.|Why follow assembly drawings?,CHS-091,CHS-091,0.6771,0.43,Medium,Correct
+666,Why should operators report defects immediately?,CHS-092,CHS-092,0.6546,0.42,Medium,Correct
+667,Importance of defect reporting.|Why report assembly defects?,CHS-092,CHS-092,0.7694,0.45,Medium,Correct
+668,What may happen if a component is installed in the wrong position?,CHS-093,CHS-093,0.6944,0.5,Medium,Correct
+669,Wrong component positioning.|Incorrect installation defects.,CHS-093,CHS-093,0.6938,0.44,Medium,Correct
+670,Why are standardized work instructions used on the Chassis Line?,CHS-094,CHS-094,0.7115,0.41,Medium,Correct
+671,Purpose of standardized work.|Why follow standard work instructions?,CHS-094,CHS-094,0.8451,0.54,Medium,Correct
+672,Why is personal protective equipment important during chassis assembly?,CHS-095,CHS-095,0.6742,0.49,Medium,Correct
+673,Importance of PPE.|Why wear safety equipment?,CHS-095,CHS-095,0.7057,0.49,Medium,Correct
+674,What interview question may be asked about Chassis Line 2?,CHS-096,CHS-096,0.7581,0.46,Medium,Correct
+675,Interview question on Chassis Line 2.|Chassis Line 2 interview.,CHS-096,CHS-096,0.8914,0.44,High,Correct
+676,How would you explain the importance of inspection in the Chassis Line?,CHS-097,CHS-097,0.6582,0.42,Medium,Correct
+677,Importance of chassis inspection.|Interview answer on inspection.,CHS-097,CHS-097,0.6989,0.4,Medium,Correct
+678,What activities are commonly performed during Chassis Line 2?,CHS-098,CHS-098,0.5456,0.4,Low,Correct
+679,Overview of Chassis Line 2.|Describe post-marriage operations.,CHS-098,CHS-098,0.8022,0.43,Medium,Correct
+680,Why is process verification important before the vehicle leaves the Chassis Line?,CHS-099,CHS-099,0.7114,0.55,Medium,Correct
+681,Importance of process verification.|Why verify completed work?,CHS-099,CHS-099,0.6329,0.44,Low,Correct
+682,Summarize the first half of Chassis Line 2.,CHS-100,CHS-100,0.8143,0.43,Medium,Correct
+683,Provide an overview of early Chassis Line 2.|Explain the first half of Chassis Line 2.,CHS-100,CHS-100,0.884,0.44,High,Correct
+684,Why is process consistency important in Chassis Line 2?,CHS-101,CHS-101,0.7482,0.42,Medium,Correct
+685,Importance of process consistency.|Why maintain process consistency?,CHS-101,CHS-101,0.8023,0.45,Medium,Correct
+686,Why should completed assemblies be inspected before moving to the Final Line?,CHS-102,CHS-102,0.6135,0.41,Low,Correct
+687,Purpose of pre-Final Line inspection.|Why inspect before the Final Line?,CHS-102,CHS-102,0.8096,0.45,Medium,Correct
+688,Why are torque specifications important during chassis assembly?,CHS-103,CHS-103,0.7026,0.56,Medium,Correct
+689,Importance of torque specifications.|Why follow torque values?,CHS-103,CHS-103,0.7283,0.7,Medium,Correct
+690,Why should fasteners never be under-tightened or over-tightened?,CHS-104,CHS-104,0.6533,0.65,Medium,Correct
+691,Effects of incorrect tightening.|Fastener tightening defects.,CHS-104,CHS-104,0.6099,0.6,Low,Correct
+692,What should be verified during final fastener inspection?,CHS-105,CHS-105,0.7713,0.41,Medium,Correct
+693,Purpose of final fastener inspection.|Fastener inspection checklist.,CHS-105,CHS-105,0.7719,0.38,Medium,Correct
+694,Why is proper cable routing important after vehicle marriage?,CHS-106,CHS-106,0.7257,0.47,Medium,Correct
+695,Importance of cable routing.|Why inspect cable paths?,CHS-106,CHS-106,0.6928,0.47,Medium,Correct
+696,Why should protective clips and retainers be inspected?,CHS-107,CHS-107,0.6583,0.45,Medium,Correct
+697,Importance of clip inspection.|Why inspect cable retainers?,CHS-107,CHS-107,0.8159,0.43,Medium,Correct
+698,What problems may occur if hoses are incorrectly routed?,CHS-108,CHS-108,0.54,0.43,Low,Correct
+699,Incorrect hose routing defects.|Problems caused by poor hose routing.,CHS-108,CHS-108,0.8621,0.38,High,Correct
+700,Why is clearance verification repeated after major assembly operations?,CHS-109,CHS-109,0.7609,0.36,Medium,Correct
+701,Purpose of repeated clearance inspection.|Why verify clearances again?,CHS-109,CHS-109,0.7645,0.37,Medium,Correct
+702,Why should abnormal noises be investigated immediately?,CHS-110,CHS-110,0.6371,0.42,Low,Correct
+703,Importance of noise investigation.|Why inspect unusual sounds?,CHS-110,CHS-110,0.7297,0.47,Medium,Correct
+704,Why are vibration inspections performed during chassis assembly?,CHS-111,CHS-111,0.7475,0.46,Medium,Correct
+705,Purpose of vibration inspection.|Why inspect vibration?,CHS-111,CHS-111,0.7772,0.45,Medium,Correct
+706,Why should assembly tools be inspected before use?,CHS-112,CHS-112,0.7128,0.85,Medium,Correct
+707,Importance of tool inspection.|Why inspect assembly tools?,CHS-112,CHS-112,0.8351,0.52,Medium,Correct
+708,Why should damaged fasteners be replaced immediately?,CHS-113,CHS-113,0.6824,0.4,Medium,Correct
+709,Importance of replacing damaged fasteners.|Defective fasteners.,CHS-113,CHS-113,0.7318,0.4,Medium,Correct
+710,Why is chassis quality directly related to vehicle reliability?,CHS-114,CHS-114,0.8058,0.46,Medium,Correct
+711,Relationship between chassis quality and reliability.|Importance of chassis quality.,CHS-114,CHS-114,0.7165,0.41,Medium,Correct
+712,What may happen if inspection steps are skipped?,CHS-115,CHS-115,0.6126,0.47,Low,Correct
+713,Effects of skipping inspections.|Why complete every inspection?,CHS-115,CHS-115,0.6983,0.45,Medium,Correct
+714,Why is traceability important in automobile manufacturing?,CHS-116,CHS-116,0.6877,0.44,Medium,Correct
+715,Importance of traceability.|Purpose of production traceability.,CHS-116,CHS-116,0.7397,0.38,Medium,Correct
+716,Why are quality records maintained during production?,CHS-117,CHS-117,0.6269,0.38,Low,Correct
+717,Importance of quality documentation.|Why maintain inspection records?,CHS-117,CHS-117,0.744,0.38,Medium,Correct
+718,Why should defective tools be removed from production immediately?,CHS-118,CHS-118,0.6976,0.48,Medium,Correct
+719,Importance of removing defective tools.|Unsafe assembly tools.,CHS-118,CHS-118,0.7366,0.45,Medium,Correct
+720,Why is preventive maintenance important for assembly equipment?,CHS-119,CHS-119,0.7703,0.45,Medium,Correct
+721,Importance of preventive maintenance.|Why maintain production equipment?,CHS-119,CHS-119,0.6837,0.45,Medium,Correct
+722,Why should production deviations be reported immediately?,CHS-120,CHS-120,0.6218,0.45,Low,Correct
+723,Importance of reporting deviations.|Production deviation reporting.,CHS-120,CHS-120,0.7299,0.8,Medium,Correct
+724,What interview question may be asked about chassis quality?,CHS-121,CHS-121,0.7188,0.52,Medium,Correct
+725,Interview question on chassis quality.|Quality inspection interview.,CHS-121,CHS-121,0.8103,0.54,Medium,Correct
+726,How would you explain the purpose of Chassis Line 2 during an interview?,CHS-122,CHS-122,0.7951,0.49,Medium,Correct
+727,Interview explanation of Chassis Line 2.|Describe Chassis Line 2.,CHS-122,CHS-122,0.7988,0.47,Medium,Correct
+728,What manufacturing knowledge is gained from the Chassis Line?,CHS-123,CHS-123,0.874,0.52,High,Correct
+729,Knowledge gained from Chassis Line.|Learning outcomes.,CHS-123,CHS-123,0.7924,0.54,Medium,Correct
+730,Why is Chassis Line considered a critical production stage?,CHS-124,CHS-124,0.7163,0.51,Medium,Correct
+731,Importance of the Chassis Line.|Why is the Chassis Line critical?,CHS-124,CHS-124,0.735,0.46,Medium,Correct
+732,What is the objective of the completed Chassis Line process?,CHS-125,CHS-125,0.7212,0.55,Medium,Correct
+733,Objective of the complete Chassis Line.|Purpose of the Chassis Line process.,CHS-125,CHS-125,0.785,0.58,Medium,Correct
+734,Why is final verification performed before the vehicle leaves the Chassis Line?,CHS-126,CHS-126,0.7319,0.56,Medium,Correct
+735,Purpose of final verification.|Why perform final verification?,CHS-126,CHS-126,0.7663,0.53,Medium,Correct
+736,Why should every chassis component meet specification requirements?,CHS-127,CHS-127,0.6786,0.48,Medium,Correct
+737,Importance of specification compliance.|Why follow specifications?,CHS-127,CHS-127,0.695,0.44,Medium,Correct
+738,Why is quality built into every assembly stage instead of only the final inspection?,CHS-128,CHS-128,0.7351,0.45,Medium,Correct
+739,Why inspect throughout production?|Built-in quality concept.,CHS-128,CHS-128,0.5665,0.48,Low,Correct
+740,What should be done if an assembly defect is identified during production?,CHS-129,CHS-129,0.5955,0.47,Low,Correct
+741,Action after finding a defect.|How should assembly defects be handled?,CHS-129,CHS-129,0.762,0.51,Medium,Correct
+742,Why is root cause analysis important in manufacturing?,CHS-130,CHS-130,0.827,0.48,Medium,Correct
+743,Purpose of root cause analysis.|Why investigate defects?,CHS-130,CHS-130,0.73,0.47,Medium,Correct
+744,Why should recurring defects be monitored?,CHS-131,CHS-131,0.5851,0.42,Low,Correct
+745,Importance of monitoring recurring defects.|Repeated quality issues.,CHS-131,CHS-131,0.7546,0.41,Medium,Correct
+746,What is continuous improvement in an assembly line?,CHS-132,CHS-132,0.7951,0.39,Medium,Correct
+747,Define continuous improvement.|Purpose of continuous improvement.,CHS-132,CHS-132,0.8601,0.49,High,Correct
+748,Why should safety procedures always be followed during chassis assembly?,CHS-133,CHS-133,0.659,0.51,Medium,Correct
+749,Importance of following safety procedures.|Assembly safety.,CHS-133,CHS-133,0.7096,0.44,Medium,Correct
+750,Why is teamwork important on an assembly line?,CHS-134,CHS-134,0.6339,0.49,Low,Correct
+751,Importance of teamwork.|Why is coordination required?,CHS-134,CHS-134,0.6539,0.46,Medium,Correct
+752,Why is communication important between assembly stations?,CHS-135,CHS-135,0.5638,0.47,Low,Correct
+753,Importance of communication.|Why share production information?,CHS-135,CHS-135,0.6828,0.45,Medium,Correct
+754,Why is production efficiency important in automobile manufacturing?,CHS-136,CHS-136,0.7408,0.42,Medium,Correct
+755,Importance of production efficiency.|Why improve efficiency?,CHS-136,CHS-136,0.7023,1.07,Medium,Correct
+756,Why should production delays be minimized?,CHS-137,ASM-023,0.6422,0.86,Low,Incorrect
+757,Importance of minimizing delays.|Production scheduling.,CHS-137,CHS-137,0.661,0.79,Medium,Correct
+758,Why are quality standards followed throughout the production line?,CHS-138,CHS-138,0.7544,0.83,Medium,Correct
+759,Importance of quality standards.|Purpose of manufacturing standards.,CHS-138,CHS-138,0.6453,0.62,Low,Correct
+760,Why should operators report unsafe conditions immediately?,CHS-139,CHS-139,0.5496,0.53,Low,Correct
+761,Importance of reporting unsafe conditions.|Workplace hazard reporting.,CHS-139,CHS-139,0.8222,0.68,Medium,Correct
+762,Importance of process standardization.|Why standardize assembly operations?,CHS-140,CHS-140,0.7314,0.49,Medium,Correct
+763,What interview question may be asked about the Chassis Line?,CHS-141,CHS-141,0.7497,0.55,Medium,Correct
+764,Interview question on Chassis Line.|Purpose of the Chassis Line.,CHS-141,CHS-141,0.7848,0.46,Medium,Correct
+765,Interview question on Marriage Line.|Marriage Line explanation.,CHS-142,CHS-142,0.7797,0.65,Medium,Correct
+766,How would you explain the importance of inspection during chassis assembly?,CHS-143,CHS-143,0.6692,0.72,Medium,Correct
+767,Importance of inspection.|Interview answer on inspection.,CHS-143,CHS-143,0.6434,1.19,Low,Correct
+768,What engineering skills are developed by studying the Chassis Line?,CHS-144,CHS-144,0.7559,0.52,Medium,Correct
+769,Skills learned from the Chassis Line.|Engineering knowledge.,CHS-144,CHS-144,0.6503,0.42,Medium,Correct
+770,How does the Chassis Line contribute to overall vehicle quality?,CHS-145,CHS-145,0.7392,0.37,Medium,Correct
+771,Contribution of the Chassis Line.|Importance of chassis assembly.,CHS-145,CHS-145,0.6221,0.49,Low,Correct
+772,Why is chassis assembly considered one of the most critical manufacturing stages?,CHS-146,CHS-146,0.7991,0.46,Medium,Correct
+773,Importance of chassis assembly.|Critical manufacturing stage.,CHS-146,CHS-146,0.6958,0.45,Medium,Correct
+774,What major systems are assembled during the Chassis Line?,CHS-147,CHS-147,0.8521,0.45,High,Correct
+775,Major systems assembled in the Chassis Line.|Overview of chassis assemblies.,CHS-147,CHS-147,0.8877,0.41,High,Correct
+776,What knowledge should an engineer retain after studying the Chassis Line?,CHS-148,CHS-148,0.6769,0.41,Medium,Correct
+777,Learning outcomes from the Chassis Line.|Knowledge gained.,CHS-148,CHS-148,0.6232,0.38,Low,Correct
+778,How does the Chassis Line prepare the vehicle for the Final Line?,CHS-149,CHS-149,0.6713,0.38,Medium,Correct
+779,Preparation for the Final Line.|Purpose before Final Line.,CHS-149,CHS-149,0.6943,0.51,Medium,Correct
+780,Summarize the complete Chassis Line module.,CHS-150,CHS-150,0.7108,0.48,Medium,Correct
+781,Provide a complete summary of the Chassis Line.|Explain the entire Chassis Line module.,CHS-150,CHS-150,0.8516,0.5,High,Correct
+782,What is the Door Line?,DOOR-001,DOOR-001,0.6102,0.49,Low,Correct
+783,Define Door Line.|Explain the purpose of the Door Line.,DOOR-001,DOOR-001,0.8543,1.74,High,Correct
+784,How many stations are present in the Door Line?,DOOR-002,DOOR-002,0.6712,0.94,Medium,Correct
+785,What is the total number of Door Line stations?|How many stations are available in Door Line?,DOOR-002,DOOR-002,0.8395,0.57,Medium,Correct
+786,What is the primary objective of the Door Line?,DOOR-003,DOOR-003,0.6458,0.54,Low,Correct
+787,What is the purpose of Door Line?|Why is Door Line important?,DOOR-003,DOOR-003,0.7376,0.46,Medium,Correct
+788,Why are door components assembled in stages?,DOOR-004,DOOR-004,0.5138,0.45,Low,Correct
+789,Why follow a sequence in Door Line?|Importance of sequential assembly.,DOOR-004,DOOR-004,0.7626,0.42,Medium,Correct
+790,What operations are performed at DS01?,DOOR-005,DOOR-005,0.6972,0.43,Medium,Correct
+791,What work is done at DS01?|Describe the operations at DS01.,DOOR-005,DOOR-005,0.7895,0.51,Medium,Correct
+792,What is the purpose of the outside handle runner?,DOOR-006,DOOR-006,0.8438,0.47,Medium,Correct
+793,Explain the function of the outside handle runner.|Why is the handle runner installed?,DOOR-006,DOOR-006,0.8626,0.48,High,Correct
+794,Why is speaker wiring installed inside the door?,DOOR-007,DOOR-007,0.7193,0.44,Medium,Correct
+795,Purpose of speaker wiring.|Why are wires installed for speakers?,DOOR-007,DOOR-007,0.7426,0.45,Medium,Correct
+796,Why should wiring be routed correctly inside the door?,DOOR-008,DOOR-008,0.602,0.67,Low,Correct
+797,Importance of wire routing.|Why inspect speaker wiring?,DOOR-008,DOOR-008,0.7138,0.45,Medium,Correct
+798,What operations are performed at DS02?,DOOR-009,DOOR-009,0.6919,0.51,Medium,Correct
+799,What work is carried out at DS02?|Describe DS02 operations.,DOOR-009,DOOR-009,0.792,0.47,Medium,Correct
+800,What is the function of the checker arm?,DOOR-010,DOOR-010,0.7956,0.45,Medium,Correct
+801,Explain the purpose of the checker arm.|Why is a checker arm used?,DOOR-010,DOOR-010,0.8579,0.49,High,Correct
+802,What is the purpose of the outside door handle?,DOOR-011,DOOR-011,0.6535,0.45,Medium,Correct
+803,Function of the outside handle.|Why is the outside handle important?,DOOR-011,DOOR-011,0.8292,0.42,Medium,Correct
+804,Why should the outside handle move smoothly?,DOOR-012,DOOR-012,0.6113,0.39,Low,Correct
+805,Why inspect handle movement?|Importance of smooth handle operation.,DOOR-012,DOOR-012,0.7605,0.38,Medium,Correct
+806,Why should the checker arm be securely fastened?,DOOR-013,DOOR-013,0.7586,0.38,Medium,Correct
+807,Importance of checker arm fastening.|Why inspect the checker arm?,DOOR-013,DOOR-013,0.8744,0.5,High,Correct
+808,What operation is performed at DS03?,DOOR-014,DOOR-014,0.5503,0.41,Low,Correct
+809,What work is done at DS03?|Which component is installed at DS03?,DOOR-014,DOOR-014,0.7335,0.46,Medium,Correct
+810,What is the purpose of the door suspension belt?,DOOR-015,DOOR-015,0.7438,0.45,Medium,Correct
+811,Explain the function of the door suspension belt.|Why is the suspension belt installed?,DOOR-015,DOOR-015,0.8464,0.42,Medium,Correct
+812,Why should moving door components be protected?,DOOR-016,DOOR-016,0.7068,0.4,Medium,Correct
+813,Why protect moving door components?|Importance of component protection.,DOOR-016,DOOR-016,0.8026,0.42,Medium,Correct
+814,What operations are performed at DS04?,DOOR-017,DOOR-017,0.6817,0.77,Medium,Correct
+815,Describe DS04 operations.|What components are installed at DS04?,DOOR-017,DOOR-017,0.8738,0.76,High,Correct
+816,What is the function of the door latch?,DOOR-018,DOOR-018,0.7367,0.56,Medium,Correct
+817,Purpose of the door latch.|Why is a door latch required?,DOOR-018,DOOR-018,0.8168,0.43,Medium,Correct
+818,What is the purpose of the latch rod?,DOOR-019,DOOR-019,0.8264,0.39,Medium,Correct
+819,Explain the latch rod.|Function of the latch rod.,DOOR-019,DOOR-019,0.8615,0.38,High,Correct
+820,What are door latch connectors used for?,DOOR-020,DOOR-020,0.7785,0.37,Medium,Correct
+821,Purpose of latch connectors.|Why are latch connectors installed?,DOOR-020,DOOR-020,0.8416,0.37,Medium,Correct
+822,Why is correct door latch installation important?,DOOR-021,DOOR-021,0.6807,0.48,Medium,Correct
+823,Importance of latch installation.|Why inspect the door latch?,DOOR-021,DOOR-021,0.7562,0.44,Medium,Correct
+824,What operations are performed at DS05?,DOOR-022,DOOR-022,0.6972,0.47,Medium,Correct
+825,What work is done at DS05?|Describe DS05 operations.,DOOR-022,DOOR-022,0.7895,0.43,Medium,Correct
+826,What is the purpose of the door glass runner?,DOOR-023,DOOR-023,0.8168,0.42,Medium,Correct
+827,Function of the door glass runner.|Why is the glass runner installed?,DOOR-023,DOOR-023,0.8671,0.39,High,Correct
+828,What is the purpose of the corner cap?,DOOR-024,DOOR-024,0.8346,0.37,Medium,Correct
+829,Explain the corner cap.|Why is the corner cap installed?,DOOR-024,DOOR-024,0.8802,0.45,High,Correct
+830,Why should the door glass runner be aligned correctly?,DOOR-025,DOOR-025,0.7367,0.46,Medium,Correct
+831,Importance of glass runner alignment.|Why inspect the glass runner?,DOOR-025,DOOR-025,0.8611,0.46,High,Correct
+832,What operations are performed at stations DS07 to DS09?,DOOR-026,DOOR-026,0.8086,0.48,Medium,Correct
+833,What work is done at DS07 to DS09?|Describe DS07-DS09.,DOOR-026,DOOR-026,0.8656,0.46,High,Correct
+834,What is meant by loose part fixing?,DOOR-027,DOOR-027,0.7462,0.45,Medium,Correct
+835,Define loose part fixing.|What are loose parts?,DOOR-027,DOOR-027,0.8869,0.44,High,Correct
+836,What is regular mounting in door assembly?,DOOR-028,DOOR-028,0.7586,0.39,Medium,Correct
+837,Explain regular mounting.|Meaning of regular mounting.,DOOR-028,DOOR-028,0.8475,0.43,Medium,Correct
+838,Why should all loose parts be verified before completing the station?,DOOR-029,DOOR-029,0.6992,0.54,Medium,Correct
+839,Why inspect loose parts?|Importance of loose part verification.,DOOR-029,DOOR-029,0.7991,0.48,Medium,Correct
+840,What problems may occur if a loose part is omitted?,DOOR-030,DOOR-030,0.6528,0.6,Medium,Correct
+841,Effects of missing loose parts.|Loose part defects.,DOOR-030,DOOR-030,0.7347,0.46,Medium,Correct
+842,What operation is performed at DS10?,DOOR-031,DOOR-031,0.5475,0.43,Low,Correct
+843,What work is done at DS10?|Which component is installed at DS10?,DOOR-031,DOOR-031,0.7449,0.42,Medium,Correct
+844,What is the purpose of the Door Weather Strip?,DOOR-032,DOOR-032,0.727,0.41,Medium,Correct
+845,Explain the function of the weather strip.|Why is the weather strip installed?,DOOR-032,DOOR-032,0.8432,0.45,Medium,Correct
+846,Why is proper weather strip installation important?,DOOR-033,DOOR-033,0.7176,0.63,Medium,Correct
+847,Importance of weather strip installation.|Why inspect the weather strip?,DOOR-033,DOOR-033,0.8425,0.52,Medium,Correct
+848,What should be inspected after installing the weather strip?,DOOR-034,DOOR-034,0.7372,0.65,Medium,Correct
+849,How is the weather strip inspected?|Inspection after weather strip installation.,DOOR-034,DOOR-034,0.8766,0.57,High,Correct
+850,What defects may result from improper weather strip installation?,DOOR-035,DOOR-035,0.7003,0.6,Medium,Correct
+851,Problems due to incorrect weather strip installation.|Weather strip defects.,DOOR-035,DOOR-035,0.7699,0.47,Medium,Correct
+852,What operation is performed at DS11?,DOOR-036,DOOR-036,0.5404,0.6,Low,Correct
+853,What work is done at DS11?|Which component is installed at DS11?,DOOR-036,DOOR-036,0.7465,0.51,Medium,Correct
+854,What is the function of the rear door glass?,DOOR-037,DOOR-037,0.8152,0.53,Medium,Correct
+855,Purpose of the rear door glass.|Why is rear door glass important?,DOOR-037,DOOR-037,0.8827,0.5,High,Correct
+856,Why should door glass be handled carefully during assembly?,DOOR-038,DOOR-038,0.6379,0.56,Low,Correct
+857,Importance of careful glass handling.|Why protect the door glass?,DOOR-038,DOOR-038,0.8073,0.58,Medium,Correct
+858,Why is correct alignment of the rear door glass important?,DOOR-039,DOOR-039,0.727,0.43,Medium,Correct
+859,Importance of rear door glass alignment.|Why inspect glass alignment?,DOOR-039,DOOR-039,0.8555,0.51,High,Correct
+860,What quality checks are performed after rear door glass installation?,DOOR-040,DOOR-040,0.8024,0.63,Medium,Correct
+861,How is rear door glass inspected?|Inspection after glass installation.,DOOR-040,DOOR-040,0.8452,0.49,Medium,Correct
+862,Why is smooth window movement important?,DOOR-041,DOOR-041,0.7266,0.44,Medium,Correct
+863,Importance of smooth window operation.|Why should windows move freely?,DOOR-041,DOOR-041,0.8671,0.88,High,Correct
+864,Why should broken or damaged glass never be installed?,DOOR-042,DOOR-042,0.6603,0.57,Medium,Correct
+865,Why reject damaged glass?|Importance of defect-free glass.,DOOR-042,DOOR-042,0.7265,0.55,Medium,Correct
+866,What interview question may be asked about DS10?,DOOR-043,DOOR-043,0.6831,0.45,Medium,Correct
+867,Interview question on weather strip.|Weather strip interview.,DOOR-043,DOOR-043,0.8085,0.44,Medium,Correct
+868,What interview question may be asked about DS11?,DOOR-044,DOOR-044,0.6929,0.42,Medium,Correct
+869,Interview question on DS11.|Rear door glass interview.,DOOR-044,DOOR-044,0.8053,0.44,Medium,Correct
+870,Why are sealing components important in automobile doors?,DOOR-045,DOOR-045,0.6517,0.44,Medium,Correct
+871,Importance of sealing components.|Purpose of door seals.,DOOR-045,DOOR-045,0.6904,0.4,Medium,Correct
+872,Why should visual inspection be performed after each door assembly station?,DOOR-046,DOOR-046,0.7132,0.52,Medium,Correct
+873,Importance of station inspection.|Why inspect after every station?,DOOR-046,DOOR-046,0.6213,0.51,Low,Correct
+874,What may happen if the rear door glass runner is damaged or misaligned?,DOOR-047,DOOR-047,0.7623,0.43,Medium,Correct
+875,Effects of damaged glass runner.|Glass runner defects.,DOOR-047,DOOR-047,0.6927,0.46,Medium,Correct
+876,Why are assembly specifications followed during door assembly?,DOOR-048,DOOR-048,0.6364,0.47,Low,Correct
+877,Importance of assembly specifications.|Why follow engineering drawings?,DOOR-048,DOOR-048,0.7155,0.51,Medium,Correct
+878,What major components are assembled between DS07 and DS11?,DOOR-049,DOOR-049,0.7581,0.41,Medium,Correct
+879,Summarize DS07 to DS11.|Overview of DS07-DS11.,DOOR-049,DOOR-049,0.8202,0.39,Medium,Correct
+880,Why is process verification important before moving to the next station?,DOOR-050,DOOR-050,0.7421,0.57,Medium,Correct
+881,Why verify completed work?|Purpose of process verification.,DOOR-050,DOOR-050,0.7284,0.52,Medium,Correct
+882,What operations are performed at DS12 to DS13?,DOOR-051,DOOR-051,0.7554,0.49,Medium,Correct
+883,What work is done at DS12-DS13?|Describe DS12-DS13.,DOOR-051,DOOR-051,0.854,0.45,High,Correct
+884,What is Butyl Taping?,DOOR-052,DOOR-053,0.6931,0.49,Medium,Incorrect
+885,Define Butyl Taping.|What is butyl tape?,DOOR-052,DOOR-052,0.8795,0.42,High,Correct
+886,Why is Butyl Taping performed during door assembly?,DOOR-053,DOOR-053,0.7355,0.42,Medium,Correct
+887,Why is Butyl Taping important?|Purpose of butyl tape.,DOOR-053,DOOR-053,0.803,0.5,Medium,Correct
+888,Why should Butyl Tape be applied continuously?,DOOR-054,DOOR-054,0.6868,0.76,Medium,Correct
+889,Importance of continuous butyl application.|Why inspect butyl tape?,DOOR-054,DOOR-054,0.7982,0.5,Medium,Correct
+890,What defects may occur due to improper Butyl Taping?,DOOR-055,DOOR-055,0.6949,0.44,Medium,Correct
+891,Problems due to incorrect Butyl Taping.|Butyl tape defects.,DOOR-055,DOOR-055,0.7235,0.41,Medium,Correct
+892,What operation is performed at DS14?,DOOR-056,DOOR-056,0.5505,0.39,Low,Correct
+893,What work is done at DS14?|Describe DS14.,DOOR-056,DOOR-056,0.6674,0.43,Medium,Correct
+894,Why is a plastic sheet installed inside the door?,DOOR-057,DOOR-057,0.6196,0.4,Low,Correct
+895,Purpose of the plastic sheet.|Why is plastic wrapping required?,DOOR-057,DOOR-057,0.7577,0.38,Medium,Correct
+896,Why is moisture protection important inside a vehicle door?,DOOR-058,DOOR-058,0.7233,0.49,Medium,Correct
+897,Importance of moisture protection.|Why prevent water entry?,DOOR-058,DOOR-058,0.6761,0.47,Medium,Correct
+898,What should be checked after installing the plastic sheet?,DOOR-059,DOOR-059,0.7412,0.61,Medium,Correct
+899,Inspection after plastic sheet installation.|How is the plastic sheet inspected?,DOOR-059,DOOR-059,0.8785,0.53,High,Correct
+900,What problems can occur if the plastic sheet is damaged or missing?,DOOR-060,DOOR-060,0.7132,0.5,Medium,Correct
+901,Effects of damaged plastic sheet.|Plastic sheet defects.,DOOR-060,DOOR-060,0.7259,0.44,Medium,Correct
+902,What operations are performed at DS15 to DS16?,DOOR-061,DOOR-061,0.8082,0.39,Medium,Correct
+903,Describe DS15-DS16.|What work is done at DS15 and DS16?,DOOR-061,DOOR-061,0.8719,0.66,High,Correct
+904,Why is the outside handle installed after internal door assembly?,DOOR-062,DOOR-062,0.741,0.53,Medium,Correct
+905,Why is the outside handle installed later?|Outside handle assembly sequence.,DOOR-062,DOOR-062,0.8589,0.54,High,Correct
+906,What is the purpose of the belt screw?,DOOR-063,DOOR-063,0.7398,0.47,Medium,Correct
+907,Function of the belt screw.|Why is the belt screw installed?,DOOR-063,DOOR-063,0.8701,0.42,High,Correct
+908,Why are speakers installed inside the vehicle door?,DOOR-064,DOOR-064,0.5884,0.41,Low,Correct
+909,Why are speakers placed in the door?|Purpose of door speakers.,DOOR-064,DOOR-064,0.8229,0.41,Medium,Correct
+910,Why should speaker wiring be checked after speaker installation?,DOOR-065,DOOR-065,0.7852,0.39,Medium,Correct
+911,Importance of checking speaker wiring.|Inspection after speaker installation.,DOOR-065,DOOR-065,0.8154,0.49,Medium,Correct
+912,Why should fasteners such as belt screws be tightened correctly?,DOOR-066,DOOR-066,0.7315,0.42,Medium,Correct
+913,Importance of belt screw tightening.|Why inspect fastener torque?,DOOR-066,DOOR-066,0.7907,0.45,Medium,Correct
+914,How is outside handle operation verified after installation?,DOOR-067,DOOR-067,0.7487,0.46,Medium,Correct
+915,How is the outside handle inspected?|Inspection of outside handle.,DOOR-067,DOOR-067,0.8302,0.58,Medium,Correct
+916,How can speaker installation quality be verified?,DOOR-068,DOOR-068,0.6543,0.43,Medium,Correct
+917,Inspection after speaker installation.|How are speakers checked?,DOOR-068,DOOR-068,0.7723,0.4,Medium,Correct
+918,Why should electrical connectors be handled carefully during speaker installation?,DOOR-069,DOOR-069,0.7487,0.42,Medium,Correct
+919,Importance of connector handling.|Electrical safety during speaker installation.,DOOR-069,DOOR-069,0.748,0.48,Medium,Correct
+920,What defects may result from incorrect outside handle installation?,DOOR-070,DOOR-070,0.7961,0.46,Medium,Correct
+921,Outside handle defects.|Problems with outside handle installation.,DOOR-070,DOOR-070,0.849,0.43,Medium,Correct
+922,What problems may occur if a speaker is not mounted securely?,DOOR-071,DOOR-071,0.6464,0.42,Low,Correct
+923,Speaker mounting defects.|Effects of loose speaker installation.,DOOR-071,DOOR-071,0.7197,0.4,Medium,Correct
+924,What interview question may be asked about Butyl Taping?,DOOR-072,DOOR-072,0.7819,0.46,Medium,Correct
+925,Interview question on Butyl Taping.|Purpose of Butyl Taping.,DOOR-072,DOOR-072,0.8245,0.42,Medium,Correct
+926,What interview question may be asked about DS14?,DOOR-073,DOOR-073,0.7017,0.39,Medium,Correct
+927,Interview question on DS14.|Plastic sheet interview.,DOOR-073,DOOR-073,0.8005,0.46,Medium,Correct
+928,What major operations are completed between DS12 and DS16?,DOOR-074,DOOR-074,0.7603,0.42,Medium,Correct
+929,Summarize DS12-DS16.|Overview of DS12-DS16.,DOOR-074,DOOR-074,0.8244,0.45,Medium,Correct
+930,Why is inspection important before proceeding to DS17?,DOOR-075,DOOR-075,0.6031,0.41,Low,Correct
+931,Why inspect before DS17?|Purpose of intermediate inspection.,DOOR-075,DOOR-075,0.6483,0.45,Low,Correct
+932,What operations are performed at DS17?,DOOR-076,DOOR-076,0.6716,0.44,Medium,Correct
+933,What work is done at DS17?|Describe DS17 operations.,DOOR-076,DOOR-076,0.7852,0.42,Medium,Correct
+934,What is the purpose of the outside mirror?,DOOR-077,DOOR-077,0.8199,0.47,Medium,Correct
+935,Why is the outside mirror important?|Function of the outside mirror.,DOOR-077,DOOR-077,0.9041,0.53,High,Correct
+936,Why is the glass runner installed with the mirror assembly?,DOOR-078,DOOR-078,0.7462,0.48,Medium,Correct
+937,Purpose of glass runner installation.|Why is the glass runner important?,DOOR-078,DOOR-078,0.8904,0.44,High,Correct
+938,What should be inspected after outside mirror installation?,DOOR-079,DOOR-079,0.708,0.44,Medium,Correct
+939,Inspection after mirror installation.|How is the outside mirror checked?,DOOR-079,DOOR-079,0.8471,0.4,Medium,Correct
+940,What problems may occur if the outside mirror is improperly installed?,DOOR-080,DOOR-080,0.7092,0.4,Medium,Correct
+941,Outside mirror defects.|Problems caused by loose mirror installation.,DOOR-080,DOOR-080,0.7967,0.39,Medium,Correct
+942,What is DS18 commonly referred to as?,DOOR-081,DOOR-081,0.6413,0.37,Low,Correct
+943,What is the name of DS18?|Expand the purpose of DS18.,DOOR-081,DOOR-081,0.6947,0.49,Medium,Correct
+944,What operations are performed at DS18?,DOOR-082,DOOR-082,0.5567,0.45,Low,Correct
+945,Describe the operations at DS18.|What work is done at DS18?,DOOR-082,DOOR-082,0.7748,0.46,Medium,Correct
+946,What is the Door Interior Board?,DOOR-083,DOOR-087,0.8231,0.43,Medium,Incorrect
+947,Define Door Interior Board.|Purpose of the Door Interior Board.,DOOR-083,DOOR-083,0.8878,0.48,High,Correct
+948,What is Door Trim Specification Checking?,DOOR-084,DOOR-084,0.7612,0.42,Medium,Correct
+949,Explain Door Trim Specification Checking.|Why is Door Trim checked?,DOOR-084,DOOR-084,0.859,0.41,High,Correct
+950,Why is specification checking important before final assembly?,DOOR-085,DOOR-085,0.6236,0.38,Low,Correct
+951,Importance of specification checking.|Why verify trim specifications?,DOOR-085,DOOR-085,0.7666,0.54,Medium,Correct
+952,Why is the Door Interior Board installed near the end of assembly?,DOOR-086,DOOR-086,0.7725,0.48,Medium,Correct
+953,Why is the interior board installed later?|Door assembly sequence.,DOOR-086,DOOR-086,0.822,0.43,Medium,Correct
+954,What should be inspected after installing the Door Interior Board?,DOOR-087,DOOR-087,0.7955,0.44,Medium,Correct
+955,Inspection after Door Interior Board installation.|How is the Door Interior Board inspected?,DOOR-087,DOOR-087,0.9054,0.43,High,Correct
+956,What defects may occur if the Door Interior Board is improperly installed?,DOOR-088,DOOR-088,0.7543,0.4,Medium,Correct
+957,Door Interior Board defects.|Problems due to incorrect trim installation.,DOOR-088,DOOR-088,0.7661,0.44,Medium,Correct
+958,What operation is performed at DS19?,DOOR-089,DOOR-089,0.6642,0.37,Medium,Correct
+959,What work is done at DS19?|Describe DS19.,DOOR-089,DOOR-089,0.7554,0.5,Medium,Correct
+960,Why is DS19 considered the final Door Line station?,DOOR-090,DOOR-090,0.6865,0.44,Medium,Correct
+961,Importance of DS19.|Why is DS19 the last station?,DOOR-090,DOOR-090,0.7137,0.47,Medium,Correct
+962,What final checks should be performed before completing Door Line assembly?,DOOR-091,DOOR-091,0.6977,0.44,Medium,Correct
+963,Final Door Line inspection.|What is checked before Door Line completion?,DOOR-091,DOOR-091,0.7568,0.39,Medium,Correct
+964,Why should door opening and closing be tested after assembly?,DOOR-092,DOOR-092,0.5893,0.42,Low,Correct
+965,Why test door operation?|Importance of door functional testing.,DOOR-092,DOOR-092,0.7178,0.38,Medium,Correct
+966,Why must door locking mechanisms be verified before vehicle release?,DOOR-093,DOOR-093,0.7103,0.39,Medium,Correct
+967,Importance of door lock verification.|Why inspect locking systems?,DOOR-093,DOOR-093,0.6801,0.52,Medium,Correct
+968,What problems may occur if the Door Interior Board is not secured properly?,DOOR-094,DOOR-094,0.7224,0.47,Medium,Correct
+969,Loose Door Interior Board defects.|Problems caused by loose trim panels.,DOOR-094,DOOR-094,0.777,0.72,Medium,Correct
+970,What interview question may be asked about DS18?,DOOR-095,DOOR-095,0.7121,0.5,Medium,Correct
+971,Interview question on DS18.|ICS Station interview.,DOOR-095,DOOR-095,0.7976,0.45,Medium,Correct
+972,What interview question may be asked about DS19?,DOOR-096,DOOR-096,0.7055,0.42,Medium,Correct
+973,Interview question on DS19.|Final Door Line interview.,DOOR-096,DOOR-096,0.801,0.41,Medium,Correct
+974,What major operations are completed between DS17 and DS19?,DOOR-097,DOOR-097,0.6426,0.42,Low,Correct
+975,Summarize DS17-DS19.|Overview of the final Door Line stations.,DOOR-097,DOOR-097,0.7011,0.47,Medium,Correct
+976,Why is fit and finish important in the Door Line?,DOOR-098,DOOR-098,0.7368,0.43,Medium,Correct
+977,Importance of fit and finish.|Why inspect door appearance?,DOOR-098,DOOR-098,0.6709,0.49,Medium,Correct
+978,Why is the Door Line one of the most visible quality areas in vehicle manufacturing?,DOOR-099,DOOR-099,0.7107,0.5,Medium,Correct
+979,Importance of Door Line quality.|Why is Door Line quality critical?,DOOR-099,DOOR-099,0.6996,0.53,Medium,Correct
+980,Summarize the complete Door Line process.,DOOR-100,DOOR-100,0.7439,0.48,Medium,Correct
+981,Provide an overview of the Door Line.|Explain the complete Door Line process.,DOOR-100,DOOR-100,0.8371,0.52,Medium,Correct
+982,Why is the Door Line important in vehicle manufacturing?,DOOR-101,DOOR-101,0.6356,0.74,Low,Correct
+983,Importance of Door Line.|Why is Door Line necessary?,DOOR-101,DOOR-101,0.7693,0.54,Medium,Correct
+984,Why are door assemblies inspected at multiple stations?,DOOR-102,DOOR-102,0.6053,0.55,Low,Correct
+985,Why inspect throughout the Door Line?|Purpose of multiple inspections.,DOOR-102,DOOR-102,0.7296,0.76,Medium,Correct
+986,Why is correct component fitment important?,DOOR-103,DOOR-103,0.6723,0.65,Medium,Correct
+987,Importance of component fitment.|Why inspect fitment?,DOOR-103,DOOR-103,0.7442,0.77,Medium,Correct
+988,Why are electrical and mechanical components assembled together?,DOOR-104,DOOR-104,0.6097,0.9,Low,Correct
+989,Integration of door systems.|Mechanical and electrical integration.,DOOR-104,DOOR-104,0.701,0.52,Medium,Correct
+990,Why should every fastener be verified after installation?,DOOR-105,DOOR-105,0.6587,0.43,Medium,Correct
+991,Importance of fastener verification.|Why inspect fasteners?,DOOR-105,DOOR-105,0.7738,0.43,Medium,Correct
+992,Why should door gaps be inspected?,DOOR-106,DOOR-106,0.6805,0.4,Medium,Correct
+993,Importance of door gap inspection.|Why inspect panel gaps?,DOOR-106,DOOR-106,0.9052,0.41,High,Correct
+994,Why is door alignment important?,DOOR-107,OK-046,0.8478,0.48,Medium,Incorrect
+995,Importance of door alignment.|Purpose of alignment.,DOOR-107,DOOR-107,0.6804,0.47,Medium,Correct
+996,Why should clips and retainers be checked during assembly?,DOOR-108,DOOR-108,0.7297,0.48,Medium,Correct
+997,Importance of clip inspection.|Why inspect retainers?,DOOR-108,DOOR-108,0.7568,0.45,Medium,Correct
+998,Why should sharp edges inside the door be handled carefully?,DOOR-109,DOOR-109,0.6789,0.46,Medium,Correct
+999,Importance of handling sharp edges.|Door safety precautions.,DOOR-109,DOOR-109,0.7359,0.38,Medium,Correct
+1000,Why is noise reduction considered during door assembly?,DOOR-110,DOOR-110,0.6675,0.46,Medium,Correct
+1001,Importance of noise reduction.|Door NVH.,DOOR-110,DOOR-110,0.7341,0.57,Medium,Correct
+1002,Why should rattling noises be eliminated before vehicle delivery?,DOOR-111,DOOR-111,0.6319,0.52,Low,Correct
+1003,Importance of eliminating rattles.|Why inspect for rattles?,DOOR-111,DOOR-111,0.6258,0.56,Low,Correct
+1004,Why should the outside handle be tested repeatedly?,DOOR-112,DOOR-112,0.688,0.46,Medium,Correct
+1005,Importance of handle testing.|Functional testing of outside handle.,DOOR-112,DOOR-112,0.7874,0.46,Medium,Correct
+1006,Why is proper sealing important for passenger comfort?,DOOR-113,DOOR-113,0.7048,0.59,Medium,Correct
+1007,Importance of sealing.|Purpose of door sealing.,DOOR-113,DOOR-113,0.613,0.48,Low,Correct
+1008,Why should cosmetic defects be identified during Door Line inspection?,DOOR-114,DOOR-114,0.6938,0.59,Medium,Correct
+1009,Importance of cosmetic inspection.|Appearance inspection.,DOOR-114,DOOR-114,0.6607,0.53,Medium,Correct
+1010,What may happen if the weather strip is damaged?,DOOR-115,DOOR-115,0.7299,0.63,Medium,Correct
+1011,Weather strip defects.|Problems due to damaged weather strip.,DOOR-115,DOOR-115,0.9051,0.56,High,Correct
+1012,What problems may occur due to loose door trim?,DOOR-116,DOOR-116,0.7582,0.44,Medium,Correct
+1013,Loose trim defects.|Door trim problems.,DOOR-116,DOOR-116,0.6934,0.4,Medium,Correct
+1014,Why should wiring inside the door never be pinched?,DOOR-117,DOOR-117,0.7056,0.4,Medium,Correct
+1015,Effects of pinched wiring.|Door wiring defects.,DOOR-117,DOOR-117,0.7225,0.42,Medium,Correct
+1016,What defects may occur if the door glass is not aligned correctly?,DOOR-118,DOOR-118,0.7137,1.12,Medium,Correct
+1017,Door glass alignment defects.|Glass alignment problems.,DOOR-118,DOOR-118,0.7273,0.55,Medium,Correct
+1018,Why are standard operating procedures followed in Door Line?,DOOR-119,DOOR-119,0.8295,0.47,Medium,Correct
+1019,Importance of SOPs.|Purpose of standard operating procedures.,DOOR-119,DOOR-119,0.8303,0.42,Medium,Correct
+1020,What is meant by functional verification in Door Line?,DOOR-120,DOOR-120,0.7474,0.45,Medium,Correct
+1021,Define functional verification.|Meaning of functional verification.,DOOR-120,DOOR-120,0.8222,0.41,Medium,Correct
+1022,How would you explain the purpose of the Door Line in an interview?,DOOR-121,DOOR-121,0.7332,0.66,Medium,Correct
+1023,Interview explanation of Door Line.|Describe Door Line.,DOOR-121,DOOR-121,0.7434,0.47,Medium,Correct
+1024,What interview question may be asked about the ICS Station?,DOOR-122,DOOR-122,0.7507,0.45,Medium,Correct
+1025,Interview question on ICS Station.|ICS interview.,DOOR-122,DOOR-122,0.8182,0.43,Medium,Correct
+1026,Why is final inspection important before the completed door leaves the Door Line?,DOOR-123,DOOR-123,0.7654,0.48,Medium,Correct
+1027,Importance of final Door Line inspection.|Purpose of final inspection.,DOOR-123,DOOR-123,0.7659,0.45,Medium,Correct
+1028,What engineering knowledge is gained from studying the Door Line?,DOOR-124,DOOR-124,0.7711,0.42,Medium,Correct
+1029,Learning outcomes from Door Line.|Knowledge gained from Door Line.,DOOR-124,DOOR-124,0.6835,0.38,Medium,Correct
+1030,What is the overall objective of the Door Line?,DOOR-125,DOOR-125,0.7161,0.51,Medium,Correct
+1031,Objective of Door Line.|Purpose of the complete Door Line process.,DOOR-125,DOOR-125,0.8234,0.46,Medium,Correct
+1032,What problems can occur if the outside handle runner is improperly installed?,DOOR-126,DOOR-126,0.7916,0.46,Medium,Correct
+1033,Handle runner defects.|Problems with outside handle runner.,DOOR-126,DOOR-126,0.8989,0.61,High,Correct
+1034,What defects may occur due to incorrect latch rod installation?,DOOR-127,DOOR-127,0.7874,0.45,Medium,Correct
+1035,Latch rod defects.|Problems due to latch rod installation.,DOOR-127,DOOR-127,0.8917,0.42,High,Correct
+1036,Why should the door latch be inspected before final assembly?,DOOR-128,DOOR-128,0.7007,0.39,Medium,Correct
+1037,Importance of latch inspection.|Door latch defects.,DOOR-128,DOOR-128,0.7567,0.38,Medium,Correct
+1038,What happens if the door glass runner is damaged?,DOOR-129,DOOR-129,0.7611,0.49,Medium,Correct
+1039,Glass runner defects.|Problems due to damaged glass runner.,DOOR-129,DOOR-129,0.9223,0.46,High,Correct
+1040,Why should speaker wiring connectors be fully engaged?,DOOR-130,DOOR-130,0.76,0.46,Medium,Correct
+1041,Importance of speaker connector inspection.|Speaker connector defects.,DOOR-130,DOOR-130,0.7187,0.41,Medium,Correct
+1042,What problems may occur if the outside mirror is misaligned?,DOOR-131,DOOR-131,0.6924,0.45,Medium,Correct
+1043,Outside mirror alignment defects.|Mirror adjustment problems.,DOOR-131,DOOR-131,0.8163,0.47,Medium,Correct
+1044,Why should all functional checks be completed before releasing the assembled door?,DOOR-132,DOOR-132,0.6954,0.4,Medium,Correct
+1045,Importance of functional inspection.|Purpose of functional verification.,DOOR-132,DOOR-132,0.7215,0.4,Medium,Correct
+1046,Why is documentation important during production?,DOOR-133,DOOR-133,0.6431,0.5,Low,Correct
+1047,Importance of production records.|Purpose of documentation.,DOOR-133,DOOR-133,0.7567,0.45,Medium,Correct
+1048,Why is repeatability important in assembly operations?,DOOR-134,DOOR-134,0.6501,0.46,Medium,Correct
+1049,Importance of repeatability.|Why standardize assembly?,DOOR-134,DOOR-134,0.5985,0.45,Low,Correct
+1050,What is process consistency?,DOOR-135,DOOR-135,0.811,0.41,Medium,Correct
+1051,Define process consistency.|Meaning of process consistency.,DOOR-135,DOOR-135,0.8613,0.55,High,Correct
+1052,Why should power tools be used according to operating procedures?,DOOR-136,DOOR-136,0.6542,0.44,Medium,Correct
+1053,Importance of safe tool usage.|Power tool safety.,DOOR-136,DOOR-136,0.7835,0.41,Medium,Correct
+1054,Why should the work area remain clean during door assembly?,DOOR-137,DOOR-137,0.6923,0.47,Medium,Correct
+1055,Importance of housekeeping.|Clean workplace benefits.,DOOR-137,DOOR-137,0.6044,0.43,Low,Correct
+1056,Why is preventive quality better than corrective quality?,DOOR-138,DOOR-138,0.6867,0.42,Medium,Correct
+1057,Preventive vs corrective quality.|Importance of defect prevention.,DOOR-138,DOOR-138,0.7403,0.4,Medium,Correct
+1058,Why should defective components be replaced immediately?,DOOR-139,DOOR-139,0.6276,0.5,Low,Correct
+1059,Importance of replacing defective parts.|Defect control.,DOOR-139,DOOR-139,0.7074,0.42,Medium,Correct
+1060,What is the purpose of continuous improvement in assembly lines?,DOOR-140,DOOR-140,0.7469,0.41,Medium,Correct
+1061,What interview question may be asked about weather stripping?,DOOR-141,DOOR-141,0.724,0.46,Medium,Correct
+1062,Interview question on weather strip.|Door sealing interview.,DOOR-141,DOOR-141,0.8002,0.45,Medium,Correct
+1063,Interview question on Butyl Taping.|Butyl tape interview.,DOOR-142,DOOR-142,0.8165,0.47,Medium,Correct
+1064,What interview question may be asked about the Door Interior Board?,DOOR-143,DOOR-143,0.7567,0.49,Medium,Correct
+1065,Interview question on Door Interior Board.|Interior board interview.,DOOR-143,DOOR-143,0.8802,0.44,High,Correct
+1066,How would you explain the importance of quality inspection in the Door Line?,DOOR-144,DOOR-144,0.6938,0.44,Medium,Correct
+1067,Importance of Door Line inspection.|Door quality interview.,DOOR-144,DOOR-144,0.744,0.43,Medium,Correct
+1068,What engineering skills are developed by working in the Door Line?,DOOR-145,DOOR-145,0.7427,0.37,Medium,Correct
+1069,Skills learned in Door Line.|Door assembly knowledge.,DOOR-145,DOOR-145,0.6523,0.37,Medium,Correct
+1070,How does the Door Line contribute to customer satisfaction?,DOOR-146,DOOR-146,0.7433,0.59,Medium,Correct
+1071,Contribution of Door Line.|Door Line benefits.,DOOR-146,DOOR-146,0.5743,0.53,Low,Correct
+1072,Why is the Door Line considered a customer-visible assembly area?,DOOR-147,DOOR-147,0.7141,0.49,Medium,Correct
+1073,Importance of visible quality.|Customer perception of Door Line.,DOOR-147,DOOR-147,0.7102,0.49,Medium,Correct
+1074,What major systems are assembled in the Door Line?,DOOR-148,DOOR-148,0.784,0.44,Medium,Correct
+1075,Major Door Line assemblies.|Systems assembled in Door Line.,DOOR-148,DOOR-148,0.8368,0.4,Medium,Correct
+1076,What knowledge should an engineer retain after studying the Door Line?,DOOR-149,DOOR-149,0.6576,0.39,Medium,Correct
+1077,Knowledge gained from Door Line.|Door Line learning outcomes.,DOOR-149,DOOR-149,0.7082,0.39,Medium,Correct
+1078,Summarize the complete Door Line module.,DOOR-150,DOOR-150,0.813,0.49,Medium,Correct
+1079,Provide a complete Door Line summary.|Overall Door Line module.,DOOR-150,DOOR-150,0.8646,0.46,High,Correct
+1080,What is the Final Line in the automobile assembly process?,FINAL-001,FINAL-001,0.7725,0.42,Medium,Correct
+1081,What is the purpose of the Final Line?,FINAL-001,FINAL-001,0.6267,0.46,Low,Correct
+1082,How many stations are available in the Final Line?,FINAL-002,FINAL-002,0.819,0.41,Medium,Correct
+1083,How many stations are there in Final Line?,FINAL-002,FINAL-002,0.7813,0.41,Medium,Correct
+1084,How is the Final Line divided?,FINAL-003,FINAL-003,0.6301,0.41,Low,Correct
+1085,What are the sections of the Final Line?,FINAL-003,FINAL-003,0.6405,0.44,Low,Correct
+1086,What is the objective of the Final Line?,FINAL-004,FINAL-004,0.7636,0.37,Medium,Correct
+1087,Why is the Final Line important?,FINAL-004,FINAL-004,0.6268,0.44,Low,Correct
+1088,What operation is performed at stations F101 to F102?,FINAL-005,FINAL-005,0.7762,0.66,Medium,Correct
+1089,What happens at F101 and F102?,FINAL-005,FINAL-005,0.7594,0.52,Medium,Correct
+1090,What is Engine 1 TM Mounting?,FINAL-006,FINAL-006,0.8001,0.42,Medium,Correct
+1091,Why is Engine TM Mounting required?,FINAL-006,FINAL-006,0.7945,0.42,Medium,Correct
+1092,Why is MTM Cable assembled?,FINAL-007,FINAL-007,0.8673,0.4,High,Correct
+1093,What is the purpose of the MTM Cable?,FINAL-007,FINAL-007,0.872,0.35,High,Correct
+1094,What component is installed at station F103?,FINAL-008,FINAL-008,0.6483,0.37,Low,Correct
+1095,What operation is performed at F103?,FINAL-008,FINAL-008,0.6039,0.44,Low,Correct
+1096,Why is the luggage side mat installed?,FINAL-009,FINAL-009,0.8576,0.45,High,Correct
+1097,What is the function of the luggage side mat?,FINAL-009,FINAL-009,0.8613,0.61,High,Correct
+1098,What work is carried out from F104 to F106?,FINAL-010,FINAL-010,0.4975,0.42,Low,Correct
+1099,Which stations install the fuel delivery system?,FINAL-010,FINAL-010,0.7744,0.43,Medium,Correct
+1100,What is the purpose of the fuel delivery system?,FINAL-011,FINAL-011,0.8615,0.45,High,Correct
+1101,Why is the fuel delivery system important?,FINAL-011,FINAL-011,0.8617,0.43,High,Correct
+1102,Why should the fuel delivery system be inspected after installation?,FINAL-012,FINAL-012,0.6841,0.4,Medium,Correct
+1103,Why is fuel system inspection necessary?,FINAL-012,FINAL-012,0.6436,0.44,Low,Correct
+1104,What operations are performed at station F107?,FINAL-013,FINAL-013,0.648,0.42,Low,Correct
+1105,What components are installed at F107?,FINAL-013,FINAL-013,0.6261,0.47,Low,Correct
+1106,What is the function of the side luggage trim?,FINAL-014,FINAL-014,0.8461,0.58,Medium,Correct
+1107,Why is side luggage trim installed?,FINAL-014,FINAL-014,0.8445,0.5,Medium,Correct
+1108,Why is the clutch tube connection important?,FINAL-015,FINAL-015,0.7696,0.42,Medium,Correct
+1109,What is the purpose of the clutch tube?,FINAL-015,FINAL-015,0.7385,0.39,Medium,Correct
+1110,Which components are installed at station F108?,FINAL-016,FINAL-016,0.6908,0.4,Medium,Correct
+1111,What work is performed at F108?,FINAL-016,FINAL-016,0.639,0.45,Low,Correct
+1112,Why is the AC system installed during the Final Line?,FINAL-017,FINAL-017,0.7839,0.49,Medium,Correct
+1113,What is the purpose of the AC system?,FINAL-017,FINAL-017,0.7405,0.48,Medium,Correct
+1114,What is the function of the oil sensor?,FINAL-018,FINAL-018,0.8654,0.44,High,Correct
+1115,Why is the oil sensor required?,FINAL-018,FINAL-018,0.8639,0.46,High,Correct
+1116,What is the purpose of the starter motor?,FINAL-019,FINAL-019,0.8336,0.38,Medium,Correct
+1117,Why is the starter installed?,FINAL-019,FINAL-019,0.5978,0.37,Low,Correct
+1118,Why is the neutral sensor installed?,FINAL-020,FINAL-020,0.8376,0.36,Medium,Correct
+1119,What does the neutral sensor do?,FINAL-020,FINAL-020,0.86,0.48,High,Correct
+1120,What operations are carried out at station F109?,FINAL-021,FINAL-021,0.6523,0.49,Medium,Correct
+1121,What components are fitted at F109?,FINAL-021,FINAL-021,0.6157,0.5,Low,Correct
+1122,What is the purpose of the gear lever?,FINAL-022,FINAL-022,0.871,0.43,High,Correct
+1123,Why is the gear lever installed?,FINAL-022,FINAL-022,0.8706,0.43,High,Correct
+1124,Why is the CJJ cable installed?,FINAL-023,FINAL-023,0.8815,0.52,High,Correct
+1125,What is the function of the CJJ cable?,FINAL-023,FINAL-023,0.8772,1.02,High,Correct
+1126,What component is installed at station F111?,FINAL-024,FINAL-024,0.5701,0.61,Low,Correct
+1127,What operation takes place at F111?,FINAL-024,FINAL-024,0.6826,0.42,Medium,Correct
+1128,Why is the head lamp holder important?,FINAL-025,FINAL-025,0.8537,0.43,High,Correct
+1129,What is the purpose of the head lamp holder?,FINAL-025,FINAL-025,0.8537,0.4,High,Correct
+1130,What component is installed at station F112?,FINAL-026,FINAL-026,0.685,0.43,Medium,Correct
+1131,What operation is performed at F112?,FINAL-026,FINAL-026,0.6382,0.38,Low,Correct
+1132,What is the function of the wiper motor?,FINAL-027,FINAL-027,0.7711,0.39,Medium,Correct
+1133,Why is the wiper motor important?,FINAL-027,FINAL-027,0.7677,0.38,Medium,Correct
+1134,Why should the wiper motor be tested after installation?,FINAL-028,FINAL-028,0.7685,0.42,Medium,Correct
+1135,Why is inspection required for the wiper motor?,FINAL-028,FINAL-028,0.7737,0.45,Medium,Correct
+1136,What component is installed at station F113?,FINAL-029,FINAL-029,0.6642,0.47,Medium,Correct
+1137,What work is carried out at F113?,FINAL-029,FINAL-029,0.6517,0.43,Medium,Correct
+1138,What is the purpose of the floor mat?,FINAL-030,FINAL-030,0.7979,0.43,Medium,Correct
+1139,Why is the floor mat installed?,FINAL-030,FINAL-030,0.7944,0.41,Medium,Correct
+1140,What operation is performed at station F114?,FINAL-031,FINAL-031,0.6065,0.42,Low,Correct
+1141,What is fitted at F114?,FINAL-031,FINAL-031,0.5707,0.37,Low,Correct
+1142,What is the function of the crash pad lower sequence?,FINAL-032,FINAL-032,0.8971,0.38,High,Correct
+1143,Why is the crash pad lower sequence important?,FINAL-032,FINAL-032,0.8997,0.48,High,Correct
+1144,Why should the crash pad be inspected after installation?,FINAL-033,FINAL-033,0.7703,0.55,Medium,Correct
+1145,Why is crash pad inspection necessary?,FINAL-033,FINAL-033,0.7877,0.48,Medium,Correct
+1146,What operation is carried out from F115 to F117?,FINAL-034,FINAL-034,0.5452,0.41,Low,Correct
+1147,Which stations install the battery holder?,FINAL-034,FINAL-034,0.7307,0.42,Medium,Correct
+1148,What is the purpose of the battery holder?,FINAL-035,FINAL-035,0.7965,0.42,Medium,Correct
+1149,Why is the battery holder installed?,FINAL-035,FINAL-035,0.7967,0.41,Medium,Correct
+1150,Why must the battery holder be tightened correctly?,FINAL-036,FINAL-036,0.7554,0.39,Medium,Correct
+1151,Why is battery holder torque important?,FINAL-036,FINAL-036,0.7412,0.44,Medium,Correct
+1152,Why is battery holder inspection important?,FINAL-037,FINAL-037,0.7884,0.46,Medium,Correct
+1153,Why should the battery holder be checked?,FINAL-037,FINAL-037,0.7791,0.43,Medium,Correct
+1154,What component is installed at station F118?,FINAL-038,FINAL-038,0.6866,0.42,Medium,Correct
+1155,What operation is performed at F118?,FINAL-038,FINAL-038,0.6396,0.46,Low,Correct
+1156,What is the function of the air cleaner?,FINAL-039,FINAL-039,0.763,0.41,Medium,Correct
+1157,Why is the air cleaner required?,FINAL-039,FINAL-039,0.7656,0.44,Medium,Correct
+1158,Why should the air cleaner be inspected after installation?,FINAL-040,FINAL-040,0.7413,0.44,Medium,Correct
+1159,Why is air cleaner inspection necessary?,FINAL-040,FINAL-040,0.7581,0.4,Medium,Correct
+1160,What component is installed at station F119?,FINAL-041,FINAL-041,0.6731,0.52,Medium,Correct
+1161,What work is completed at F119?,FINAL-041,FINAL-041,0.6502,0.42,Medium,Correct
+1162,For which vehicle model is the luggage bar installed?,FINAL-042,FINAL-042,0.7659,0.43,Medium,Correct
+1163,Which model receives the luggage bar?,FINAL-042,FINAL-042,0.7623,0.47,Medium,Correct
+1164,What is the purpose of the luggage bar?,FINAL-043,FINAL-043,0.7945,0.41,Medium,Correct
+1165,Why is the luggage bar installed?,FINAL-043,FINAL-043,0.7958,0.37,Medium,Correct
+1166,What is completed after Final Line 1 stations?,FINAL-044,FINAL-044,0.79,0.4,Medium,Correct
+1167,What is the outcome of Final Line 1?,FINAL-044,FINAL-044,0.7898,0.39,Medium,Correct
+1168,Why is quality verification performed throughout Final Line 1?,FINAL-045,FINAL-045,0.8036,0.39,Medium,Correct
+1169,Why is quality important in Final Line 1?,FINAL-045,FINAL-045,0.7242,0.44,Medium,Correct
+1170,Why should technicians follow safety procedures during Final Line assembly?,FINAL-046,FINAL-046,0.7352,0.42,Medium,Correct
+1171,Why are safety practices important in Final Line?,FINAL-046,FINAL-046,0.6469,0.39,Low,Correct
+1172,Why are station operations arranged sequentially in the Final Line?,FINAL-047,FINAL-047,0.7551,0.41,Medium,Correct
+1173,Why is the station sequence important?,FINAL-047,FINAL-047,0.5368,0.38,Low,Correct
+1174,What should be checked if a newly installed component is loose?,FINAL-048,FINAL-048,0.7146,0.35,Medium,Correct
+1175,How do you troubleshoot a loose component?,FINAL-048,FINAL-048,0.5859,0.36,Low,Correct
+1176,Why is the Final Line considered a critical stage in vehicle manufacturing?,FINAL-049,FINAL-049,0.7293,0.36,Medium,Correct
+1177,Why is the Final Line important in automobile production?,FINAL-049,FINAL-049,0.5987,0.37,Low,Correct
+1178,What skills are required to work efficiently in the Final Line?,FINAL-050,FINAL-050,0.7422,0.43,Medium,Correct
+1179,What knowledge is expected from a Final Line operator?,FINAL-050,FINAL-050,0.5979,0.38,Low,Correct
+1180,What operation is performed at stations F201 to F202?,FINAL-051,FINAL-051,0.8012,0.39,Medium,Correct
+1181,What work is done at F201 and F202?,FINAL-051,FINAL-051,0.7971,0.42,Medium,Correct
+1182,What is FEM mounting?,FINAL-052,FINAL-052,0.7155,0.47,Medium,Correct
+1183,What does FEM mounting mean?,FINAL-052,FINAL-052,0.7418,0.4,Medium,Correct
+1184,Why is FEM mounting not required for the i20 model?,FINAL-053,FINAL-053,0.806,0.35,Medium,Correct
+1185,Why is the i20 excluded from FEM mounting?,FINAL-053,FINAL-053,0.7462,0.36,Medium,Correct
+1186,Why should FEM mounting be inspected?,FINAL-054,FINAL-054,0.643,0.39,Low,Correct
+1187,Why is FEM inspection necessary?,FINAL-054,FINAL-054,0.6336,0.42,Low,Correct
+1188,What operation is performed at station F203?,FINAL-055,FINAL-055,0.6219,0.4,Low,Correct
+1189,What work is done at F203?,FINAL-055,FINAL-055,0.6117,0.39,Low,Correct
+1190,What is the purpose of the radiator upper beam?,FINAL-056,FINAL-056,0.8615,0.38,High,Correct
+1191,Why is the radiator upper beam installed?,FINAL-056,FINAL-056,0.8615,0.39,High,Correct
+1192,Why is radiator upper beam alignment important?,FINAL-057,FINAL-057,0.8571,0.38,High,Correct
+1193,Why should the radiator upper beam be inspected?,FINAL-057,FINAL-057,0.8465,0.36,Medium,Correct
+1194,What component is installed at station F204?,FINAL-058,FINAL-058,0.6606,0.38,Medium,Correct
+1195,What happens at F204?,FINAL-058,FINAL-058,0.5957,0.35,Low,Correct
+1196,What is the function of the rear door weather strip?,FINAL-059,FINAL-059,0.8574,0.37,High,Correct
+1197,Why is the rear door weather strip installed?,FINAL-059,FINAL-059,0.8564,0.41,High,Correct
+1198,Why should the weather strip be inspected after installation?,FINAL-060,FINAL-060,0.7282,0.36,Medium,Correct
+1199,Why is weather strip inspection important?,FINAL-060,FINAL-060,0.7338,0.38,Medium,Correct
+1200,What operation is performed at station F205?,FINAL-061,FINAL-061,0.6711,0.43,Medium,Correct
+1201,What work is completed at F205?,FINAL-061,FINAL-061,0.6652,0.39,Medium,Correct
+1202,What is the purpose of the door scuff?,FINAL-062,FINAL-062,0.7369,0.36,Medium,Correct
+1203,Why is the door scuff installed?,FINAL-062,FINAL-062,0.746,0.52,Medium,Correct
+1204,What operation is performed at station F206?,FINAL-063,FINAL-063,0.6682,0.37,Medium,Correct
+1205,What work is done at F206?,FINAL-063,FINAL-063,0.6572,0.37,Medium,Correct
+1206,Why is the electrical controller installed?,FINAL-064,FINAL-064,0.7787,0.42,Medium,Correct
+1207,What is the purpose of the electrical controller?,FINAL-064,FINAL-064,0.7781,0.39,Medium,Correct
+1208,Why should electrical controller connections be checked?,FINAL-065,FINAL-065,0.7477,0.43,Medium,Correct
+1209,Why are electrical connections inspected?,FINAL-065,FINAL-065,0.6843,0.39,Medium,Correct
+1210,What operation is performed at station F207?,FINAL-066,FINAL-066,0.647,0.38,Low,Correct
+1211,What component is fitted at F207?,FINAL-066,FINAL-066,0.6681,0.37,Medium,Correct
+1212,What is the purpose of the right-hand-side headlight?,FINAL-067,FINAL-067,0.7752,0.35,Medium,Correct
+1213,Why is the right headlight installed?,FINAL-067,FINAL-067,0.6823,0.35,Medium,Correct
+1214,Why is headlight alignment important?,FINAL-068,FINAL-068,0.6333,0.37,Low,Correct
+1215,Why should the headlight be aligned?,FINAL-068,FINAL-068,0.615,0.35,Low,Correct
+1216,What operations are carried out at station F208?,FINAL-069,FINAL-069,0.6927,0.41,Medium,Correct
+1217,What work is completed at F208?,FINAL-069,FINAL-069,0.6277,0.39,Low,Correct
+1218,What is the function of the rain sensor?,FINAL-070,FINAL-070,0.8774,0.41,High,Correct
+1219,Why is the rain sensor installed?,FINAL-070,FINAL-070,0.8817,0.43,High,Correct
+1220,What is the purpose of the mirror cap?,FINAL-071,FINAL-071,0.8317,0.4,Medium,Correct
+1221,Why is the mirror cap installed?,FINAL-071,FINAL-071,0.8311,0.36,Medium,Correct
+1222,What is the function of the floor console?,FINAL-072,FINAL-072,0.8103,0.46,Medium,Correct
+1223,Why is the floor console installed?,FINAL-072,FINAL-072,0.8082,0.36,Medium,Correct
+1224,Why should the floor console be inspected after installation?,FINAL-073,FINAL-073,0.7694,0.68,Medium,Correct
+1225,Why is floor console inspection necessary?,FINAL-073,FINAL-073,0.7668,0.53,Medium,Correct
+1226,Why is careful handling required during headlight and sensor installation?,FINAL-074,FINAL-074,0.7226,0.46,Medium,Correct
+1227,Why should technicians handle sensors carefully?,FINAL-074,FINAL-074,0.5997,0.39,Low,Correct
+1228,Why is Final Line 2 important in vehicle assembly?,FINAL-075,FINAL-075,0.7861,0.41,Medium,Correct
+1229,What is the objective of Final Line 2?,FINAL-075,FINAL-075,0.722,0.38,Medium,Correct
+1230,What operations are performed at stations F209 to F210?,FINAL-076,FINAL-076,0.792,0.4,Medium,Correct
+1231,What work is completed at F209 and F210?,FINAL-076,FINAL-076,0.7898,0.36,Medium,Correct
+1232,What is the purpose of the side cover?,FINAL-077,FINAL-077,0.8015,0.34,Medium,Correct
+1233,Why is the side cover installed?,FINAL-077,FINAL-077,0.7993,0.39,Medium,Correct
+1234,Why is the hood cable installed?,FINAL-078,FINAL-078,0.7726,0.42,Medium,Correct
+1235,What is the function of the hood cable?,FINAL-078,FINAL-078,0.7751,0.37,Medium,Correct
+1236,What is the function of the console mat?,FINAL-079,FINAL-079,0.8684,0.41,High,Correct
+1237,Why is the console mat installed?,FINAL-079,FINAL-079,0.8741,0.38,High,Correct
+1238,What is the purpose of the ash tray?,FINAL-080,FINAL-080,0.8186,0.37,Medium,Correct
+1239,Why is the ash tray installed?,FINAL-080,FINAL-080,0.8171,0.35,Medium,Correct
+1240,Why is the left-hand-side headlight installed?,FINAL-081,FINAL-081,0.7496,0.37,Medium,Correct
+1241,What is the function of the left headlight?,FINAL-081,FINAL-081,0.6399,0.36,Low,Correct
+1242,Why should headlight installation be inspected?,FINAL-082,FINAL-082,0.6176,0.35,Low,Correct
+1243,Why is headlight inspection necessary?,FINAL-082,FINAL-082,0.6431,0.4,Low,Correct
+1244,What operation is performed at station F211?,FINAL-083,FINAL-083,0.6432,0.39,Low,Correct
+1245,What work is done at F211?,FINAL-083,FINAL-083,0.6327,0.57,Low,Correct
+1246,What is the purpose of the left-hand-side weather strip?,FINAL-084,FINAL-084,0.7981,0.49,Medium,Correct
+1247,Why is the left weather strip installed?,FINAL-084,FINAL-084,0.7249,0.46,Medium,Correct
+1248,Why should the weather strip be checked after installation?,FINAL-085,FINAL-085,0.727,0.42,Medium,Correct
+1249,Why is weather strip inspection required?,FINAL-085,FINAL-085,0.7086,0.37,Medium,Correct
+1250,What operation is performed at station F212?,FINAL-086,FINAL-086,0.6463,0.36,Low,Correct
+1251,What component is installed at F212?,FINAL-086,FINAL-086,0.6244,0.37,Low,Correct
+1252,Why is headlight positioning important?,FINAL-087,FINAL-087,0.6514,0.43,Medium,Correct
+1253,Why should headlights be positioned correctly?,FINAL-087,FINAL-087,0.6761,0.38,Medium,Correct
+1254,What operations are performed at station F213?,FINAL-088,FINAL-088,0.626,0.4,Low,Correct
+1255,What work is completed at F213?,FINAL-088,FINAL-088,0.6205,0.42,Low,Correct
+1256,What is the function of the centre console?,FINAL-089,FINAL-089,0.8609,0.38,High,Correct
+1257,Why is the centre console installed?,FINAL-089,FINAL-089,0.8648,0.36,High,Correct
+1258,Why should the centre console be inspected?,FINAL-090,FINAL-090,0.7636,0.36,Medium,Correct
+1259,Why is centre console inspection important?,FINAL-090,FINAL-090,0.8014,0.35,Medium,Correct
+1260,What operations are performed at stations F214 to F215?,FINAL-091,FINAL-091,0.7729,0.35,Medium,Correct
+1261,What work is completed at F214 and F215?,FINAL-091,FINAL-091,0.7708,0.46,Medium,Correct
+1262,Why is the rear seat installed carefully?,FINAL-092,FINAL-092,0.7834,0.4,Medium,Correct
+1263,Why is rear seat installation important?,FINAL-092,FINAL-092,0.7805,0.41,Medium,Correct
+1264,Why is the air cleaner installed at the top of the engine?,FINAL-093,FINAL-093,0.7796,0.42,Medium,Correct
+1265,What is the purpose of the engine air cleaner?,FINAL-093,FINAL-093,0.7443,0.62,Medium,Correct
+1266,Why is battery cable tightening important?,FINAL-094,FINAL-094,0.7985,0.46,Medium,Correct
+1267,Why should battery cables be tightened correctly?,FINAL-094,FINAL-094,0.7998,0.38,Medium,Correct
+1268,Why should battery cable torque be verified?,FINAL-095,FINAL-095,0.7643,0.37,Medium,Correct
+1269,Why is battery cable inspection necessary?,FINAL-095,FINAL-095,0.7392,0.39,Medium,Correct
+1270,What operations are performed at station F216?,FINAL-096,FINAL-096,0.5874,0.45,Low,Correct
+1271,What work is done at F216?,FINAL-096,FINAL-096,0.5777,0.39,Low,Correct
+1272,What is the purpose of the charging port?,FINAL-097,FINAL-097,0.8276,0.42,Medium,Correct
+1273,Why is the charging port installed?,FINAL-097,FINAL-097,0.8273,0.43,Medium,Correct
+1274,Why is driver seat installation important?,FINAL-098,FINAL-098,0.7764,0.39,Medium,Correct
+1275,Why must the driver seat be installed accurately?,FINAL-098,FINAL-098,0.7947,0.42,Medium,Correct
+1276,What operation is performed at station F217?,FINAL-099,FINAL-099,0.6378,0.39,Low,Correct
+1277,What work is completed at F217?,FINAL-099,FINAL-099,0.6322,0.35,Low,Correct
+1278,Why should passenger seat mounting be inspected?,FINAL-100,FINAL-100,0.8007,0.38,Medium,Correct
+1279,Why is passenger seat inspection required?,FINAL-100,FINAL-100,0.8003,0.4,Medium,Correct
+1280,What operations are performed at station F218?,FINAL-101,FINAL-101,0.6619,0.37,Medium,Correct
+1281,What work is completed at F218?,FINAL-101,FINAL-101,0.6561,0.41,Medium,Correct
+1282,What is the purpose of the door step?,FINAL-102,FINAL-102,0.874,0.38,High,Correct
+1283,Why is the door step installed?,FINAL-102,FINAL-102,0.8634,0.37,High,Correct
+1284,Why is the seat belt bottom mounted securely?,FINAL-103,FINAL-103,0.8278,0.37,Medium,Correct
+1285,Why is seat belt bottom mounting important?,FINAL-103,FINAL-103,0.8242,0.7,Medium,Correct
+1286,Why is the door protector guard removed during assembly?,FINAL-104,FINAL-104,0.7773,0.4,Medium,Correct
+1287,Why is the door protector removed?,FINAL-104,FINAL-104,0.7105,0.49,Medium,Correct
+1288,Why should the seat belt mounting be inspected?,FINAL-105,FINAL-105,0.7363,0.39,Medium,Correct
+1289,Why is seat belt inspection necessary?,FINAL-105,FINAL-105,0.7451,0.4,Medium,Correct
+1290,What operation is performed at stations F219 to F220?,FINAL-106,FINAL-106,0.772,0.38,Medium,Correct
+1291,What work is carried out at F219 and F220?,FINAL-106,FINAL-106,0.7737,0.4,Medium,Correct
+1292,What is the purpose of the front bumper?,FINAL-107,FINAL-107,0.8668,0.37,High,Correct
+1293,Why is the front bumper installed?,FINAL-107,FINAL-107,0.8648,0.35,High,Correct
+1294,Why should the front bumper alignment be checked?,FINAL-108,FINAL-108,0.8358,0.34,Medium,Correct
+1295,Why is front bumper alignment important?,FINAL-108,FINAL-108,0.8323,0.35,Medium,Correct
+1296,What operations are performed at station F221?,FINAL-109,FINAL-109,0.6457,0.35,Low,Correct
+1297,What work is completed at F221?,FINAL-109,FINAL-109,0.64,0.4,Low,Correct
+1298,What is the function of the steering wheel?,FINAL-110,FINAL-110,0.7862,0.39,Medium,Correct
+1299,Why is the steering wheel installed?,FINAL-110,FINAL-110,0.7847,0.41,Medium,Correct
+1300,Why is the left-hand-side front weather strip installed?,FINAL-111,FINAL-111,0.8525,0.43,High,Correct
+1301,What is the purpose of the front weather strip?,FINAL-111,FINAL-111,0.8146,0.4,Medium,Correct
+1302,Why should the steering wheel installation be inspected?,FINAL-112,FINAL-112,0.7554,0.37,Medium,Correct
+1303,Why is steering wheel inspection required?,FINAL-112,FINAL-112,0.7764,0.35,Medium,Correct
+1304,What operation is performed at station F223?,FINAL-113,FINAL-113,0.6789,0.34,Medium,Correct
+1305,What work is done at F223?,FINAL-113,FINAL-113,0.6677,0.37,Medium,Correct
+1306,What is DAB assembly in the Final Line?,FINAL-114,FINAL-114,0.8287,0.4,Medium,Correct
+1307,What is installed during DAB assembly?,FINAL-114,FINAL-114,0.832,0.72,Medium,Correct
+1308,Why should DAB assembly be inspected?,FINAL-115,FINAL-115,0.6938,0.47,Medium,Correct
+1309,Why is DAB inspection important?,FINAL-115,FINAL-115,0.6584,0.42,Medium,Correct
+1310,What operations are performed at station F224?,FINAL-116,FINAL-116,0.6284,0.42,Low,Correct
+1311,What work is completed at F224?,FINAL-116,FINAL-116,0.6287,0.38,Low,Correct
+1312,Why is the spare tire installed before vehicle completion?,FINAL-117,FINAL-117,0.8221,0.38,Medium,Correct
+1313,Why is the spare tire fitted?,FINAL-117,FINAL-117,0.82,0.37,Medium,Correct
+1314,What is the purpose of the rear seat belt port?,FINAL-118,FINAL-118,0.9214,0.36,High,Correct
+1315,Why is the rear seat belt port installed?,FINAL-118,FINAL-118,0.9178,0.41,High,Correct
+1316,Why is the step knee placed at the rear of the vehicle?,FINAL-119,FINAL-119,0.8351,0.41,Medium,Correct
+1317,What is the purpose of the step knee?,FINAL-119,FINAL-119,0.8405,0.4,Medium,Correct
+1318,Why should the spare tire installation be verified?,FINAL-120,FINAL-120,0.7694,0.44,Medium,Correct
+1319,Why is spare tire inspection necessary?,FINAL-120,FINAL-120,0.7788,0.38,Medium,Correct
+1320,What is the final objective after completing station F224?,FINAL-121,FINAL-121,0.7065,0.36,Medium,Correct
+1321,What happens after the last Final Line station?,FINAL-121,FINAL-121,0.6222,0.36,Low,Correct
+1322,Why are both mechanical and electrical systems completed before final inspection?,FINAL-122,FINAL-122,0.7694,0.36,Medium,Correct
+1323,Why must all systems be completed before inspection?,FINAL-122,FINAL-122,0.6897,0.35,Medium,Correct
+1324,Why is in-process inspection important throughout the Final Line?,FINAL-123,FINAL-123,0.6604,0.39,Medium,Correct
+1325,What is the benefit of in-process quality inspection?,FINAL-123,FINAL-123,0.6361,0.4,Low,Correct
+1326,Why should technicians verify all fasteners before vehicle release?,FINAL-124,FINAL-124,0.7314,0.4,Medium,Correct
+1327,Why is fastener verification necessary?,FINAL-124,FINAL-124,0.5995,0.65,Low,Correct
+1328,What is the primary responsibility of a Final Line operator?,FINAL-125,FINAL-125,0.6857,0.6,Medium,Correct
+1329,What are the duties of a Final Line assembly operator?,FINAL-125,FINAL-125,0.7661,0.39,Medium,Correct
+1330,Why is the Final Line the last major assembly stage?,FINAL-126,FINAL-126,0.7469,0.37,Medium,Correct
+1331,Why is the Final Line the final assembly stage?,FINAL-126,FINAL-126,0.783,0.36,Medium,Correct
+1332,Why is the sequence of station operations important in the Final Line?,FINAL-127,FINAL-127,0.6713,0.37,Medium,Correct
+1333,Why must assembly stations follow a sequence?,FINAL-127,FINAL-127,0.6918,0.4,Medium,Correct
+1334,What should be verified before a vehicle leaves the Final Line?,FINAL-128,FINAL-128,0.7052,0.37,Medium,Correct
+1335,What is checked before final inspection?,FINAL-128,FINAL-128,0.5094,0.4,Low,Correct
+1336,Why should technicians wear personal protective equipment in the Final Line?,FINAL-129,FINAL-129,0.7185,0.42,Medium,Correct
+1337,Why is PPE mandatory during Final Line operations?,FINAL-129,FINAL-129,0.6683,0.39,Medium,Correct
+1338,What should be checked if a component does not fit properly?,FINAL-130,FINAL-130,0.6076,0.5,Low,Correct
+1339,How do you troubleshoot poor component fitment?,FINAL-130,FINAL-130,0.6713,0.38,Medium,Correct
+1340,What should be done if a mounting bolt cannot be tightened correctly?,FINAL-131,FINAL-131,0.6697,0.36,Medium,Correct
+1341,How should a tightening issue be investigated?,FINAL-131,FINAL-131,0.542,0.35,Low,Correct
+1342,What should be done if an electrical connector is loose?,FINAL-132,FINAL-132,0.83,0.42,Medium,Correct
+1343,How do you inspect a loose electrical connector?,FINAL-132,FINAL-132,0.8299,0.39,Medium,Correct
+1344,Why is visual inspection performed throughout the Final Line?,FINAL-133,FINAL-133,0.7732,0.47,Medium,Correct
+1345,What is the purpose of visual inspection?,FINAL-133,FINAL-133,0.7141,0.46,Medium,Correct
+1346,Why are panel gaps inspected during Final Line assembly?,FINAL-134,FINAL-134,0.7997,0.43,Medium,Correct
+1347,Why are panel gaps important?,FINAL-134,FINAL-134,0.7555,0.49,Medium,Correct
+1348,Why should vehicle cleanliness be maintained during assembly?,FINAL-135,FINAL-135,0.6739,0.46,Medium,Correct
+1349,Why is housekeeping important in Final Line?,FINAL-135,FINAL-135,0.5368,0.4,Low,Correct
+1350,Why is component traceability important in automobile manufacturing?,FINAL-136,FINAL-136,0.8501,0.49,High,Correct
+1351,What is component traceability?,FINAL-136,FINAL-136,0.8256,0.45,Medium,Correct
+1352,Why are torque specifications followed during assembly?,FINAL-137,FINAL-137,0.7705,0.42,Medium,Correct
+1353,Why is torque control necessary?,FINAL-137,FINAL-137,0.5726,0.42,Low,Correct
+1354,Why should every installed component undergo functional verification when applicable?,FINAL-138,FINAL-138,0.8156,0.39,Medium,Correct
+1355,Why is functional testing performed?,FINAL-138,FINAL-138,0.5068,0.37,Low,Correct
+1356,Why should technicians avoid using damaged tools during assembly?,FINAL-139,FINAL-139,0.7598,0.39,Medium,Correct
+1357,Why should defective tools not be used?,FINAL-139,FINAL-139,0.5904,0.36,Low,Correct
+1358,Why is standardized work followed on the Final Line?,FINAL-140,FINAL-140,0.7897,0.35,Medium,Correct
+1359,Why is standardized work important?,FINAL-140,FINAL-140,0.7317,0.4,Medium,Correct
+1360,What is the primary objective of the Final Line?,FINAL-141,FINAL-141,0.7242,0.39,Medium,Correct
+1361,What is the goal of the Final Line?,FINAL-141,FINAL-141,0.6063,0.41,Low,Correct
+1362,Why is quality control important in the Final Line?,FINAL-142,FINAL-142,0.6479,0.4,Low,Correct
+1363,Why is quality emphasized during Final Line?,FINAL-142,FINAL-142,0.6437,0.41,Low,Correct
+1364,How does the Final Line contribute to customer satisfaction?,FINAL-143,FINAL-143,0.7436,0.39,Medium,Correct
+1365,How does Final Line affect the customer?,FINAL-143,FINAL-143,0.6846,0.35,Medium,Correct
+1366,What qualities are expected from a Final Line technician?,FINAL-144,FINAL-144,0.6979,0.42,Medium,Correct
+1367,What skills should a Final Line technician possess?,FINAL-144,FINAL-144,0.772,0.41,Medium,Correct
+1368,Why is teamwork important on the Final Line?,FINAL-145,FINAL-145,0.4838,0.44,Low,Correct
+1369,How does documentation support Final Line operations?,FINAL-146,FINAL-146,0.6888,0.42,Medium,Correct
+1370,Why are assembly records maintained?,FINAL-146,FINAL-146,0.4988,0.42,Low,Correct
+1371,What should be done if a defect is identified during Final Line assembly?,FINAL-147,FINAL-147,0.7114,0.41,Medium,Correct
+1372,How are assembly defects handled?,FINAL-147,FINAL-147,0.5562,0.39,Low,Correct
+1373,Why is rework minimized in automobile manufacturing?,FINAL-148,FINAL-148,0.7126,0.38,Medium,Correct
+1374,Why should rework be avoided?,FINAL-148,FINAL-148,0.5837,0.36,Low,Correct
+1375,How does the Final Line support overall manufacturing efficiency?,FINAL-149,FINAL-149,0.7187,0.35,Medium,Correct
+1376,How does the Final Line improve production performance?,FINAL-149,FINAL-149,0.6186,0.36,Low,Correct
+1377,What is the outcome after completing all Final Line stations?,FINAL-150,FINAL-150,0.6945,0.45,Medium,Correct
+1378,What happens after the Final Line is completed?,FINAL-150,FINAL-150,0.6144,0.4,Low,Correct
+1379,What is the OK Line in automobile manufacturing?,OK-001,OK-001,0.7876,0.41,Medium,Correct
+1380,What is the purpose of the OK Line?,OK-001,OK-001,0.7723,0.4,Medium,Correct
+1381,How many stations are available in the OK Line?,OK-002,OK-002,0.7959,0.39,Medium,Correct
+1382,How many stations are present in the OK Line?,OK-002,OK-002,0.799,0.38,Medium,Correct
+1383,What is the objective of the OK Line?,OK-003,OK-003,0.7197,0.36,Medium,Correct
+1384,Why is the OK Line important?,OK-003,OK-003,0.6801,0.35,Medium,Correct
+1385,What activities are carried out in the OK Line?,OK-004,OK-004,0.7396,0.35,Medium,Correct
+1386,What processes are completed in the OK Line?,OK-004,OK-004,0.7104,0.34,Medium,Correct
+1387,What operation is performed at station OK01?,OK-005,OK-005,0.6634,0.4,Medium,Correct
+1388,What work is carried out at OK01?,OK-005,OK-005,0.668,0.51,Medium,Correct
+1389,Why are tires mounted during the OK Line?,OK-006,OK-006,0.7095,0.43,Medium,Correct
+1390,Why is tire installation important?,OK-006,OK-006,0.5919,0.47,Low,Correct
+1391,Why should tire installation be inspected?,OK-007,OK-007,0.6335,0.42,Low,Correct
+1392,Why is tire inspection necessary?,OK-007,OK-007,0.6607,0.37,Medium,Correct
+1393,What operations are performed at station OK02?,OK-008,OK-008,0.6363,0.37,Low,Correct
+1394,What components are installed at OK02?,OK-008,OK-008,0.6148,0.34,Low,Correct
+1395,What is the purpose of the wheel hub cover?,OK-009,OK-009,0.9121,0.36,High,Correct
+1396,Why is the wheel hub cover installed?,OK-009,OK-009,0.9116,0.46,High,Correct
+1397,What is the function of the wheel guard retainer?,OK-010,OK-010,0.9076,0.42,High,Correct
+1398,Why is the wheel guard retainer installed?,OK-010,OK-010,0.9098,0.41,High,Correct
+1399,Why should wheel components be inspected after installation?,OK-011,OK-011,0.7295,0.4,Medium,Correct
+1400,Why is wheel component inspection important?,OK-011,OK-011,0.746,0.41,Medium,Correct
+1401,What operation is performed at stations OK03 to OK04?,OK-012,OK-012,0.7964,0.37,Medium,Correct
+1402,What work is completed at OK03 and OK04?,OK-012,OK-012,0.7942,0.35,Medium,Correct
+1403,What is the purpose of the engine undercover?,OK-013,OK-013,0.7952,0.37,Medium,Correct
+1404,Why is the engine undercover installed?,OK-013,OK-013,0.7954,0.38,Medium,Correct
+1405,Why should the engine undercover be inspected?,OK-014,OK-014,0.7432,0.39,Medium,Correct
+1406,Why is engine undercover inspection necessary?,OK-014,OK-014,0.8731,0.38,High,Correct
+1407,What operations are performed at station OK05?,OK-015,OK-015,0.6358,0.39,Low,Correct
+1408,What work is completed at OK05?,OK-015,OK-015,0.6055,0.43,Low,Correct
+1409,Why is brake oil filled into the vehicle?,OK-016,OK-016,0.7986,0.79,Medium,Correct
+1410,What is the purpose of brake oil?,OK-016,OK-016,0.7593,0.51,Medium,Correct
+1411,Why is coolant filled during vehicle assembly?,OK-017,OK-017,0.6207,0.42,Low,Correct
+1412,Why is engine coolant required?,OK-017,OK-017,0.6513,0.44,Medium,Correct
+1413,Why is the vehicle switched on before filling sub-materials?,OK-018,OK-018,0.7386,0.47,Medium,Correct
+1414,Why is the car switched on during OK05?,OK-018,OK-018,0.6147,0.46,Low,Correct
+1415,Why should brake oil and coolant levels be inspected?,OK-019,OK-019,0.706,0.58,Medium,Correct
+1416,Why are fluid levels checked?,OK-019,OK-019,0.6436,0.44,Low,Correct
+1417,Why is fluid leakage inspection important after filling operations?,OK-020,OK-020,0.6823,0.38,Medium,Correct
+1418,Why should technicians check for fluid leaks?,OK-020,OK-020,0.6589,0.39,Medium,Correct
+1419,What operations are performed from OK06 to OK09?,OK-021,OK-021,0.7621,0.45,Medium,Correct
+1420,What work is carried out at OK06 to OK09?,OK-021,OK-021,0.7761,0.39,Medium,Correct
+1421,What is the purpose of the garnish quarter?,OK-022,OK-022,0.7703,0.41,Medium,Correct
+1422,Why is the garnish quarter installed?,OK-022,OK-022,0.771,0.43,Medium,Correct
+1423,Why should garnish quarter installation be inspected?,OK-023,OK-023,0.6726,0.39,Medium,Correct
+1424,Why is garnish inspection required?,OK-023,OK-023,0.6393,0.39,Low,Correct
+1425,Why is component alignment important during the OK Line?,OK-024,OK-024,0.7759,0.39,Medium,Correct
+1426,Why is alignment checked during assembly?,OK-024,OK-024,0.5257,0.52,Low,Correct
+1427,Why is the OK Line considered an important stage of automobile manufacturing?,OK-025,OK-025,0.6944,0.45,Medium,Correct
+1428,Why is the OK Line critical in vehicle production?,OK-025,OK-025,0.639,0.37,Low,Correct
+1429,What operation is completed from OK06 to OK09?,OK-026,OK-026,0.8615,0.45,High,Correct
+1430,What is completed between OK06 and OK09?,OK-026,OK-026,0.8565,0.4,High,Correct
+1431,Why are garnish quarter panels installed on both sides?,OK-027,OK-027,0.8549,0.42,High,Correct
+1432,Why are garnish panels installed on both sides?,OK-027,OK-027,0.8392,0.43,Medium,Correct
+1433,What should be checked after garnish quarter installation?,OK-028,OK-028,0.6666,0.41,Medium,Correct
+1434,How is garnish installation inspected?,OK-028,OK-028,0.5894,0.38,Low,Correct
+1435,What component is installed at station OK10?,OK-029,OK-029,0.6696,0.36,Medium,Correct
+1436,What work is performed at OK10?,OK-029,OK-029,0.6516,0.36,Medium,Correct
+1437,What is the purpose of the cowl undercover?,OK-030,OK-030,0.8681,0.35,High,Correct
+1438,Why is the cowl undercover installed?,OK-030,OK-030,0.8698,0.38,High,Correct
+1439,Why should the cowl undercover be inspected?,OK-031,OK-031,0.7578,0.42,Medium,Correct
+1440,Why is cowl undercover inspection important?,OK-031,OK-031,0.8824,0.42,High,Correct
+1441,What operations are performed at station OK11?,OK-032,OK-032,0.6388,0.39,Low,Correct
+1442,What work is carried out at OK11?,OK-032,OK-032,0.6371,0.39,Low,Correct
+1443,What is the function of the cowl top?,OK-033,OK-033,0.8738,0.39,High,Correct
+1444,Why is the cowl top installed?,OK-033,OK-033,0.8759,0.35,High,Correct
+1445,What operation involving fuel is carried out at OK11?,OK-034,OK-034,0.7079,0.44,Medium,Correct
+1446,What fuel is added at OK11?,OK-034,OK-034,0.6198,0.38,Low,Correct
+1447,Why is the luggage tray installed?,OK-035,OK-035,0.8855,0.35,High,Correct
+1448,What is the purpose of the luggage tray?,OK-035,OK-035,0.889,0.4,High,Correct
+1449,Why is windshield washer fluid filled?,OK-036,OK-036,0.866,0.39,High,Correct
+1450,What is the purpose of windshield washer fluid?,OK-036,OK-036,0.8627,0.44,High,Correct
+1451,Why should fuel and washer fluid levels be verified?,OK-037,OK-037,0.7776,0.41,Medium,Correct
+1452,Why are fluid levels inspected at OK11?,OK-037,OK-037,0.7445,0.41,Medium,Correct
+1453,What operations are performed at station OK12?,OK-038,OK-038,0.6462,0.47,Low,Correct
+1454,What work is completed at OK12?,OK-038,OK-038,0.6464,0.44,Low,Correct
+1455,What is the purpose of the windshield wiper?,OK-039,OK-039,0.7176,0.37,Medium,Correct
+1456,Why is the wiper installed?,OK-039,OK-039,0.6569,0.4,Medium,Correct
+1457,Why is the battery installed at station OK12?,OK-040,OK-040,0.6947,0.42,Medium,Correct
+1458,What is the purpose of the vehicle battery?,OK-040,OK-040,0.6369,0.43,Low,Correct
+1459,What is HFO used for during assembly?,OK-041,OK-041,0.7679,0.4,Medium,Correct
+1460,Why is HFO installed?,OK-041,OK-041,0.7366,0.39,Medium,Correct
+1461,Why is Urea added to certain vehicles?,OK-042,OK-042,0.749,0.38,Medium,Correct
+1462,What is the purpose of Urea?,OK-042,OK-042,0.5648,0.38,Low,Correct
+1463,Why should battery installation be inspected?,OK-043,OK-043,0.6157,0.38,Low,Correct
+1464,Why is battery inspection necessary?,OK-043,OK-043,0.7934,0.35,Medium,Correct
+1465,What operation begins from OK13 to OK18?,OK-044,OK-044,0.736,0.35,Medium,Correct
+1466,What work starts at OK13?,OK-044,OK-044,0.6468,0.42,Low,Correct
+1467,Why are doors installed over multiple stations?,OK-045,OK-045,0.4925,0.65,Low,Correct
+1468,Why does door installation require several stations?,OK-045,OK-045,0.6978,0.46,Medium,Correct
+1469,Why should door alignment be checked?,OK-046,OK-046,0.8427,0.44,Medium,Correct
+1470,Why should door hinges be tightened to specification?,OK-047,OK-047,0.8057,0.38,Medium,Correct
+1471,Why is hinge torque important?,OK-047,OK-047,0.6407,0.4,Low,Correct
+1472,What should be checked if a door does not close properly?,OK-048,OK-048,0.6091,0.36,Low,Correct
+1473,How do you troubleshoot a door closing issue?,OK-048,OK-048,0.66,0.35,Medium,Correct
+1474,Why are door gaps inspected during assembly?,OK-049,OK-049,0.618,0.35,Low,Correct
+1475,Why are panel gaps checked on doors?,OK-049,OK-049,0.7713,0.4,Medium,Correct
+1476,Why is door installation considered a precision assembly operation?,OK-050,OK-050,0.8073,0.4,Medium,Correct
+1477,Why is precision important during door assembly?,OK-050,OK-050,0.6557,0.43,Medium,Correct
+1478,What operation continues from OK13 to OK18?,OK-051,OK-051,0.7925,0.4,Medium,Correct
+1479,What work is carried out from OK13 to OK18?,OK-051,OK-051,0.7706,0.4,Medium,Correct
+1480,Why are all vehicle doors installed before final inspection?,OK-052,OK-052,0.7512,0.37,Medium,Correct
+1481,Why must doors be installed before inspection?,OK-052,OK-052,0.7437,0.36,Medium,Correct
+1482,What should be inspected after door installation?,OK-053,OK-053,0.7322,0.36,Medium,Correct
+1483,How are installed doors inspected?,OK-053,OK-053,0.543,0.35,Low,Correct
+1484,Why are doors opened and closed several times during inspection?,OK-054,OK-054,0.7238,0.39,Medium,Correct
+1485,Why are doors functionally tested?,OK-054,OK-054,0.4923,0.41,Low,Correct
+1486,Why is correct door latch engagement important?,OK-055,OK-055,0.7891,0.4,Medium,Correct
+1487,Why is door latch inspection necessary?,OK-055,OK-055,0.7346,0.39,Medium,Correct
+1488,What operation is performed at station OK19?,OK-056,OK-056,0.6296,0.61,Low,Correct
+1489,What work is completed at OK19?,OK-056,OK-056,0.624,0.42,Low,Correct
+1490,Why are protective layers applied during manufacturing?,OK-057,OK-057,0.6169,0.39,Low,Correct
+1491,Why are protective films used?,OK-057,OK-057,0.762,0.36,Medium,Correct
+1492,Why are protective layers removed before final inspection?,OK-058,OK-058,0.7316,0.41,Medium,Correct
+1493,Why are protective covers removed?,OK-058,OK-058,0.6515,0.48,Medium,Correct
+1494,What should be checked after protective layer removal?,OK-059,OK-059,0.6565,0.43,Medium,Correct
+1495,What inspections follow protective film removal?,OK-059,OK-059,0.7356,0.44,Medium,Correct
+1496,What should be done if adhesive residue remains after removing protective layers?,OK-060,OK-060,0.8216,0.48,Medium,Correct
+1497,How is adhesive residue removed?,OK-060,OK-060,0.688,0.44,Medium,Correct
+1498,What operation is performed at station OK20?,OK-061,OK-061,0.6374,0.37,Low,Correct
+1499,What work is carried out at OK20?,OK-061,OK-061,0.6427,0.36,Low,Correct
+1500,Why are all doors checked again at OK20?,OK-062,OK-062,0.601,0.37,Low,Correct
+1501,Why is door reinspection necessary?,OK-062,OK-062,0.6266,0.37,Low,Correct
+1502,What other components are checked at OK20?,OK-063,OK-063,0.5621,0.4,Low,Correct
+1503,What is inspected besides doors?,OK-063,OK-063,0.5433,0.38,Low,Correct
+1504,What is the objective of the final OK Line inspection?,OK-064,OK-064,0.724,0.41,Medium,Correct
+1505,Why is the final inspection performed?,OK-064,OK-064,0.5433,0.41,Low,Correct
+1506,Why is the OK20 inspection considered important?,OK-065,OK-065,0.6924,0.39,Medium,Correct
+1507,Why is OK20 a critical station?,OK-065,OK-065,0.6147,0.45,Low,Correct
+1508,What process follows completion of the OK Line?,OK-066,OK-066,0.7602,0.39,Medium,Correct
+1509,What comes after the OK Line?,OK-066,OK-066,0.6302,0.36,Low,Correct
+1510,Why is the vehicle sent to the Wheel Alignment Line?,OK-067,OK-067,0.7948,0.36,Medium,Correct
+1511,Why is wheel alignment performed?,OK-067,OK-067,0.7456,0.43,Medium,Correct
+1512,Why is process flow important in automobile manufacturing?,OK-068,OK-068,0.65,0.41,Medium,Correct
+1513,Why must assembly follow a process sequence?,OK-068,OK-068,0.6419,0.41,Low,Correct
+1514,Why should assembly defects be identified before testing?,OK-069,OK-069,0.7589,0.4,Medium,Correct
+1515,Why are defects identified early?,OK-069,OK-069,0.7373,0.4,Medium,Correct
+1516,Why should technicians verify all fasteners before testing?,OK-070,OK-070,0.7211,0.37,Medium,Correct
+1517,Why is fastener verification important?,OK-070,CHS-083,0.6208,0.4,Low,Incorrect
+1518,What should be checked if a vehicle door produces abnormal noise?,OK-071,OK-071,0.6965,0.37,Medium,Correct
+1519,How do you diagnose door noise?,OK-071,OK-071,0.6813,0.36,Medium,Correct
+1520,Why is repeat inspection performed before testing?,OK-072,OK-072,0.6778,0.38,Medium,Correct
+1521,Why are components inspected more than once?,OK-072,OK-072,0.3709,0.38,Low,Correct
+1522,Why is documentation maintained after inspection?,OK-073,OK-073,0.6867,0.4,Medium,Correct
+1523,Why are inspection records important?,OK-073,OK-073,0.5415,0.4,Low,Correct
+1524,What is the primary responsibility of an OK Line operator?,OK-074,OK-074,0.8629,0.4,High,Correct
+1525,What does an OK Line operator do?,OK-074,OK-074,0.7475,0.39,Medium,Correct
+1526,Why is attention to detail important in the OK Line?,OK-075,OK-075,0.7803,0.36,Medium,Correct
+1527,Why is attention to detail necessary during assembly?,OK-075,OK-075,0.7647,0.36,Medium,Correct
+1528,What is the Wheel Alignment Line?,OK-076,OK-076,0.9044,0.53,High,Correct
+1529,What is the purpose of the Wheel Alignment Line?,OK-076,OK-076,0.879,0.52,High,Correct
+1530,How many stations are available in the Wheel Alignment Line?,OK-077,OK-077,0.8543,0.52,High,Correct
+1531,How many stations are in the Wheel Alignment Line?,OK-077,OK-077,0.8341,0.49,Medium,Correct
+1532,Which vehicles are tested in Wheel Alignment Line A?,OK-078,OK-078,0.6922,0.52,Medium,Correct
+1533,Which cars use Alignment Line A?,OK-078,OK-078,0.6785,0.46,Medium,Correct
+1534,What does ADAS stand for?,OK-079,OK-079,0.5132,0.48,Low,Correct
+1535,What is the full form of ADAS?,OK-079,OK-079,0.6151,0.48,Low,Correct
+1536,Why do ADAS vehicles use a dedicated alignment line?,OK-080,OK-080,0.6976,0.45,Medium,Correct
+1537,Why are ADAS cars tested separately?,OK-080,OK-080,0.6476,0.52,Low,Correct
+1538,Which vehicles are tested in Wheel Alignment Lines B and C?,OK-081,OK-081,0.8554,0.47,High,Correct
+1539,Which cars use Alignment Lines B and C?,OK-081,OK-081,0.7992,0.45,Medium,Correct
+1540,Why is wheel alignment important?,OK-082,OK-082,0.7296,0.42,Medium,Correct
+1541,Why should wheel alignment be performed?,OK-082,OK-067,0.7456,0.4,Medium,Incorrect
+1542,What is verified during wheel alignment?,OK-083,OK-083,0.7361,0.41,Medium,Correct
+1543,What is inspected during wheel alignment?,OK-083,OK-083,0.7301,0.39,Medium,Correct
+1544,How does proper wheel alignment improve vehicle safety?,OK-084,OK-084,0.7542,0.38,Medium,Correct
+1545,Why is wheel alignment related to safety?,OK-084,OK-084,0.6696,0.4,Medium,Correct
+1546,What symptoms may indicate poor wheel alignment?,OK-085,OK-085,0.813,0.6,Medium,Correct
+1547,How can poor wheel alignment be identified?,OK-085,OK-085,0.7402,0.52,Medium,Correct
+1548,Why should wheel alignment be checked before road testing?,OK-086,OK-086,0.6821,0.43,Medium,Correct
+1549,Why is alignment verified before testing?,OK-086,OK-086,0.5579,0.42,Low,Correct
+1550,What happens if a defect is detected during wheel alignment?,OK-087,OK-087,0.6668,0.35,Medium,Correct
+1551,What is done when alignment defects are found?,OK-087,OK-087,0.6346,0.4,Low,Correct
+1552,Why is a separate rectification line provided?,OK-088,OK-088,0.6391,0.36,Low,Correct
+1553,Why are defective vehicles moved to another line?,OK-088,OK-088,0.6315,0.45,Low,Correct
+1554,What is the purpose of the rectification process?,OK-089,OK-089,0.6466,0.41,Low,Correct
+1555,Why is rectification necessary?,OK-089,OK-089,0.5831,0.43,Low,Correct
+1556,Why should a rectified vehicle be inspected again?,OK-090,OK-090,0.5607,0.39,Low,Correct
+1557,Why is reinspection required after repair?,OK-090,OK-090,0.6189,0.41,Low,Correct
+1558,Why is wheel alignment performed before the Tester Line?,OK-091,OK-091,0.7122,0.36,Medium,Correct
+1559,Why does alignment come before tester line?,OK-091,OK-091,0.7049,0.34,Medium,Correct
+1560,What systems benefit from correct wheel alignment?,OK-092,OK-092,0.6646,0.38,Medium,Correct
+1561,Which vehicle systems depend on wheel alignment?,OK-092,OK-092,0.6735,0.35,Medium,Correct
+1562,Why is steering wheel position checked during alignment?,OK-093,OK-093,0.764,0.37,Medium,Correct
+1563,Why is steering wheel centering verified?,OK-093,OK-093,0.7133,0.4,Medium,Correct
+1564,Why should technicians follow standard alignment procedures?,OK-094,OK-094,0.7639,0.4,Medium,Correct
+1565,Why are alignment standards followed?,OK-094,OK-094,0.6002,0.55,Low,Correct
+1566,Why is the Wheel Alignment Line important in automobile manufacturing?,OK-095,OK-095,0.7027,0.56,Medium,Correct
+1567,Why is wheel alignment a critical production stage?,OK-095,OK-095,0.7182,0.51,Medium,Correct
+1568,How does wheel alignment affect tire life?,OK-096,OK-096,0.8212,0.42,Medium,Correct
+1569,Why does wheel alignment improve tire life?,OK-096,OK-096,0.824,0.4,Medium,Correct
+1570,What should be checked if the steering wheel is not centered?,OK-097,OK-097,0.727,0.39,Medium,Correct
+1571,How do you troubleshoot an off-center steering wheel?,OK-097,OK-097,0.7359,0.59,Medium,Correct
+1572,Why should alignment equipment be calibrated regularly?,OK-098,OK-098,0.6838,0.45,Medium,Correct
+1573,Why is equipment calibration important?,OK-098,OK-098,0.6857,0.45,Medium,Correct
+1574,Why should tire condition be checked before alignment?,OK-099,OK-099,0.7306,0.43,Medium,Correct
+1575,Why inspect tires before alignment?,OK-099,OK-099,0.6676,0.4,Medium,Correct
+1576,What is the objective of the Wheel Alignment Line after the OK Line?,OK-100,OK-100,0.7038,0.43,Medium,Correct
+1577,What happens after the OK Line is completed?,OK-100,OK-100,0.621,0.39,Low,Correct
+1578,What is the Tester Line in automobile manufacturing?,OK-101,OK-101,0.7217,0.36,Medium,Correct
+1579,What is the purpose of the Tester Line?,OK-101,OK-101,0.6624,0.44,Medium,Correct
+1580,How many Tester Lines are available?,OK-102,OK-102,0.7826,0.4,Medium,Correct
+1581,How many Tester Line machines are used?,OK-102,OK-102,0.8007,0.4,Medium,Correct
+1582,Why is the Tester Line operated in a closed environment?,OK-103,OK-103,0.7381,0.39,Medium,Correct
+1583,Why is performance testing conducted in a closed environment?,OK-103,OK-103,0.791,0.38,Medium,Correct
+1584,What is the primary objective of the Tester Line?,OK-104,OK-104,0.7208,0.5,Medium,Correct
+1585,Why is the Tester Line important?,OK-104,OK-104,0.6066,0.37,Low,Correct
+1586,What aspects of the vehicle are checked in the Tester Line?,OK-105,OK-105,0.7181,0.36,Medium,Correct
+1587,What systems are tested in the Tester Line?,OK-105,OK-105,0.6426,0.35,Low,Correct
+1588,What is drag testing in the Tester Line?,OK-106,OK-106,0.7408,0.41,Medium,Correct
+1589,Why is drag checked during testing?,OK-106,OK-106,0.7211,0.41,Medium,Correct
+1590,Why is brake performance tested?,OK-107,OK-107,0.6752,0.4,Medium,Correct
+1591,Why are brakes tested?,OK-107,OK-107,0.6295,0.45,Low,Correct
+1592,What is verified during AMT testing?,OK-108,OK-108,0.6385,0.42,Low,Correct
+1593,Why is AMT tested?,OK-108,OK-108,0.5721,0.38,Low,Correct
+1594,Why is parking performance tested?,OK-109,OK-109,0.7074,0.36,Medium,Correct
+1595,Why is parking checked during testing?,OK-109,OK-109,0.6977,0.36,Medium,Correct
+1596,Why is reverse gear operation tested?,OK-110,OK-110,0.8116,0.37,Medium,Correct
+1597,Why is reverse gear inspected?,OK-110,OK-110,0.8176,0.37,Medium,Correct
+1598,Why should all Tester Line results meet specification?,OK-111,OK-111,0.7344,0.42,Medium,Correct
+1599,Why must Tester Line results be within limits?,OK-111,OK-111,0.7866,0.41,Medium,Correct
+1600,Why are multiple Tester Lines operated in parallel?,OK-112,OK-112,0.6865,0.42,Medium,Correct
+1601,Why are Machines A B and C operated together?,OK-112,OK-112,0.6667,0.4,Medium,Correct
+1602,What is the Tester Line monitoring system?,OK-113,OK-113,0.8333,0.38,Medium,Correct
+1603,What is the purpose of the monitoring system?,OK-113,OK-113,0.8395,0.37,Medium,Correct
+1604,Why is the monitoring system important?,OK-114,OK-113,0.7344,0.35,Medium,Incorrect
+1605,Why is Tester Line monitoring required?,OK-114,OK-114,0.708,0.73,Medium,Correct
+1606,What should be done if a vehicle fails a Tester Line inspection?,OK-115,OK-115,0.7243,0.51,Medium,Correct
+1607,How are Tester Line failures handled?,OK-115,OK-115,0.6385,0.47,Low,Correct
+1608,What step follows successful Tester Line completion?,OK-116,OK-116,0.7827,0.48,Medium,Correct
+1609,What comes after the Tester Line?,OK-116,OK-091,0.598,0.45,Low,Incorrect
+1610,Why is a test drive performed after the Tester Line?,OK-117,OK-117,0.6214,0.44,Low,Correct
+1611,Why is a road test necessary after the Tester Line?,OK-117,OK-117,0.7906,0.45,Medium,Correct
+1612,Why is vehicle performance verified before the test drive?,OK-118,OK-118,0.6752,0.39,Medium,Correct
+1613,Why are systems checked before driving?,OK-118,OK-118,0.456,0.37,Low,Correct
+1614,Why is brake performance considered a critical safety check?,OK-119,OK-119,0.7167,0.53,Medium,Correct
+1615,Why are brakes treated as a critical inspection item?,OK-119,OK-119,0.661,0.54,Medium,Correct
+1616,Why should reverse gear function correctly before vehicle release?,OK-120,OK-120,0.7904,0.6,Medium,Correct
+1617,Why is reverse gear verification important?,OK-120,OK-120,0.7004,0.49,Medium,Correct
+1618,What should be checked if braking performance is below specification?,OK-121,OK-121,0.7457,0.5,Medium,Correct
+1619,How do you diagnose poor braking performance?,OK-121,OK-121,0.7614,0.47,Medium,Correct
+1620,What should be inspected if reverse gear does not engage properly?,OK-122,OK-122,0.7704,0.4,Medium,Correct
+1621,How do you troubleshoot reverse gear issues?,OK-122,OK-122,0.7291,0.54,Medium,Correct
+1622,Why is controlled vehicle testing important before customer delivery?,OK-123,OK-123,0.7791,0.53,Medium,Correct
+1623,Why is controlled testing performed?,OK-123,OK-123,0.5891,0.49,Low,Correct
+1624,What is the primary responsibility of the Tester Line?,OK-124,OK-124,0.7301,0.44,Medium,Correct
+1625,What is the role of the Tester Line?,OK-124,OK-124,0.6404,0.42,Low,Correct
+1626,Why is the Tester Line an essential quality gate?,OK-125,OK-125,0.8315,0.43,Medium,Correct
+1627,Why is the Tester Line considered a quality gate?,OK-125,OK-125,0.8272,0.45,Medium,Correct
+1628,What process follows the test drive?,OK-126,OK-126,0.7694,0.44,Medium,Correct
+1629,What comes after the test drive?,OK-126,OK-126,0.7155,0.55,Medium,Correct
+1630,What is the purpose of the Water Test Line?,OK-127,OK-127,0.7744,0.58,Medium,Correct
+1631,Why is the Water Test performed?,OK-127,OK-127,0.752,0.51,Medium,Correct
+1632,What is inspected during the Water Test?,OK-128,OK-128,0.7437,0.48,Medium,Correct
+1633,What does the Water Test verify?,OK-128,OK-128,0.7482,0.46,Medium,Correct
+1634,What happens if a water leak is detected?,OK-129,OK-129,0.7894,0.44,Medium,Correct
+1635,How are water leaks handled?,OK-129,OK-129,0.7615,0.43,Medium,Correct
+1636,What inspections are performed after the Water Test?,OK-130,OK-130,0.6086,0.55,Low,Correct
+1637,What is inspected after leak testing?,OK-130,OK-130,0.5446,0.51,Low,Correct
+1638,Where is a vehicle sent if dents scratches or contamination are found?,OK-131,OK-131,0.7347,0.66,Medium,Correct
+1639,Where are cosmetic defects repaired?,OK-131,OK-131,0.475,0.61,Low,Correct
+1640,What is F.I.L. in the production process?,OK-132,OK-132,0.686,0.49,Medium,Correct
+1641,What is the purpose of F.I.L.?,OK-132,OK-135,0.6488,0.44,Low,Incorrect
+1642,How many sublines are available in F.I.L.?,OK-133,OK-133,0.8224,0.44,Medium,Correct
+1643,How many sublines are present in F.I.L.?,OK-133,OK-133,0.8229,0.51,Medium,Correct
+1644,What systems are inspected in F.I.L.?,OK-134,OK-134,0.7968,0.47,Medium,Correct
+1645,What is inspected during F.I.L.?,OK-134,OK-134,0.7753,0.47,Medium,Correct
+1646,Why is F.I.L. important?,OK-135,OK-135,0.6575,0.44,Medium,Correct
+1647,What quality checks are included in QC?,OK-136,OK-136,0.6809,0.47,Medium,Correct
+1648,What inspections are performed during QC?,OK-136,OK-136,0.6292,0.43,Low,Correct
+1649,Why are dents inspected during QC?,OK-137,OK-137,0.7311,0.37,Medium,Correct
+1650,Why are dents checked?,OK-137,OK-137,0.6794,0.38,Medium,Correct
+1651,Why is paint quality inspected?,OK-138,OK-138,0.825,0.44,Medium,Correct
+1652,Why is paint inspection important?,OK-138,OK-138,0.6566,0.43,Medium,Correct
+1653,What is the purpose of the shower check during QC?,OK-139,OK-139,0.7193,0.5,Medium,Correct
+1654,Why is shower testing performed?,OK-139,OK-139,0.6558,0.42,Medium,Correct
+1655,What is F-Scan?,OK-140,OK-140,0.7783,0.72,Medium,Correct
+1656,What is the purpose of F-Scan?,OK-140,OK-140,0.7979,0.4,Medium,Correct
+1657,Where is F-Scan connected on the vehicle?,OK-141,OK-141,0.7336,0.38,Medium,Correct
+1658,Where is the F-Scan device connected?,OK-141,OK-141,0.7498,0.41,Medium,Correct
+1659,What are the major functions of F-Scan?,OK-142,OK-142,0.744,0.45,Medium,Correct
+1660,What features does F-Scan provide?,OK-142,OK-142,0.7348,0.41,Medium,Correct
+1661,How does F-Scan identify a vehicle?,OK-143,OK-143,0.6852,0.43,Medium,Correct
+1662,How is the VIN identified by F-Scan?,OK-143,OK-143,0.7742,0.43,Medium,Correct
+1663,Why is F-Scan important in Hyundai manufacturing?,OK-144,OK-144,0.7384,0.42,Medium,Correct
+1664,Why is F-Scan used during final inspection?,OK-144,OK-144,0.7116,0.41,Medium,Correct
+1665,What should be done if F-Scan reports a diagnostic fault?,OK-145,OK-145,0.8163,0.37,Medium,Correct
+1666,How are F-Scan faults resolved?,OK-145,OK-145,0.698,0.35,Medium,Correct
+1667,Why should all diagnostic faults be resolved before vehicle dispatch?,OK-146,OK-146,0.6476,0.45,Low,Correct
+1668,Why must diagnostic issues be corrected before delivery?,OK-146,OK-146,0.6576,0.47,Medium,Correct
+1669,Why is the OK Line considered the final quality gate of production?,OK-147,OK-147,0.8287,0.4,Medium,Correct
+1670,Why is the OK Line the last production quality stage?,OK-147,OK-147,0.6211,0.42,Low,Correct
+1671,What are the major stages after vehicle assembly is completed?,OK-148,OK-148,0.658,0.42,Medium,Correct
+1672,What inspections follow assembly completion?,OK-148,OK-148,0.5712,0.41,Low,Correct
+1673,Why is systematic testing important before customer delivery?,OK-149,OK-149,0.7049,0.39,Medium,Correct
+1674,Why are multiple inspections performed before delivery?,OK-149,OK-149,0.5861,0.48,Low,Correct
+1675,What is the final outcome after completing the OK Line process?,OK-150,OK-150,0.6693,0.36,Medium,Correct
+1676,What happens after all OK Line activities are completed?,OK-150,OK-150,0.6277,0.48,Low,Correct
